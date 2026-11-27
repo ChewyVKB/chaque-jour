@@ -1,0 +1,1343 @@
+{
+  "id": "a1-u03",
+  "level": "A1",
+  "number": 3,
+  "title": "Ma vie",
+  "titleEn": "My life",
+  "summary": "Regular -er verbs, saying no, asking questions, and talking about work and where you live.",
+  "lessons": [
+    {
+      "id": "a1-u03-l01",
+      "title": "Je parle, tu parles…",
+      "titleEn": "Regular -er verbs",
+      "goals": [
+        "Conjugate any regular -er verb in the present",
+        "Talk about what you like and do",
+        "Know which forms sound the same"
+      ],
+      "explanation": [
+        {
+          "type": "p",
+          "text": "Most French verbs end in **-er**, and almost all of them follow one pattern. Learn it once and you can use hundreds of verbs."
+        },
+        {
+          "type": "p",
+          "text": "Take the infinitive, drop **-er**, add the ending:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "ending",
+            "parler (to speak)"
+          ],
+          "rows": [
+            [
+              "je",
+              "-e",
+              "je parle"
+            ],
+            [
+              "tu",
+              "-es",
+              "tu parles"
+            ],
+            [
+              "il / elle / on",
+              "-e",
+              "il parle"
+            ],
+            [
+              "nous",
+              "-ons",
+              "nous parlons"
+            ],
+            [
+              "vous",
+              "-ez",
+              "vous parlez"
+            ],
+            [
+              "ils / elles",
+              "-ent",
+              "ils parlent"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Good news for your ears: **je parle, tu parles, il parle, ils parlent all sound exactly the same**. The -ent ending is silent. Only *nous parlons* and *vous parlez* sound different."
+        },
+        {
+          "type": "p",
+          "text": "Before a vowel or silent h, **je becomes j'**: *j'aime*, *j'habite*, *j'écoute*."
+        },
+        {
+          "type": "p",
+          "text": "French has one present tense for both English forms: **je travaille** = *I work* and *I am working*."
+        },
+        {
+          "type": "tip",
+          "text": "*manger* keeps an e with nous so the g stays soft: **nous mangeons**."
+        },
+        {
+          "type": "qc",
+          "text": "Hockey is everywhere in Québec and Ottawa. *Jouer* + sport uses **au**: *Ils jouent au hockey*."
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-parler",
+          "fr": "parler",
+          "en": [
+            "to speak",
+            "to talk"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-travailler",
+          "fr": "travailler",
+          "en": [
+            "to work"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-habiter",
+          "fr": "habiter",
+          "en": [
+            "to live",
+            "to live in"
+          ],
+          "pos": "verb",
+          "note": "where you live — j'habite à Ottawa"
+        },
+        {
+          "id": "v-aimer",
+          "fr": "aimer",
+          "en": [
+            "to like",
+            "to love"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-manger",
+          "fr": "manger",
+          "en": [
+            "to eat"
+          ],
+          "pos": "verb",
+          "note": "nous mangeons"
+        },
+        {
+          "id": "v-regarder",
+          "fr": "regarder",
+          "en": [
+            "to watch",
+            "to look at"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-ecouter",
+          "fr": "écouter",
+          "en": [
+            "to listen",
+            "to listen to"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-jouer",
+          "fr": "jouer",
+          "en": [
+            "to play"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-etudier",
+          "fr": "étudier",
+          "en": [
+            "to study"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-anglais",
+          "fr": "l'anglais",
+          "en": [
+            "English (the language)",
+            "English"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-francais-langue",
+          "fr": "le français",
+          "en": [
+            "French (the language)",
+            "French"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-musique",
+          "fr": "la musique",
+          "en": [
+            "music",
+            "the music"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        },
+        {
+          "id": "v-tele",
+          "fr": "la télé",
+          "en": [
+            "TV",
+            "the TV",
+            "television"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-je-parle-anglais",
+          "fr": "Je parle anglais.",
+          "en": "I speak English.",
+          "alt": [
+            "Je parle l'anglais."
+          ]
+        },
+        {
+          "id": "s-tu-parles-francais",
+          "fr": "Tu parles français ?",
+          "en": "Do you speak French? (informal)",
+          "alt": [
+            "Est-ce que tu parles français ?",
+            "Parles-tu français ?"
+          ]
+        },
+        {
+          "id": "s-nous-etudions-francais",
+          "fr": "Nous étudions le français.",
+          "en": "We are studying French.",
+          "alt": [
+            "On étudie le français."
+          ]
+        },
+        {
+          "id": "s-marc-travaille-ottawa",
+          "fr": "Marc travaille à Ottawa.",
+          "en": "Marc works in Ottawa."
+        },
+        {
+          "id": "s-ils-regardent-tele",
+          "fr": "Ils regardent la télé.",
+          "en": "They are watching TV.",
+          "alt": [
+            "Elles regardent la télé."
+          ]
+        },
+        {
+          "id": "s-j-habite-ottawa",
+          "fr": "J'habite à Ottawa.",
+          "en": "I live in Ottawa."
+        },
+        {
+          "id": "s-j-aime-musique",
+          "fr": "J'aime la musique.",
+          "en": "I like music."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u3l1-1",
+          "type": "fill",
+          "prompt": "Je ___ français. (parler)",
+          "answers": [
+            "parle"
+          ],
+          "en": "I speak French."
+        },
+        {
+          "id": "x-u3l1-2",
+          "type": "fill",
+          "prompt": "Nous ___ à Gatineau. (habiter)",
+          "answers": [
+            "habitons"
+          ],
+          "en": "We live in Gatineau."
+        },
+        {
+          "id": "x-u3l1-3",
+          "type": "fill",
+          "prompt": "Vous ___ la musique ? (aimer)",
+          "answers": [
+            "aimez"
+          ],
+          "en": "Do you like music?"
+        },
+        {
+          "id": "x-u3l1-4",
+          "type": "fill",
+          "prompt": "Ils ___ au hockey. (jouer)",
+          "answers": [
+            "jouent"
+          ],
+          "en": "They play hockey."
+        },
+        {
+          "id": "x-u3l1-5",
+          "type": "fill",
+          "prompt": "Tu ___ la radio ? (écouter)",
+          "answers": [
+            "écoutes"
+          ],
+          "en": "Are you listening to the radio?"
+        },
+        {
+          "id": "x-u3l1-6",
+          "type": "fill",
+          "prompt": "Nous ___ ensemble. (manger)",
+          "answers": [
+            "mangeons"
+          ],
+          "en": "We eat together."
+        },
+        {
+          "id": "x-u3l1-7",
+          "type": "mcq",
+          "prompt": "Which pair sounds exactly the same?",
+          "choices": [
+            "je parle / ils parlent",
+            "nous parlons / vous parlez",
+            "tu parles / vous parlez"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l1-8",
+          "type": "mcq",
+          "prompt": "« Je travaille » can mean…",
+          "choices": [
+            "I work and I am working",
+            "only I work",
+            "I worked"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l1-9",
+          "type": "translate",
+          "en": "I work in Ottawa.",
+          "answers": [
+            "Je travaille à Ottawa."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Tu parles français ?",
+        "titleEn": "Do you speak French?",
+        "paragraphs": [
+          "Tuesday. You take the bus across the river to visit Marc at work in Ottawa. {Marc travaille dans un grand bureau.|Marc works in a big office.}",
+          "{Ici, on parle anglais et français.|Here, people speak English and French.} Ottawa is the capital of a bilingual country, and in Marc's office you hear both languages — sometimes in the same sentence.",
+          "A coworker walks by. {Salut Marc ! Tu travailles aujourd'hui ?|Hi Marc! Are you working today?}",
+          "**Marc:** {Oui, je travaille. Et voici mon ami américain.|Yes, I'm working. And this is my American friend.}",
+          "She turns to you and switches to *vous* — you've just met. {Vous parlez français ?|Do you speak French?}",
+          "You answer with your best accent: {Je parle un peu français. J'étudie chaque jour.|I speak a little French. I study every day.}",
+          "**The coworker:** {Bravo ! Moi, j'habite à Gatineau. J'aime le Québec, mais je travaille ici.|Bravo! Me, I live in Gatineau. I like Québec, but I work here.}",
+          "Lots of people live on one side of the river and work on the other. They cross a bridge twice a day — and switch languages just as often.",
+          "Listen to the verbs: *je parle, tu travailles, j'habite, j'aime*. They all follow the same pattern — the regular *-er* verbs from today's lesson.",
+          "At lunch, Marc's coworkers talk about hockey. You ask: {Vous jouez au hockey ?|Do you play hockey?}",
+          "**Marc:** {Non, mais on regarde les matchs à la télé !|No, but we watch the games on TV!}"
+        ],
+        "questions": [
+          {
+            "id": "q-u3l1-1",
+            "type": "mcq",
+            "prompt": "Where does Marc work?",
+            "choices": [
+              "In an office in Ottawa",
+              "At a bakery in Gatineau",
+              "From home"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u3l1-2",
+            "type": "mcq",
+            "prompt": "Where does Marc's coworker live?",
+            "choices": [
+              "Gatineau",
+              "Ottawa",
+              "Montréal"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u3l1-3",
+            "type": "mcq",
+            "prompt": "« J'étudie chaque jour » means…",
+            "choices": [
+              "I study every day",
+              "I work every day",
+              "I eat every day"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u3l1-4",
+            "type": "mcq",
+            "prompt": "Do Marc and his coworkers play hockey?",
+            "choices": [
+              "No, they watch it on TV",
+              "Yes, every day",
+              "Only on Mondays"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Write 3–4 sentences about your daily life: where you live, where you work, something you like, and something you watch or listen to.",
+          "checklist": [
+            {
+              "label": "Where you live (j'habite)",
+              "any": [
+                "j'habite"
+              ]
+            },
+            {
+              "label": "Your work (je travaille)",
+              "any": [
+                "je travaille"
+              ]
+            },
+            {
+              "label": "Something you like (j'aime)",
+              "any": [
+                "j'aime",
+                "j'adore"
+              ]
+            },
+            {
+              "label": "Another -er verb",
+              "any": [
+                "je regarde",
+                "j'écoute",
+                "je joue",
+                "je mange",
+                "je parle",
+                "j'étudie"
+              ]
+            }
+          ],
+          "model": "J'habite aux États-Unis. Je travaille dans l'informatique. J'aime la musique. Le soir, je regarde la télé."
+        }
+      }
+    },
+    {
+      "id": "a1-u03-l02",
+      "title": "Ne… pas et les questions",
+      "titleEn": "Saying no and asking questions",
+      "goals": [
+        "Make a sentence negative with ne … pas",
+        "Ask yes/no questions three ways",
+        "Use the question words où, quand, pourquoi, qui"
+      ],
+      "explanation": [
+        {
+          "type": "h",
+          "text": "Ne … pas"
+        },
+        {
+          "type": "p",
+          "text": "Wrap the verb: **Je ne parle pas espagnol.** Before a vowel, **ne → n'**: *Je n'aime pas la télé.*"
+        },
+        {
+          "type": "tip",
+          "text": "In everyday speech, people drop the **ne**: *Je parle pas espagnol.* You'll hear it constantly, especially in Québec. Write *ne … pas*, but expect to hear just *pas*."
+        },
+        {
+          "type": "h",
+          "text": "Yes/no questions"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "How",
+            "Example",
+            "Feel"
+          ],
+          "rows": [
+            [
+              "Raise your voice",
+              "Tu parles français ?",
+              "everyday"
+            ],
+            [
+              "Add est-ce que",
+              "Est-ce que tu parles français ?",
+              "neutral, always safe"
+            ],
+            [
+              "Flip verb and subject",
+              "Parles-tu français ?",
+              "formal, written"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Question words"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "French",
+            "English"
+          ],
+          "rows": [
+            [
+              "où",
+              "where"
+            ],
+            [
+              "quand",
+              "when"
+            ],
+            [
+              "pourquoi",
+              "why"
+            ],
+            [
+              "parce que",
+              "because"
+            ],
+            [
+              "qui",
+              "who"
+            ],
+            [
+              "qu'est-ce que",
+              "what"
+            ],
+            [
+              "comment",
+              "how"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "**où** (where) has an accent; **ou** (or) doesn't. Same sound, different word."
+        },
+        {
+          "type": "qc",
+          "text": "Casual Québécois often marks a question with an extra **-tu**: *Tu parles-tu français ?* = Do you speak French? You don't need to say it, but now you'll recognize it."
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-ne-pas",
+          "fr": "ne … pas",
+          "en": [
+            "not"
+          ],
+          "alt": [
+            "ne pas"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-ou-where",
+          "fr": "où",
+          "en": [
+            "where"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-quand",
+          "fr": "quand",
+          "en": [
+            "when"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-pourquoi",
+          "fr": "pourquoi",
+          "en": [
+            "why"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-parce-que",
+          "fr": "parce que",
+          "en": [
+            "because"
+          ],
+          "pos": "other"
+        },
+        {
+          "id": "v-qui",
+          "fr": "qui",
+          "en": [
+            "who"
+          ],
+          "pos": "pron"
+        },
+        {
+          "id": "v-qu-est-ce-que",
+          "fr": "qu'est-ce que",
+          "en": [
+            "what"
+          ],
+          "pos": "phrase",
+          "note": "at the start of a question"
+        },
+        {
+          "id": "v-espagnol",
+          "fr": "l'espagnol",
+          "en": [
+            "Spanish (the language)",
+            "Spanish"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-beaucoup",
+          "fr": "beaucoup",
+          "en": [
+            "a lot",
+            "much",
+            "very much",
+            "many"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-aussi",
+          "fr": "aussi",
+          "en": [
+            "also",
+            "too",
+            "as well"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-mais",
+          "fr": "mais",
+          "en": [
+            "but"
+          ],
+          "pos": "other"
+        },
+        {
+          "id": "v-ou-or",
+          "fr": "ou",
+          "en": [
+            "or"
+          ],
+          "pos": "other",
+          "note": "no accent — où with an accent means where"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-pas-espagnol",
+          "fr": "Je ne parle pas espagnol.",
+          "en": "I don't speak Spanish.",
+          "alt": [
+            "Je parle pas espagnol."
+          ]
+        },
+        {
+          "id": "s-pas-tele",
+          "fr": "Je n'aime pas la télé.",
+          "en": "I don't like TV.",
+          "alt": [
+            "J'aime pas la télé."
+          ]
+        },
+        {
+          "id": "s-habitez-gatineau",
+          "fr": "Est-ce que vous habitez à Gatineau ?",
+          "en": "Do you live in Gatineau? (formal)",
+          "alt": [
+            "Vous habitez à Gatineau ?",
+            "Habitez-vous à Gatineau ?"
+          ]
+        },
+        {
+          "id": "s-ou-habites",
+          "fr": "Où est-ce que tu habites ?",
+          "en": "Where do you live? (informal)",
+          "alt": [
+            "Où habites-tu ?",
+            "Tu habites où ?"
+          ]
+        },
+        {
+          "id": "s-pourquoi-francais",
+          "fr": "Pourquoi tu étudies le français ?",
+          "en": "Why are you studying French? (informal)",
+          "alt": [
+            "Pourquoi est-ce que tu étudies le français ?",
+            "Pourquoi étudies-tu le français ?"
+          ]
+        },
+        {
+          "id": "s-parce-que-quebec",
+          "fr": "Parce que j'aime le Québec.",
+          "en": "Because I like Quebec."
+        },
+        {
+          "id": "s-qu-est-ce-que-regardes",
+          "fr": "Qu'est-ce que tu regardes ?",
+          "en": "What are you watching? (informal)",
+          "alt": [
+            "Tu regardes quoi ?"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u3l2-1",
+          "type": "mcq",
+          "prompt": "___ est Marc ? (Where is Marc?)",
+          "choices": [
+            "Où",
+            "Ou"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l2-2",
+          "type": "mcq",
+          "prompt": "« Tu parles-tu anglais ? » is…",
+          "choices": [
+            "a casual Québec way to ask a question",
+            "a mistake",
+            "a negative sentence"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l2-3",
+          "type": "mcq",
+          "prompt": "Which question sounds the most formal?",
+          "choices": [
+            "Parlez-vous anglais ?",
+            "Vous parlez anglais ?",
+            "Est-ce que vous parlez anglais ?"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l2-4",
+          "type": "fill",
+          "prompt": "Je ___ parle pas français.",
+          "answers": [
+            "ne"
+          ],
+          "en": "I don't speak French."
+        },
+        {
+          "id": "x-u3l2-5",
+          "type": "fill",
+          "prompt": "Je ne travaille ___ aujourd'hui.",
+          "answers": [
+            "pas"
+          ],
+          "en": "I'm not working today."
+        },
+        {
+          "id": "x-u3l2-6",
+          "type": "fill",
+          "prompt": "Je n'___ pas la télé. (aimer)",
+          "answers": [
+            "aime"
+          ],
+          "en": "I don't like TV."
+        },
+        {
+          "id": "x-u3l2-7",
+          "type": "fill",
+          "prompt": "___ est-ce que tu habites ?",
+          "answers": [
+            "où"
+          ],
+          "en": "Where do you live?"
+        },
+        {
+          "id": "x-u3l2-8",
+          "type": "translate",
+          "en": "I don't have a dog.",
+          "answers": [
+            "Je n'ai pas de chien.",
+            "J'ai pas de chien."
+          ]
+        },
+        {
+          "id": "x-u3l2-9",
+          "type": "translate",
+          "en": "Do you speak English? (formal)",
+          "answers": [
+            "Est-ce que vous parlez anglais ?",
+            "Vous parlez anglais ?",
+            "Parlez-vous anglais ?"
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Pourquoi le français ?",
+        "titleEn": "Why French?",
+        "paragraphs": [
+          "{Le soir, on mange au restaurant avec Julie, Marc et Thomas.|In the evening, we eat at a restaurant with Julie, Marc and Thomas.}",
+          "Thomas is curious. {Pourquoi tu étudies le français ?|Why are you studying French?}",
+          "You've been waiting for this question. {Parce que j'aime le Canada… et parce que mes amis parlent français !|Because I like Canada… and because my friends speak French!}",
+          "**Julie:** {Où est-ce que tu habites aux États-Unis ?|Where do you live in the United States?} You tell her.",
+          "**Thomas:** {Tu parles espagnol aussi ?|Do you speak Spanish too?}",
+          "{Un peu, mais pas beaucoup.|A little, but not a lot.}",
+          "**Marc:** {Moi, je ne parle pas espagnol. Je parle anglais et français.|Me, I don't speak Spanish. I speak English and French.}",
+          "*Je ne parle pas* — the *ne… pas* wraps around the verb. But listen to Thomas a moment later: {Moi non plus, je parle pas espagnol.|Me neither, I don't speak Spanish.} No *ne*. In conversation, especially in Québec, the *ne* often disappears. Write it — but don't expect to hear it.",
+          "The server arrives. {Qu'est-ce que vous prenez ?|What are you having?}",
+          "**Julie:** {Une poutine, s'il vous plaît !|A poutine, please!}",
+          "{Moi aussi !|Me too!}",
+          "Julie grins and asks you a very Québécois question: {Tu manges-tu de la poutine aux États-Unis ?|Do you eat poutine in the United States?} That extra *-tu* just means it's a question.",
+          "{Non ! Pas de poutine !|No! No poutine!} Everyone laughs."
+        ],
+        "questions": [
+          {
+            "id": "q-u3l2-1",
+            "type": "mcq",
+            "prompt": "Why are you learning French?",
+            "choices": [
+              "You like Canada and your friends speak French",
+              "For a job in France",
+              "For school"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u3l2-2",
+            "type": "mcq",
+            "prompt": "Does Marc speak Spanish?",
+            "choices": [
+              "No",
+              "Yes",
+              "A little"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u3l2-3",
+            "type": "mcq",
+            "prompt": "What does Julie order?",
+            "choices": [
+              "une poutine",
+              "un croissant",
+              "un café"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u3l2-4",
+            "type": "mcq",
+            "prompt": "In « Tu manges-tu de la poutine ? », the extra « -tu » is…",
+            "choices": [
+              "a casual Québec question marker",
+              "a mistake",
+              "a way to say no"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Answer Thomas: why are you learning French? Then ask him two questions of your own, using words like où, pourquoi, quand or est-ce que.",
+          "checklist": [
+            {
+              "label": "Because… (parce que)",
+              "any": [
+                "parce que",
+                "parce qu'"
+              ]
+            },
+            {
+              "label": "A question word",
+              "any": [
+                "où",
+                "pourquoi",
+                "quand",
+                "qui",
+                "est-ce que",
+                "qu'est-ce que",
+                "comment"
+              ]
+            },
+            {
+              "label": "A question mark",
+              "any": [
+                "?"
+              ]
+            }
+          ],
+          "model": "J'étudie le français parce que j'aime le Québec. Où est-ce que tu travailles ? Pourquoi tu aimes le hockey ?"
+        }
+      }
+    },
+    {
+      "id": "a1-u03-l03",
+      "title": "Le travail et les pays",
+      "titleEn": "Work and places",
+      "goals": [
+        "Say what you do for work",
+        "Use à / au / en / aux with cities and countries",
+        "Tell Québec (the province) from Québec (the city)"
+      ],
+      "explanation": [
+        {
+          "type": "h",
+          "text": "Your job"
+        },
+        {
+          "type": "p",
+          "text": "With être, jobs take **no article**: *Je suis technicien* (not ~~un technicien~~). Many job words add -ne or -e for a woman: *technicienne*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Je suis technicien.",
+              "en": "I'm a technician."
+            },
+            {
+              "fr": "Je travaille dans l'informatique.",
+              "en": "I work in IT."
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "In / to a place"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Place",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "city",
+              "à",
+              "à Ottawa, à Gatineau"
+            ],
+            [
+              "masculine country/province",
+              "au",
+              "au Canada, au Québec"
+            ],
+            [
+              "feminine country, or starts with a vowel",
+              "en",
+              "en France, en Ontario"
+            ],
+            [
+              "plural country",
+              "aux",
+              "aux États-Unis"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Same word for *in* and *to*: **J'habite au Canada** (I live in Canada), **Je vais au Canada** (I'm going to Canada)."
+        },
+        {
+          "type": "qc",
+          "text": "**le Québec** (with an article) is the province; **Québec** with no article is Québec City. *J'habite au Québec* = I live in the province. *J'habite à Québec* = I live in Québec City."
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-travail",
+          "fr": "le travail",
+          "en": [
+            "work (the noun)",
+            "work",
+            "the job",
+            "job"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-technicien",
+          "fr": "technicien",
+          "en": [
+            "technician"
+          ],
+          "alt": [
+            "technicienne"
+          ],
+          "pos": "other",
+          "note": "no article after être"
+        },
+        {
+          "id": "v-informatique",
+          "fr": "l'informatique",
+          "en": [
+            "IT",
+            "computing",
+            "computer science"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        },
+        {
+          "id": "v-bureau",
+          "fr": "le bureau",
+          "en": [
+            "the office",
+            "the desk",
+            "office",
+            "desk"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-ville",
+          "fr": "la ville",
+          "en": [
+            "the city",
+            "the town",
+            "city",
+            "town"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        },
+        {
+          "id": "v-pays",
+          "fr": "le pays",
+          "en": [
+            "the country",
+            "country"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-canada",
+          "fr": "le Canada",
+          "en": [
+            "Canada"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-etats-unis",
+          "fr": "les États-Unis",
+          "en": [
+            "the United States",
+            "the US",
+            "the USA"
+          ],
+          "gender": "m",
+          "pos": "noun",
+          "note": "plural: aux États-Unis"
+        },
+        {
+          "id": "v-france",
+          "fr": "la France",
+          "en": [
+            "France"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        },
+        {
+          "id": "v-quebec",
+          "fr": "le Québec",
+          "en": [
+            "Quebec (the province)",
+            "Quebec"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-ontario",
+          "fr": "l'Ontario",
+          "en": [
+            "Ontario"
+          ],
+          "gender": "m",
+          "pos": "noun",
+          "note": "en Ontario"
+        },
+        {
+          "id": "v-a",
+          "fr": "à",
+          "en": [
+            "at",
+            "in",
+            "to"
+          ],
+          "pos": "prep",
+          "note": "with cities"
+        },
+        {
+          "id": "v-au",
+          "fr": "au",
+          "en": [
+            "in (masculine country)",
+            "to (masculine country)",
+            "in",
+            "to"
+          ],
+          "pos": "prep",
+          "note": "à + le"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-je-suis-technicien",
+          "fr": "Je suis technicien.",
+          "en": "I am a technician.",
+          "alt": [
+            "Je suis technicienne."
+          ]
+        },
+        {
+          "id": "s-informatique",
+          "fr": "Je travaille dans l'informatique.",
+          "en": "I work in IT."
+        },
+        {
+          "id": "s-etats-unis",
+          "fr": "J'habite aux États-Unis.",
+          "en": "I live in the United States."
+        },
+        {
+          "id": "s-julie-au-quebec",
+          "fr": "Julie habite au Québec.",
+          "en": "Julie lives in Quebec."
+        },
+        {
+          "id": "s-ottawa-ontario",
+          "fr": "Marc travaille à Ottawa, en Ontario.",
+          "en": "Marc works in Ottawa, Ontario."
+        },
+        {
+          "id": "s-bureau-gatineau",
+          "fr": "Le bureau est à Gatineau.",
+          "en": "The office is in Gatineau."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u3l3-1",
+          "type": "mcq",
+          "prompt": "___ Canada",
+          "choices": [
+            "au",
+            "en",
+            "à"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l3-2",
+          "type": "mcq",
+          "prompt": "___ France",
+          "choices": [
+            "en",
+            "au",
+            "à"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l3-3",
+          "type": "mcq",
+          "prompt": "___ Ottawa",
+          "choices": [
+            "à",
+            "au",
+            "en"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l3-4",
+          "type": "mcq",
+          "prompt": "___ États-Unis",
+          "choices": [
+            "aux",
+            "au",
+            "en"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l3-5",
+          "type": "mcq",
+          "prompt": "« J'habite à Québec » means…",
+          "choices": [
+            "I live in Québec City",
+            "I live in the province of Québec"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u3l3-6",
+          "type": "fill",
+          "prompt": "J'habite ___ Canada.",
+          "answers": [
+            "au"
+          ],
+          "en": "I live in Canada."
+        },
+        {
+          "id": "x-u3l3-7",
+          "type": "fill",
+          "prompt": "Elle travaille ___ Gatineau.",
+          "answers": [
+            "à"
+          ],
+          "en": "She works in Gatineau."
+        },
+        {
+          "id": "x-u3l3-8",
+          "type": "fill",
+          "prompt": "Nous habitons ___ Ontario.",
+          "answers": [
+            "en"
+          ],
+          "en": "We live in Ontario."
+        },
+        {
+          "id": "x-u3l3-9",
+          "type": "translate",
+          "en": "I am a technician in Ottawa.",
+          "answers": [
+            "Je suis technicien à Ottawa.",
+            "Je suis technicienne à Ottawa."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Au bureau",
+        "titleEn": "At the office",
+        "paragraphs": [
+          "{Mercredi, Marc présente son équipe.|On Wednesday, Marc introduces his team.}",
+          "{« Voici Amina. Elle est technicienne. Elle habite à Gatineau, au Québec. »|“This is Amina. She's a technician. She lives in Gatineau, in Québec.”}",
+          "{« Et voici Paul. Il est programmeur. Il habite à Ottawa, en Ontario. »|“And this is Paul. He's a programmer. He lives in Ottawa, in Ontario.”}",
+          "Notice: *elle est technicienne* — no *une*. With *être*, jobs don't take an article.",
+          "{Amina : « Et toi ? Tu travailles dans l'informatique aussi ? »|Amina: “And you? Do you work in IT too?”}",
+          "{« Oui ! Je suis technicien. Je travaille aux États-Unis. »|“Yes! I'm a technician. I work in the United States.”} (A woman would say *technicienne*.)",
+          "{Paul : « Tu aimes le Canada ? »|Paul: “Do you like Canada?”}",
+          "{« Oui, beaucoup ! »|“Yes, a lot!”}",
+          "{Amina : « Samedi, je vais à Québec. »|Amina: “On Saturday, I'm going to Québec City.”}",
+          "She already lives in the province of Québec — so *à Québec*, with no article, has to mean the city. *Au Québec* would be the province.",
+          "{Paul : « Moi, je reste à Ottawa. J'aime ma ville ! »|Paul: “Me, I'm staying in Ottawa. I love my city!”}"
+        ],
+        "questions": [
+          {
+            "id": "q-u3l3-1",
+            "type": "mcq",
+            "prompt": "What is Amina's job?",
+            "choices": [
+              "technicienne",
+              "programmeuse",
+              "boulangère"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u3l3-2",
+            "type": "mcq",
+            "prompt": "Where does Paul live?",
+            "choices": [
+              "Ottawa, en Ontario",
+              "Gatineau, au Québec",
+              "in France"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u3l3-3",
+            "type": "mcq",
+            "prompt": "« Je vais à Québec » means…",
+            "choices": [
+              "I'm going to Québec City",
+              "I'm going to the province of Québec"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u3l3-4",
+            "type": "mcq",
+            "prompt": "Why « en Ontario » and not « au Ontario »?",
+            "choices": [
+              "Ontario starts with a vowel",
+              "Ontario is a city",
+              "Ontario is plural"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Introduce yourself at work: your job, where you work, and where you live — with the right à / au / en / aux.",
+          "checklist": [
+            {
+              "label": "Your job (je suis…)",
+              "any": [
+                "je suis"
+              ]
+            },
+            {
+              "label": "Where you work (je travaille)",
+              "any": [
+                "je travaille"
+              ]
+            },
+            {
+              "label": "Where you live (j'habite)",
+              "any": [
+                "j'habite"
+              ]
+            },
+            {
+              "label": "à / au / en / aux with a place",
+              "any": [
+                "à",
+                "au",
+                "en",
+                "aux"
+              ]
+            }
+          ],
+          "model": "Je suis technicien. Je travaille dans l'informatique aux États-Unis. J'habite à Chicago, en Illinois."
+        }
+      }
+    }
+  ]
+}

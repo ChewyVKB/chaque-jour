@@ -1,0 +1,1424 @@
+{
+  "id": "a1-u02",
+  "level": "A1",
+  "number": 2,
+  "title": "Les choses",
+  "titleEn": "Things",
+  "summary": "Masculine and feminine nouns, articles, numbers 0–20, and the verb avoir (to have).",
+  "lessons": [
+    {
+      "id": "a1-u02-l01",
+      "title": "Le, la, un, une",
+      "titleEn": "Gender and articles",
+      "goals": [
+        "Understand masculine and feminine nouns",
+        "Use un / une / le / la / l' / les",
+        "Say \"it's a…\" with c'est"
+      ],
+      "explanation": [
+        {
+          "type": "p",
+          "text": "Every French noun is **masculine** or **feminine** — even a table or a computer. There's no reliable logic, so the trick is to **always learn a noun with its article**. That's why this app asks for *le livre*, never just *livre*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a / an",
+            "the"
+          ],
+          "rows": [
+            [
+              "masculine",
+              "un livre",
+              "le livre"
+            ],
+            [
+              "feminine",
+              "une table",
+              "la table"
+            ],
+            [
+              "before a vowel",
+              "un ordinateur",
+              "l'ordinateur"
+            ],
+            [
+              "plural",
+              "des livres",
+              "les livres"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**le** and **la** both become **l'** before a vowel (and most words starting with h). So *l'ordinateur* hides its gender — the app shows it as (m) or (f)."
+        },
+        {
+          "type": "tip",
+          "text": "The plural -s is silent: *le livre* and *les livres* sound alike except for the article. In French, the article does the work your ear relies on."
+        },
+        {
+          "type": "h",
+          "text": "C'est… — it's…"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "C'est un livre.",
+              "en": "It's a book."
+            },
+            {
+              "fr": "C'est une maison.",
+              "en": "It's a house."
+            },
+            {
+              "fr": "C'est l'ami de Julie.",
+              "en": "It's Julie's friend."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "French has no 's for possession. *Julie's friend* = **l'ami de Julie** (the friend of Julie)."
+        },
+        {
+          "type": "qc",
+          "text": "Everyday Québec French calls a car **un char** (masculine) — *la voiture* is the standard word. A cell phone is **un cellulaire** (or *un cell*) in Québec, *un portable* in France."
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-c-est",
+          "fr": "c'est",
+          "en": [
+            "it is",
+            "this is",
+            "that is"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-livre",
+          "fr": "le livre",
+          "en": [
+            "the book",
+            "book"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-table",
+          "fr": "la table",
+          "en": [
+            "the table",
+            "table"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        },
+        {
+          "id": "v-chaise",
+          "fr": "la chaise",
+          "en": [
+            "the chair",
+            "chair"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        },
+        {
+          "id": "v-maison",
+          "fr": "la maison",
+          "en": [
+            "the house",
+            "house",
+            "home"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        },
+        {
+          "id": "v-voiture",
+          "fr": "la voiture",
+          "en": [
+            "the car",
+            "car"
+          ],
+          "alt": [
+            "le char"
+          ],
+          "gender": "f",
+          "pos": "noun",
+          "qc": "Québec everyday word: le char."
+        },
+        {
+          "id": "v-ordinateur",
+          "fr": "l'ordinateur",
+          "en": [
+            "the computer",
+            "computer"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-telephone",
+          "fr": "le téléphone",
+          "en": [
+            "the phone",
+            "the telephone",
+            "phone"
+          ],
+          "gender": "m",
+          "pos": "noun",
+          "qc": "Cell phone: le cellulaire (Québec), le portable (France)."
+        },
+        {
+          "id": "v-porte",
+          "fr": "la porte",
+          "en": [
+            "the door",
+            "door"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        },
+        {
+          "id": "v-chat",
+          "fr": "le chat",
+          "en": [
+            "the cat",
+            "cat"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-chien",
+          "fr": "le chien",
+          "en": [
+            "the dog",
+            "dog"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-ami",
+          "fr": "l'ami",
+          "en": [
+            "the friend (male)",
+            "the friend",
+            "friend"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-amie",
+          "fr": "l'amie",
+          "en": [
+            "the friend (female)",
+            "the friend",
+            "friend"
+          ],
+          "gender": "f",
+          "pos": "noun",
+          "note": "sounds the same as l'ami"
+        },
+        {
+          "id": "v-homme",
+          "fr": "l'homme",
+          "en": [
+            "the man",
+            "man"
+          ],
+          "gender": "m",
+          "pos": "noun",
+          "note": "the h is silent"
+        },
+        {
+          "id": "v-femme",
+          "fr": "la femme",
+          "en": [
+            "the woman",
+            "the wife",
+            "woman",
+            "wife"
+          ],
+          "gender": "f",
+          "pos": "noun",
+          "note": "pronounced « fam »"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-c-est-un-livre",
+          "fr": "C'est un livre.",
+          "en": "It's a book."
+        },
+        {
+          "id": "s-c-est-une-maison",
+          "fr": "C'est une maison.",
+          "en": "It's a house."
+        },
+        {
+          "id": "s-le-chien-est-content",
+          "fr": "Le chien est content.",
+          "en": "The dog is happy."
+        },
+        {
+          "id": "s-les-chats-fatigues",
+          "fr": "Les chats sont fatigués.",
+          "en": "The cats are tired."
+        },
+        {
+          "id": "s-ami-de-julie",
+          "fr": "C'est l'ami de Julie.",
+          "en": "It's Julie's friend.",
+          "alt": [
+            "C'est l'amie de Julie."
+          ]
+        },
+        {
+          "id": "s-la-femme-canadienne",
+          "fr": "La femme est canadienne.",
+          "en": "The woman is Canadian."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u2l1-1",
+          "type": "mcq",
+          "prompt": "Which article? ___ maison",
+          "choices": [
+            "la",
+            "le"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u2l1-2",
+          "type": "mcq",
+          "prompt": "Which article? ___ ordinateur",
+          "choices": [
+            "l'",
+            "le",
+            "la"
+          ],
+          "answer": 0,
+          "explain": "le/la become l' before a vowel."
+        },
+        {
+          "id": "x-u2l1-3",
+          "type": "mcq",
+          "prompt": "In Québec, « mon char » means…",
+          "choices": [
+            "my car",
+            "my cart",
+            "my tank"
+          ],
+          "answer": 0,
+          "explain": "mon = my. Char is everyday Québec French for car."
+        },
+        {
+          "id": "x-u2l1-4",
+          "type": "mcq",
+          "prompt": "How do you say \"Marc's dog\"?",
+          "choices": [
+            "le chien de Marc",
+            "Marc's chien",
+            "le Marc chien"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u2l1-5",
+          "type": "fill",
+          "prompt": "C'est ___ table.",
+          "answers": [
+            "une"
+          ],
+          "en": "It's a table."
+        },
+        {
+          "id": "x-u2l1-6",
+          "type": "fill",
+          "prompt": "___ chien est fatigué.",
+          "answers": [
+            "le"
+          ],
+          "en": "The dog is tired."
+        },
+        {
+          "id": "x-u2l1-7",
+          "type": "fill",
+          "prompt": "___ chats sont contents.",
+          "answers": [
+            "les"
+          ],
+          "en": "The cats are happy."
+        },
+        {
+          "id": "x-u2l1-8",
+          "type": "translate",
+          "en": "It's a computer.",
+          "answers": [
+            "C'est un ordinateur."
+          ]
+        },
+        {
+          "id": "x-u2l1-9",
+          "type": "translate",
+          "en": "The woman is French.",
+          "answers": [
+            "La femme est française."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Chez Julie",
+        "titleEn": "At Julie's place",
+        "paragraphs": [
+          "On Sunday, Julie invites you to her {maison|house}, a small blue house near the river. Before you can knock, {la porte|the door} opens.",
+          "**Julie:** {Entre ! Bienvenue chez moi !|Come in! Welcome to my place!}",
+          "A big {chien|dog} runs to you, tail wagging. {C'est Caramel. C'est un chien très content.|That's Caramel. He's a very happy dog.}",
+          "On {la table|the table}, a cat is asleep next to a laptop. {Et ça, c'est le chat, Pixel. Il est fatigué.|And that's the cat, Pixel. He's tired.}",
+          "You point at things and try out your new words. {C'est un ordinateur ?|It's a computer?}",
+          "**Julie:** {Oui, c'est l'ordinateur de Thomas.|Yes, it's Thomas's computer.}",
+          "*L'ordinateur de Thomas* — French has no *'s*. You say “the computer of Thomas.” And *ordinateur* starts with a vowel, so *le* shrinks to *l'*.",
+          "You look around: {une chaise, une table, un téléphone…|a chair, a table, a phone…} Every noun comes with *un* or *une*. Julie says that's the secret: never learn a noun without its article.",
+          "Outside, a car honks twice. Julie looks out the window. {Ah, c'est Marc et son char !|Ah, it's Marc and his car!}",
+          "{Son… char ?|His… char?}",
+          "**Julie:** {La voiture ! Au Québec, on dit « char ».|The car! In Québec, we say « char ».}"
+        ],
+        "questions": [
+          {
+            "id": "q-u2l1-1",
+            "type": "mcq",
+            "prompt": "What's the dog's name?",
+            "choices": [
+              "Caramel",
+              "Pixel",
+              "Thomas"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u2l1-2",
+            "type": "mcq",
+            "prompt": "Where is the cat sleeping?",
+            "choices": [
+              "On the table",
+              "On a chair",
+              "In the car"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u2l1-3",
+            "type": "mcq",
+            "prompt": "« L'ordinateur de Thomas » means…",
+            "choices": [
+              "Thomas's computer",
+              "Thomas is a computer",
+              "Thomas has no computer"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u2l1-4",
+            "type": "mcq",
+            "prompt": "In Québec, « un char » is…",
+            "choices": [
+              "a car",
+              "a chair",
+              "a cat"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Look around the room you're in. Write at least three sentences naming things you see, like « C'est une chaise. » Use at least one masculine and one feminine noun.",
+          "checklist": [
+            {
+              "label": "C'est un… (masculine)",
+              "any": [
+                "c'est un"
+              ]
+            },
+            {
+              "label": "C'est une… (feminine)",
+              "any": [
+                "c'est une"
+              ]
+            },
+            {
+              "label": "A noun with le, la or l'",
+              "any": [
+                "le",
+                "la",
+                "l'"
+              ]
+            }
+          ],
+          "model": "C'est une chaise. C'est un ordinateur. C'est la porte. Le chat est fatigué."
+        }
+      }
+    },
+    {
+      "id": "a1-u02-l02",
+      "title": "Les nombres de 0 à 20",
+      "titleEn": "Numbers 0–20",
+      "goals": [
+        "Count from 0 to 20",
+        "Spell the numbers",
+        "Hear liaison with numbers"
+      ],
+      "explanation": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "rows": [
+            [
+              "0 zéro",
+              "6 six",
+              "11 onze",
+              "16 seize"
+            ],
+            [
+              "1 un / une",
+              "7 sept",
+              "12 douze",
+              "17 dix-sept"
+            ],
+            [
+              "2 deux",
+              "8 huit",
+              "13 treize",
+              "18 dix-huit"
+            ],
+            [
+              "3 trois",
+              "9 neuf",
+              "14 quatorze",
+              "19 dix-neuf"
+            ],
+            [
+              "4 quatre",
+              "10 dix",
+              "15 quinze",
+              "20 vingt"
+            ],
+            [
+              "5 cinq",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**One** has a gender: *un livre*, *une table*. From 17 on, French builds numbers like math: **dix-sept** = ten-seven."
+        },
+        {
+          "type": "tip",
+          "text": "**Liaison**: a normally silent final consonant is pronounced when the next word starts with a vowel. *deux amis* sounds like \"deu-**z**-amis\", *trois ordinateurs* like \"troi-**z**-ordinateurs\"."
+        },
+        {
+          "type": "tip",
+          "text": "The p in *sept* is silent (it sounds like \"set\"). In *vingt* the g and t are silent: it's one nasal sound, exactly like *vin* (wine)."
+        }
+      ],
+      "vocab": [
+        {
+          "id": "n-0",
+          "fr": "zéro",
+          "en": [
+            "0",
+            "zero"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-1",
+          "fr": "un",
+          "en": [
+            "1",
+            "one"
+          ],
+          "alt": [
+            "une"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-2",
+          "fr": "deux",
+          "en": [
+            "2",
+            "two"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-3",
+          "fr": "trois",
+          "en": [
+            "3",
+            "three"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-4",
+          "fr": "quatre",
+          "en": [
+            "4",
+            "four"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-5",
+          "fr": "cinq",
+          "en": [
+            "5",
+            "five"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-6",
+          "fr": "six",
+          "en": [
+            "6",
+            "six"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-7",
+          "fr": "sept",
+          "en": [
+            "7",
+            "seven"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-8",
+          "fr": "huit",
+          "en": [
+            "8",
+            "eight"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-9",
+          "fr": "neuf",
+          "en": [
+            "9",
+            "nine"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-10",
+          "fr": "dix",
+          "en": [
+            "10",
+            "ten"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-11",
+          "fr": "onze",
+          "en": [
+            "11",
+            "eleven"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-12",
+          "fr": "douze",
+          "en": [
+            "12",
+            "twelve"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-13",
+          "fr": "treize",
+          "en": [
+            "13",
+            "thirteen"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-14",
+          "fr": "quatorze",
+          "en": [
+            "14",
+            "fourteen"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-15",
+          "fr": "quinze",
+          "en": [
+            "15",
+            "fifteen"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-16",
+          "fr": "seize",
+          "en": [
+            "16",
+            "sixteen"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-17",
+          "fr": "dix-sept",
+          "en": [
+            "17",
+            "seventeen"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-18",
+          "fr": "dix-huit",
+          "en": [
+            "18",
+            "eighteen"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-19",
+          "fr": "dix-neuf",
+          "en": [
+            "19",
+            "nineteen"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-20",
+          "fr": "vingt",
+          "en": [
+            "20",
+            "twenty"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-deux-chats-trois-chiens",
+          "fr": "Deux chats et trois chiens.",
+          "en": "Two cats and three dogs."
+        },
+        {
+          "id": "s-un-livre-une-table",
+          "fr": "Un livre et une table.",
+          "en": "A book and a table."
+        },
+        {
+          "id": "s-numero-onze",
+          "fr": "C'est le numéro onze.",
+          "en": "It's number eleven."
+        },
+        {
+          "id": "s-seize-dix-sept",
+          "fr": "Seize, dix-sept, dix-huit !",
+          "en": "Sixteen, seventeen, eighteen!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u2l2-1",
+          "type": "mcq",
+          "prompt": "dix-neuf =",
+          "choices": [
+            "19",
+            "9",
+            "10",
+            "90"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u2l2-2",
+          "type": "mcq",
+          "prompt": "In « deux amis », the x sounds like…",
+          "choices": [
+            "z",
+            "s",
+            "nothing — it's silent"
+          ],
+          "answer": 0,
+          "explain": "Liaison: the silent x is pronounced as z before a vowel."
+        },
+        {
+          "id": "x-u2l2-3",
+          "type": "mcq",
+          "prompt": "quatorze =",
+          "choices": [
+            "14",
+            "40",
+            "4"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u2l2-4",
+          "type": "fill",
+          "prompt": "dix-___ (17)",
+          "answers": [
+            "sept"
+          ]
+        },
+        {
+          "id": "x-u2l2-5",
+          "type": "fill",
+          "prompt": "quatre + quatre = ___",
+          "answers": [
+            "huit"
+          ]
+        },
+        {
+          "id": "x-u2l2-6",
+          "type": "fill",
+          "prompt": "dix + cinq = ___",
+          "answers": [
+            "quinze"
+          ]
+        },
+        {
+          "id": "x-u2l2-7",
+          "type": "fill",
+          "prompt": "six + six = ___",
+          "answers": [
+            "douze"
+          ]
+        },
+        {
+          "id": "x-u2l2-8",
+          "type": "translate",
+          "en": "thirteen",
+          "answers": [
+            "treize"
+          ]
+        },
+        {
+          "id": "x-u2l2-9",
+          "type": "translate",
+          "en": "twenty",
+          "answers": [
+            "vingt"
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Vingt points !",
+        "titleEn": "Twenty points!",
+        "paragraphs": [
+          "That evening, Thomas brings out a card game. {On joue ?|Shall we play?} Everyone counts their points out loud — in French, of course.",
+          "**Thomas:** {Un, deux, trois, quatre, cinq ! Cinq points pour moi.|One, two, three, four, five! Five points for me.}",
+          "**Julie:** {Six, sept, huit, neuf, dix ! Dix points !|Six, seven, eight, nine, ten! Ten points!}",
+          "Your turn. You count your cards slowly: {Onze, douze, treize… quatorze ?|Eleven, twelve, thirteen… fourteen?}",
+          "**Julie:** {Oui ! Quatorze ! Bravo !|Yes! Fourteen! Bravo!}",
+          "*Quatorze* (14) and *quatre* (4) start the same way. Listen for the ending — it's the difference between losing and winning.",
+          "Marc counts last, very fast: {Quinze, seize, dix-sept, dix-huit, dix-neuf… vingt !|Fifteen, sixteen, seventeen, eighteen, nineteen… twenty!}",
+          "He throws his arms in the air. {Vingt points ! J'ai gagné !|Twenty points! I won!}",
+          "From seventeen on, French counts like math: *dix-sept* is ten-seven, *dix-huit* is ten-eight. Marc says them so fast they sound like one word.",
+          "**Thomas:** {Encore !|Again!}",
+          "Final score: Marc {vingt|20}, you {quatorze|14}, Julie {dix|10}, Thomas {cinq|5}. Caramel the dog gets zero — {zéro|zero} — but he doesn't seem to mind."
+        ],
+        "questions": [
+          {
+            "id": "q-u2l2-1",
+            "type": "mcq",
+            "prompt": "Who wins the game?",
+            "choices": [
+              "Marc",
+              "Julie",
+              "You"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u2l2-2",
+            "type": "mcq",
+            "prompt": "How many points do you get?",
+            "choices": [
+              "quatorze (14)",
+              "quatre (4)",
+              "quinze (15)"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u2l2-3",
+            "type": "mcq",
+            "prompt": "How many points does Thomas get?",
+            "choices": [
+              "cinq",
+              "sept",
+              "seize"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u2l2-4",
+            "type": "mcq",
+            "prompt": "What does Thomas say to start another game?",
+            "choices": [
+              "Encore !",
+              "Vingt !",
+              "Au revoir !"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Make up a phone number and write its digits in French words. Then count from ten to twenty.",
+          "checklist": [
+            {
+              "label": "dix",
+              "any": [
+                "dix"
+              ]
+            },
+            {
+              "label": "quinze",
+              "any": [
+                "quinze"
+              ]
+            },
+            {
+              "label": "dix-sept",
+              "any": [
+                "dix-sept",
+                "dix sept"
+              ]
+            },
+            {
+              "label": "vingt",
+              "any": [
+                "vingt"
+              ]
+            }
+          ],
+          "model": "Six, un, trois, cinq, cinq, cinq, deux, huit, zéro, quatre. Dix, onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt."
+        }
+      }
+    },
+    {
+      "id": "a1-u02-l03",
+      "title": "J'ai…",
+      "titleEn": "The verb avoir (to have)",
+      "goals": [
+        "Conjugate avoir in the present",
+        "Say your age the French way",
+        "Use il y a (there is / there are) and say you don't have something"
+      ],
+      "explanation": [
+        {
+          "type": "p",
+          "text": "**avoir** (to have) is the second essential irregular verb. Note **je → j'** before a vowel."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "French",
+            "English"
+          ],
+          "rows": [
+            [
+              "j'ai",
+              "I have"
+            ],
+            [
+              "tu as",
+              "you have (tu)"
+            ],
+            [
+              "il / elle / on a",
+              "he / she / we have"
+            ],
+            [
+              "nous avons",
+              "we have"
+            ],
+            [
+              "vous avez",
+              "you have (vous)"
+            ],
+            [
+              "ils / elles ont",
+              "they have"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Don't mix up **ils ont** (they have — a z sound: \"il-z-on\") and **ils sont** (they are — an s sound)."
+        },
+        {
+          "type": "h",
+          "text": "Age uses avoir"
+        },
+        {
+          "type": "p",
+          "text": "In French you *have* your age: **J'ai dix-neuf ans** = I'm nineteen (literally \"I have nineteen years\"). Never use être for age."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Quel âge as-tu ?",
+              "en": "How old are you? (tu)"
+            },
+            {
+              "fr": "Tu as quel âge ?",
+              "en": "How old are you? (casual)"
+            },
+            {
+              "fr": "Marc a dix-neuf ans.",
+              "en": "Marc is nineteen."
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Il y a — there is, there are"
+        },
+        {
+          "type": "p",
+          "text": "**il y a** works for one thing or many: *Il y a un chat* (there's a cat), *Il y a trois chats* (there are three cats)."
+        },
+        {
+          "type": "h",
+          "text": "Not having something"
+        },
+        {
+          "type": "p",
+          "text": "Wrap the verb in **ne … pas**: *Je n'ai pas de voiture*. After a negative, **un / une / des become de** (or **d'** before a vowel)."
+        },
+        {
+          "type": "qc",
+          "text": "In casual speech everywhere — and constantly in Québec — *il y a* shrinks to **y'a**: *Y'a pas de problème !* (No problem!)."
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-avoir",
+          "fr": "avoir",
+          "en": [
+            "to have"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-j-ai",
+          "fr": "j'ai",
+          "en": [
+            "I have"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-tu-as",
+          "fr": "tu as",
+          "en": [
+            "you have (informal)",
+            "you have"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-il-a",
+          "fr": "il a",
+          "en": [
+            "he has",
+            "it has"
+          ],
+          "alt": [
+            "elle a"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-nous-avons",
+          "fr": "nous avons",
+          "en": [
+            "we have"
+          ],
+          "alt": [
+            "on a"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-vous-avez",
+          "fr": "vous avez",
+          "en": [
+            "you have (formal / plural)",
+            "you have"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-ils-ont",
+          "fr": "ils ont",
+          "en": [
+            "they have"
+          ],
+          "alt": [
+            "elles ont"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-il-y-a",
+          "fr": "il y a",
+          "en": [
+            "there is",
+            "there are"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-an",
+          "fr": "l'an",
+          "en": [
+            "the year",
+            "year"
+          ],
+          "gender": "m",
+          "pos": "noun",
+          "note": "J'ai 20 ans = I'm 20"
+        },
+        {
+          "id": "v-quel-age",
+          "fr": "quel âge",
+          "en": [
+            "how old",
+            "what age"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-frere",
+          "fr": "le frère",
+          "en": [
+            "the brother",
+            "brother"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-soeur",
+          "fr": "la sœur",
+          "en": [
+            "the sister",
+            "sister"
+          ],
+          "gender": "f",
+          "pos": "noun",
+          "note": "use the œ key on the accent bar"
+        },
+        {
+          "id": "v-dans",
+          "fr": "dans",
+          "en": [
+            "in",
+            "inside"
+          ],
+          "pos": "prep"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-marc-dix-neuf-ans",
+          "fr": "Marc a dix-neuf ans.",
+          "en": "Marc is nineteen years old.",
+          "alt": [
+            "Marc a 19 ans."
+          ]
+        },
+        {
+          "id": "s-quel-age-as-tu",
+          "fr": "Quel âge as-tu ?",
+          "en": "How old are you? (informal)",
+          "alt": [
+            "Tu as quel âge ?",
+            "Quel âge tu as ?"
+          ]
+        },
+        {
+          "id": "s-frere-et-soeur",
+          "fr": "J'ai un frère et une sœur.",
+          "en": "I have a brother and a sister."
+        },
+        {
+          "id": "s-chat-dans-maison",
+          "fr": "Il y a un chat dans la maison.",
+          "en": "There is a cat in the house."
+        },
+        {
+          "id": "s-pas-de-voiture",
+          "fr": "Je n'ai pas de voiture.",
+          "en": "I don't have a car.",
+          "alt": [
+            "Je n'ai pas de char.",
+            "J'ai pas de voiture.",
+            "J'ai pas de char."
+          ]
+        },
+        {
+          "id": "s-deux-chiens",
+          "fr": "Nous avons deux chiens.",
+          "en": "We have two dogs.",
+          "alt": [
+            "On a deux chiens."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u2l3-1",
+          "type": "fill",
+          "prompt": "J'___ un chien.",
+          "answers": [
+            "ai"
+          ],
+          "en": "I have a dog."
+        },
+        {
+          "id": "x-u2l3-2",
+          "type": "fill",
+          "prompt": "Tu ___ une voiture ?",
+          "answers": [
+            "as"
+          ],
+          "en": "Do you have a car?"
+        },
+        {
+          "id": "x-u2l3-3",
+          "type": "fill",
+          "prompt": "Elle ___ douze ans.",
+          "answers": [
+            "a"
+          ],
+          "en": "She is twelve."
+        },
+        {
+          "id": "x-u2l3-4",
+          "type": "fill",
+          "prompt": "Nous ___ un ordinateur.",
+          "answers": [
+            "avons"
+          ],
+          "en": "We have a computer."
+        },
+        {
+          "id": "x-u2l3-5",
+          "type": "fill",
+          "prompt": "Vous ___ un chat ?",
+          "answers": [
+            "avez"
+          ],
+          "en": "Do you have a cat?"
+        },
+        {
+          "id": "x-u2l3-6",
+          "type": "fill",
+          "prompt": "Ils ___ deux maisons.",
+          "answers": [
+            "ont"
+          ],
+          "en": "They have two houses."
+        },
+        {
+          "id": "x-u2l3-7",
+          "type": "mcq",
+          "prompt": "To say your age, French uses…",
+          "choices": [
+            "avoir",
+            "être"
+          ],
+          "answer": 0,
+          "explain": "J'ai 20 ans — you \"have\" years."
+        },
+        {
+          "id": "x-u2l3-8",
+          "type": "mcq",
+          "prompt": "Je n'ai pas ___ chat.",
+          "choices": [
+            "de",
+            "un",
+            "le"
+          ],
+          "answer": 0,
+          "explain": "After ne … pas, un/une/des become de."
+        },
+        {
+          "id": "x-u2l3-9",
+          "type": "translate",
+          "en": "There are three books.",
+          "answers": [
+            "Il y a trois livres."
+          ]
+        },
+        {
+          "id": "x-u2l3-10",
+          "type": "translate",
+          "en": "She is twelve years old.",
+          "answers": [
+            "Elle a douze ans.",
+            "Elle a 12 ans."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "La famille",
+        "titleEn": "Family",
+        "paragraphs": [
+          "Monday morning, over breakfast, Julie shows you a photo on her phone. {Regarde, c'est ma famille.|Look, it's my family.}",
+          "{J'ai un frère et une sœur. Mon frère s'appelle David. Il a dix-neuf ans.|I have a brother and a sister. My brother's name is David. He's nineteen.}",
+          "{Et ma sœur, Émilie, a seize ans.|And my sister, Émilie, is sixteen.}",
+          "In French you don't *are* nineteen — you *have* nineteen years: *il a dix-neuf ans*.",
+          "Then Julie turns to you. {Et toi ? Tu as des frères et sœurs ?|And you? Do you have brothers and sisters?}",
+          "You answer with what's true for you — maybe {J'ai un frère.|I have a brother.} or {Je n'ai pas de sœur.|I don't have a sister.} After *pas*, *une sœur* becomes *de sœur*.",
+          "Thomas arrives with a paper bag. {Il y a des croissants !|There are croissants!} *Il y a* — there is, there are — works for one thing or many.",
+          "**Thomas:** {Tu as quel âge ?|How old are you?}",
+          "{J'ai…|I'm…} and you say your age. If it's over twenty, don't worry — the big numbers are coming in two chapters.",
+          "Caramel barks at the croissants. **Julie:** {Caramel a deux ans. Il n'a pas de patience !|Caramel is two. He has no patience!}"
+        ],
+        "questions": [
+          {
+            "id": "q-u2l3-1",
+            "type": "mcq",
+            "prompt": "How many brothers and sisters does Julie have?",
+            "choices": [
+              "One brother and one sister",
+              "Two brothers",
+              "No sisters"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u2l3-2",
+            "type": "mcq",
+            "prompt": "How old is Émilie?",
+            "choices": [
+              "16",
+              "6",
+              "19"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u2l3-3",
+            "type": "mcq",
+            "prompt": "« Tu as quel âge ? » means…",
+            "choices": [
+              "How old are you?",
+              "What's your name?",
+              "Where are you from?"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u2l3-4",
+            "type": "mcq",
+            "prompt": "How old is Caramel?",
+            "choices": [
+              "deux ans",
+              "douze ans",
+              "vingt ans"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Write about your family: brothers and sisters you have (or don't have), and the age of one person.",
+          "checklist": [
+            {
+              "label": "J'ai… or Je n'ai pas…",
+              "any": [
+                "j'ai",
+                "je n'ai pas",
+                "j'ai pas"
+              ]
+            },
+            {
+              "label": "Brother or sister",
+              "any": [
+                "frère",
+                "frères",
+                "sœur",
+                "sœurs",
+                "soeur",
+                "soeurs"
+              ]
+            },
+            {
+              "label": "An age (… ans)",
+              "any": [
+                "ans",
+                "an"
+              ]
+            }
+          ],
+          "model": "J'ai un frère. Je n'ai pas de sœur. Mon frère a vingt ans."
+        }
+      }
+    }
+  ]
+}

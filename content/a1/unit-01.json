@@ -1,0 +1,1479 @@
+{
+  "id": "a1-u01",
+  "level": "A1",
+  "number": 1,
+  "title": "Bonjour !",
+  "titleEn": "Hello!",
+  "summary": "Greet people, be polite, introduce yourself, and use the verb être (to be).",
+  "lessons": [
+    {
+      "id": "a1-u01-l01",
+      "title": "Salut, merci, au revoir",
+      "titleEn": "Greetings and politeness",
+      "goals": [
+        "Say hello and goodbye at any time of day",
+        "Use please, thank you and excuse me",
+        "Know when to use tu and when to use vous"
+      ],
+      "explanation": [
+        {
+          "type": "h",
+          "text": "Two ways to say \"you\""
+        },
+        {
+          "type": "p",
+          "text": "French has two words for “you”. **tu** is for one person you know well: friends, family, kids. **vous** is for someone you don't know, someone older or your boss — and it's always used for more than one person. When in doubt, use **vous**."
+        },
+        {
+          "type": "qc",
+          "text": "Quebecers switch to **tu** much faster than people in France — even with coworkers and store clerks. If someone in Québec says *tu* to you, they're being friendly, not rude."
+        },
+        {
+          "type": "h",
+          "text": "Hello and goodbye"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "French",
+            "English",
+            "When"
+          ],
+          "rows": [
+            [
+              "bonjour",
+              "hello, good morning",
+              "any time until evening"
+            ],
+            [
+              "bonsoir",
+              "good evening",
+              "evening"
+            ],
+            [
+              "salut",
+              "hi / bye",
+              "informal, with friends"
+            ],
+            [
+              "au revoir",
+              "goodbye",
+              "any time"
+            ],
+            [
+              "à demain",
+              "see you tomorrow",
+              ""
+            ],
+            [
+              "à bientôt",
+              "see you soon",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Always say **bonjour** when you walk into a shop, an office or a bus. Skipping it comes across as rude in French-speaking places."
+        },
+        {
+          "type": "h",
+          "text": "Being polite"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "French",
+            "English"
+          ],
+          "rows": [
+            [
+              "merci",
+              "thank you"
+            ],
+            [
+              "merci beaucoup",
+              "thank you very much"
+            ],
+            [
+              "s'il vous plaît",
+              "please (vous)"
+            ],
+            [
+              "s'il te plaît",
+              "please (tu)"
+            ],
+            [
+              "de rien",
+              "you're welcome"
+            ],
+            [
+              "excusez-moi",
+              "excuse me"
+            ],
+            [
+              "oui / non",
+              "yes / no"
+            ],
+            [
+              "monsieur / madame",
+              "sir / ma'am"
+            ]
+          ]
+        },
+        {
+          "type": "qc",
+          "text": "In Québec, people often answer *merci* with **bienvenue** (literally \"welcome\"). In France you'd hear *de rien* or *je vous en prie*. Both are understood everywhere."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Bonjour, madame !",
+              "en": "Hello, ma'am!"
+            },
+            {
+              "fr": "Merci beaucoup, monsieur.",
+              "en": "Thank you very much, sir."
+            },
+            {
+              "fr": "Salut, à demain !",
+              "en": "Bye, see you tomorrow!"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-bonjour",
+          "fr": "bonjour",
+          "en": [
+            "hello",
+            "good morning",
+            "good day"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-bonsoir",
+          "fr": "bonsoir",
+          "en": [
+            "good evening"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-salut",
+          "fr": "salut",
+          "en": [
+            "hi",
+            "bye",
+            "hey"
+          ],
+          "pos": "phrase",
+          "note": "informal"
+        },
+        {
+          "id": "v-au-revoir",
+          "fr": "au revoir",
+          "en": [
+            "goodbye",
+            "bye"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-a-demain",
+          "fr": "à demain",
+          "en": [
+            "see you tomorrow"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-a-bientot",
+          "fr": "à bientôt",
+          "en": [
+            "see you soon"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-merci",
+          "fr": "merci",
+          "en": [
+            "thank you",
+            "thanks"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-svp",
+          "fr": "s'il vous plaît",
+          "en": [
+            "please (formal)",
+            "please"
+          ],
+          "pos": "phrase",
+          "note": "with vous"
+        },
+        {
+          "id": "v-stp",
+          "fr": "s'il te plaît",
+          "en": [
+            "please (informal)",
+            "please"
+          ],
+          "pos": "phrase",
+          "note": "with tu"
+        },
+        {
+          "id": "v-de-rien",
+          "fr": "de rien",
+          "en": [
+            "you're welcome",
+            "no problem"
+          ],
+          "pos": "phrase",
+          "qc": "Quebecers also say « bienvenue »."
+        },
+        {
+          "id": "v-excusez-moi",
+          "fr": "excusez-moi",
+          "en": [
+            "excuse me"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-oui",
+          "fr": "oui",
+          "en": [
+            "yes"
+          ],
+          "pos": "other"
+        },
+        {
+          "id": "v-non",
+          "fr": "non",
+          "en": [
+            "no"
+          ],
+          "pos": "other"
+        },
+        {
+          "id": "v-monsieur",
+          "fr": "monsieur",
+          "en": [
+            "sir",
+            "mister",
+            "Mr."
+          ],
+          "pos": "other"
+        },
+        {
+          "id": "v-madame",
+          "fr": "madame",
+          "en": [
+            "ma'am",
+            "madam",
+            "Mrs."
+          ],
+          "pos": "other"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-bonjour-madame",
+          "fr": "Bonjour, madame !",
+          "en": "Hello, ma'am!"
+        },
+        {
+          "id": "s-salut-a-demain",
+          "fr": "Salut, à demain !",
+          "en": "Bye, see you tomorrow!",
+          "alt": [
+            "Au revoir, à demain !"
+          ]
+        },
+        {
+          "id": "s-merci-beaucoup-monsieur",
+          "fr": "Merci beaucoup, monsieur.",
+          "en": "Thank you very much, sir."
+        },
+        {
+          "id": "s-excusez-moi-madame",
+          "fr": "Excusez-moi, madame.",
+          "en": "Excuse me, ma'am."
+        },
+        {
+          "id": "s-oui-svp",
+          "fr": "Oui, s'il vous plaît.",
+          "en": "Yes, please.",
+          "alt": [
+            "Oui, s'il te plaît."
+          ]
+        },
+        {
+          "id": "s-non-merci",
+          "fr": "Non, merci.",
+          "en": "No, thank you.",
+          "alt": [
+            "Non merci."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u1l1-1",
+          "type": "mcq",
+          "prompt": "You walk into a bakery in Gatineau. What do you say first?",
+          "choices": [
+            "Bonjour !",
+            "Bonne nuit !",
+            "Au revoir !",
+            "De rien !"
+          ],
+          "answer": 0,
+          "explain": "Always open with bonjour."
+        },
+        {
+          "id": "x-u1l1-2",
+          "type": "mcq",
+          "prompt": "Which \"you\" do you use with a stranger at the bank?",
+          "choices": [
+            "tu",
+            "vous"
+          ],
+          "answer": 1,
+          "explain": "Strangers, bosses, older people → vous."
+        },
+        {
+          "id": "x-u1l1-3",
+          "type": "mcq",
+          "prompt": "Someone says « Merci ! ». A very Québécois reply is…",
+          "choices": [
+            "Bienvenue !",
+            "Bonsoir !",
+            "Salut !",
+            "Oui !"
+          ],
+          "answer": 0,
+          "explain": "In Québec, bienvenue works like \"you're welcome\". De rien works everywhere."
+        },
+        {
+          "id": "x-u1l1-4",
+          "type": "mcq",
+          "prompt": "It's 8 p.m. and you meet your neighbor. You say…",
+          "choices": [
+            "Bonsoir !",
+            "À demain !",
+            "Excusez-moi !"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u1l1-5",
+          "type": "fill",
+          "prompt": "Merci ___ !",
+          "answers": [
+            "beaucoup"
+          ],
+          "en": "Thank you very much!"
+        },
+        {
+          "id": "x-u1l1-6",
+          "type": "fill",
+          "prompt": "S'il ___ plaît, madame.",
+          "answers": [
+            "vous"
+          ],
+          "en": "Please, ma'am.",
+          "hint": "talking to a stranger"
+        },
+        {
+          "id": "x-u1l1-7",
+          "type": "fill",
+          "prompt": "Salut, à ___ !",
+          "answers": [
+            "demain"
+          ],
+          "en": "Bye, see you tomorrow!"
+        },
+        {
+          "id": "x-u1l1-8",
+          "type": "translate",
+          "en": "Goodbye, see you soon!",
+          "answers": [
+            "Au revoir, à bientôt !"
+          ]
+        },
+        {
+          "id": "x-u1l1-9",
+          "type": "translate",
+          "en": "Thank you, sir.",
+          "answers": [
+            "Merci, monsieur."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Bonjour, Gatineau",
+        "titleEn": "Hello, Gatineau",
+        "paragraphs": [
+          "It's a cold Saturday morning in November. You've just crossed the bridge from Ottawa into Gatineau, Québec — and suddenly everything is in French: the street signs, the shop windows, the conversations around you.",
+          "You're hungry, so you push open the door of a small bakery. It smells of fresh bread. Behind the counter, an older woman looks up and smiles. Her name tag says *Madame Tremblay*.",
+          "**Madame Tremblay:** {Bonjour !|Hello!}",
+          "You remember the first rule: always say *bonjour*. {Bonjour, madame.|Hello, ma'am.}",
+          "She nods, pleased. You point at a croissant in the window. {Un croissant, s'il vous plaît.|A croissant, please.}",
+          "She uses *vous* with you — you're a stranger, after all — and you used *s'il vous plaît* with her. Good start. She hands you a warm croissant. {Voilà !|Here you go!}",
+          "{Merci beaucoup !|Thank you very much!}",
+          "**Madame Tremblay:** {Bienvenue !|You're welcome!}",
+          "For a second you think she's welcoming you to Québec. Then you remember: here, *bienvenue* is also how people say *you're welcome*.",
+          "On your way out you almost bump into a man coming in. {Oh ! Excusez-moi !|Oh! Excuse me!} He smiles: {Pas de problème !|No problem!}",
+          "At the door you turn around. {Au revoir, madame !|Goodbye, ma'am!}",
+          "**Madame Tremblay:** {Au revoir ! À bientôt !|Goodbye! See you soon!}",
+          "Outside, your phone buzzes. It's a text from your friend Julie, who lives here in Gatineau: {Salut ! À demain ?|Hi! See you tomorrow?}",
+          "You type your very first French message: {Oui ! À demain !|Yes! See you tomorrow!}"
+        ],
+        "questions": [
+          {
+            "id": "q-u1l1-1",
+            "type": "mcq",
+            "prompt": "What is the first thing Madame Tremblay says?",
+            "choices": [
+              "Bonjour !",
+              "Salut !",
+              "Bonsoir !"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u1l1-2",
+            "type": "mcq",
+            "prompt": "Why do you and Madame Tremblay use vous with each other?",
+            "choices": [
+              "You're strangers",
+              "You're old friends",
+              "You're both children"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u1l1-3",
+            "type": "mcq",
+            "prompt": "When she says « Bienvenue ! », she means…",
+            "choices": [
+              "You're welcome",
+              "Welcome to Québec",
+              "Goodbye"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u1l1-4",
+            "type": "mcq",
+            "prompt": "What does Julie ask in her text?",
+            "choices": [
+              "See you tomorrow?",
+              "How are you?",
+              "What's your name?"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "You walk into a café in Gatineau. Write what you say to the server: greet them, order a coffee politely (un café), thank them, and say goodbye.",
+          "checklist": [
+            {
+              "label": "A greeting",
+              "any": [
+                "bonjour",
+                "bonsoir",
+                "salut",
+                "allô"
+              ]
+            },
+            {
+              "label": "Please",
+              "any": [
+                "s'il vous plaît",
+                "s'il te plaît"
+              ]
+            },
+            {
+              "label": "Thank you",
+              "any": [
+                "merci"
+              ]
+            },
+            {
+              "label": "Goodbye",
+              "any": [
+                "au revoir",
+                "à bientôt",
+                "à demain",
+                "bonne journée",
+                "salut"
+              ]
+            }
+          ],
+          "model": "Bonjour, madame ! Un café, s'il vous plaît. Merci beaucoup ! Au revoir, à bientôt !"
+        }
+      }
+    },
+    {
+      "id": "a1-u01-l02",
+      "title": "Je m'appelle…",
+      "titleEn": "Introducing yourself",
+      "goals": [
+        "Say your name and ask someone else's",
+        "Ask how someone is and answer",
+        "Say \"nice to meet you\""
+      ],
+      "explanation": [
+        {
+          "type": "h",
+          "text": "Your name"
+        },
+        {
+          "type": "p",
+          "text": "To give your name, say **Je m'appelle Austin** — literally \"I call myself Austin\". To ask someone's name:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Comment tu t'appelles ?",
+              "en": "What's your name? (tu)"
+            },
+            {
+              "fr": "Comment vous appelez-vous ?",
+              "en": "What's your name? (vous)"
+            },
+            {
+              "fr": "Je m'appelle Julie. Et toi ?",
+              "en": "My name is Julie. And you?"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "In everyday speech the question word often moves to the end: **Tu t'appelles comment ?** It means exactly the same thing."
+        },
+        {
+          "type": "h",
+          "text": "How are you?"
+        },
+        {
+          "type": "p",
+          "text": "**Ça va ?** (\"How's it going?\") is the everyday question — and **ça va** is also the answer (\"it's going fine\"). Add **bien** (well) or **très bien** (very well) to sound more natural."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Answer",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Ça va bien.",
+              "I'm doing well."
+            ],
+            [
+              "Très bien, merci.",
+              "Very well, thanks."
+            ],
+            [
+              "Pas mal.",
+              "Not bad."
+            ],
+            [
+              "Comme ci, comme ça.",
+              "So-so."
+            ],
+            [
+              "Pas très bien.",
+              "Not very well."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then bounce it back: **Et toi ?** (tu) or **Et vous ?** (vous)."
+        },
+        {
+          "type": "tip",
+          "text": "**Enchanté** means \"nice to meet you\". A woman writes **enchantée** — the extra *e* is silent, so it sounds the same."
+        },
+        {
+          "type": "qc",
+          "text": "In Québec, **Allô !** is a common casual \"hi\" — not just on the phone. And you'll often hear the answer *Ça va bien, toi ?*"
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-je-m-appelle",
+          "fr": "je m'appelle",
+          "en": [
+            "my name is",
+            "I am called"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-comment",
+          "fr": "comment",
+          "en": [
+            "how",
+            "what"
+          ],
+          "pos": "adv",
+          "note": "Comment tu t'appelles ? = What's your name?"
+        },
+        {
+          "id": "v-ca-va",
+          "fr": "ça va",
+          "en": [
+            "how's it going",
+            "how are you",
+            "I'm fine",
+            "fine",
+            "it's going well"
+          ],
+          "pos": "phrase",
+          "note": "a question (ça va ?) or an answer (ça va.)"
+        },
+        {
+          "id": "v-bien",
+          "fr": "bien",
+          "en": [
+            "well",
+            "good",
+            "fine"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-tres-bien",
+          "fr": "très bien",
+          "en": [
+            "very well",
+            "very good"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-pas-mal",
+          "fr": "pas mal",
+          "en": [
+            "not bad"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-comme-ci",
+          "fr": "comme ci, comme ça",
+          "en": [
+            "so-so",
+            "so so"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-et-toi",
+          "fr": "et toi ?",
+          "en": [
+            "and you? (informal)",
+            "and you",
+            "what about you"
+          ],
+          "pos": "phrase",
+          "note": "with tu"
+        },
+        {
+          "id": "v-et-vous",
+          "fr": "et vous ?",
+          "en": [
+            "and you? (formal)",
+            "and you",
+            "what about you"
+          ],
+          "pos": "phrase",
+          "note": "with vous"
+        },
+        {
+          "id": "v-enchante",
+          "fr": "enchanté",
+          "en": [
+            "nice to meet you",
+            "pleased to meet you"
+          ],
+          "alt": [
+            "enchantée"
+          ],
+          "pos": "phrase",
+          "note": "a woman writes enchantée"
+        },
+        {
+          "id": "v-allo",
+          "fr": "allô",
+          "en": [
+            "hi (Québec, casual)",
+            "hi",
+            "hello (on the phone)",
+            "hello"
+          ],
+          "pos": "phrase",
+          "qc": "Casual hello in Québec, not just on the phone."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-je-m-appelle-julie",
+          "fr": "Je m'appelle Julie.",
+          "en": "My name is Julie."
+        },
+        {
+          "id": "s-comment-tu-t-appelles",
+          "fr": "Comment tu t'appelles ?",
+          "en": "What's your name? (informal)",
+          "alt": [
+            "Tu t'appelles comment ?",
+            "Comment t'appelles-tu ?"
+          ]
+        },
+        {
+          "id": "s-comment-vous-appelez-vous",
+          "fr": "Comment vous appelez-vous ?",
+          "en": "What is your name? (formal)",
+          "alt": [
+            "Vous vous appelez comment ?"
+          ]
+        },
+        {
+          "id": "s-ca-va-bien-et-toi",
+          "fr": "Ça va bien, et toi ?",
+          "en": "I'm doing well, and you? (informal)",
+          "alt": [
+            "Ça va bien, toi ?",
+            "Je vais bien, et toi ?"
+          ]
+        },
+        {
+          "id": "s-tres-bien-merci",
+          "fr": "Très bien, merci.",
+          "en": "Very well, thank you."
+        },
+        {
+          "id": "s-enchante-julie",
+          "fr": "Enchanté, Julie !",
+          "en": "Nice to meet you, Julie!",
+          "alt": [
+            "Enchantée, Julie !"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u1l2-1",
+          "type": "mcq",
+          "prompt": "How do you politely ask a new coworker's name?",
+          "choices": [
+            "Comment vous appelez-vous ?",
+            "Comment ça va ?",
+            "Et toi ?"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u1l2-2",
+          "type": "mcq",
+          "prompt": "Julie writes « Enchantée ». Why the extra e?",
+          "choices": [
+            "Because she's a woman",
+            "Because it's a question",
+            "It's a typo"
+          ],
+          "answer": 0,
+          "explain": "Words describing a woman usually take an extra -e. Here it's silent."
+        },
+        {
+          "id": "x-u1l2-3",
+          "type": "mcq",
+          "prompt": "Someone asks « Ça va ? ». Which answer does NOT fit?",
+          "choices": [
+            "Je m'appelle Marc.",
+            "Ça va bien.",
+            "Pas mal, et toi ?"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u1l2-4",
+          "type": "fill",
+          "prompt": "Je m'___ Marc.",
+          "answers": [
+            "appelle"
+          ],
+          "en": "My name is Marc."
+        },
+        {
+          "id": "x-u1l2-5",
+          "type": "fill",
+          "prompt": "Comment tu t'___ ?",
+          "answers": [
+            "appelles"
+          ],
+          "en": "What's your name?"
+        },
+        {
+          "id": "x-u1l2-6",
+          "type": "fill",
+          "prompt": "Ça va ___, merci.",
+          "answers": [
+            "bien"
+          ],
+          "en": "I'm fine, thanks."
+        },
+        {
+          "id": "x-u1l2-7",
+          "type": "fill",
+          "prompt": "Pas mal, et ___ ?",
+          "answers": [
+            "toi"
+          ],
+          "en": "Not bad, and you? (informal)"
+        },
+        {
+          "id": "x-u1l2-8",
+          "type": "translate",
+          "en": "Not bad, and you? (formal)",
+          "answers": [
+            "Pas mal, et vous ?"
+          ]
+        },
+        {
+          "id": "x-u1l2-9",
+          "type": "translate",
+          "en": "So-so.",
+          "answers": [
+            "Comme ci, comme ça."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Julie",
+        "titleEn": "Julie",
+        "paragraphs": [
+          "The next morning you meet Julie at a café near the river. You've been friends online for years, but this is the first time you're meeting in person. You're a little nervous.",
+          "She spots you right away and waves. {Allô ! Ça va ?|Hi! How's it going?}",
+          "{Ça va bien ! Et toi ?|I'm doing well! And you?}",
+          "**Julie:** {Très bien !|Very well!} She gives you a big hug.",
+          "A young man walks over carrying two coffees. Julie switches to English for a second — “This is my cousin” — then straight back to French: {Lui, c'est Thomas.|This is Thomas.}",
+          "Thomas smiles and holds out his hand. {Salut ! Comment tu t'appelles ?|Hi! What's your name?}",
+          "Your turn. You take a breath. {Je m'appelle…|My name is…} — and you say your name.",
+          "**Thomas:** {Enchanté !|Nice to meet you!}",
+          "{Enchanté.|Nice to meet you.} (If you're a woman, you'd write *enchantée* — it sounds exactly the same.)",
+          "Julie claps. {Bravo ! Très bien !|Bravo! Very good!}",
+          "Notice that Thomas used *tu*, not *vous*. You're his cousin's friend and about his age, so *tu* is natural — especially in Québec.",
+          "Thomas sits down. {Ça va ? Pas trop fatigué ?|How are you? Not too tired?}",
+          "You think about the long drive yesterday. {Comme ci, comme ça.|So-so.}",
+          "**Julie:** {Pas mal pour un premier jour !|Not bad for a first day!}"
+        ],
+        "questions": [
+          {
+            "id": "q-u1l2-1",
+            "type": "mcq",
+            "prompt": "How does Julie say hi?",
+            "choices": [
+              "Allô !",
+              "Bonsoir !",
+              "Au revoir !"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u1l2-2",
+            "type": "mcq",
+            "prompt": "Thomas asks « Comment tu t'appelles ? ». He wants to know…",
+            "choices": [
+              "your name",
+              "how you are",
+              "where you're from"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u1l2-3",
+            "type": "mcq",
+            "prompt": "Why does Thomas use tu with you?",
+            "choices": [
+              "You're his cousin's friend and about his age",
+              "He's being rude",
+              "You're much older than him"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u1l2-4",
+            "type": "mcq",
+            "prompt": "How do you feel after the long drive?",
+            "choices": [
+              "Comme ci, comme ça",
+              "Très bien",
+              "Enchanté"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "You meet Julie's cousin for the first time. Say hi, give your name, ask his name, and ask how he's doing.",
+          "checklist": [
+            {
+              "label": "A greeting",
+              "any": [
+                "bonjour",
+                "salut",
+                "allô"
+              ]
+            },
+            {
+              "label": "Your name (je m'appelle)",
+              "any": [
+                "je m'appelle"
+              ]
+            },
+            {
+              "label": "Ask his name",
+              "any": [
+                "comment tu t'appelles",
+                "tu t'appelles comment",
+                "comment t'appelles-tu",
+                "comment vous appelez-vous"
+              ]
+            },
+            {
+              "label": "Ask how he is",
+              "any": [
+                "ça va",
+                "comment ça va"
+              ]
+            }
+          ],
+          "model": "Salut ! Je m'appelle Alex. Comment tu t'appelles ? Ça va ?"
+        }
+      }
+    },
+    {
+      "id": "a1-u01-l03",
+      "title": "Je suis…",
+      "titleEn": "The verb être (to be)",
+      "goals": [
+        "Conjugate être in the present",
+        "Say where you're from",
+        "Make adjectives agree with men and women"
+      ],
+      "explanation": [
+        {
+          "type": "p",
+          "text": "**être** (to be) is the most important verb in French. It's irregular, so you just learn it by heart."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "French",
+            "English"
+          ],
+          "rows": [
+            [
+              "je suis",
+              "I am"
+            ],
+            [
+              "tu es",
+              "you are (tu)"
+            ],
+            [
+              "il / elle / on est",
+              "he / she / we are"
+            ],
+            [
+              "nous sommes",
+              "we are"
+            ],
+            [
+              "vous êtes",
+              "you are (vous)"
+            ],
+            [
+              "ils / elles sont",
+              "they are"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "**on** literally means \"one\", but in everyday French it almost always means **we**. *On est fatigués* = We're tired. You'll hear *on* far more than *nous*."
+        },
+        {
+          "type": "p",
+          "text": "**ils** is for a group of men or a mixed group. **elles** is only for a group of women."
+        },
+        {
+          "type": "h",
+          "text": "Where you're from"
+        },
+        {
+          "type": "p",
+          "text": "Use **de** (from). Before a vowel it shortens to **d'**: *Je suis de Nashville*, but *Je suis d'Ottawa*."
+        },
+        {
+          "type": "h",
+          "text": "Adjectives agree"
+        },
+        {
+          "type": "p",
+          "text": "Describing a woman? Add **-e**. Describing a group? Add **-s**. Nationalities are **not** capitalized in French."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Man",
+            "Woman"
+          ],
+          "rows": [
+            [
+              "américain",
+              "américaine"
+            ],
+            [
+              "canadien",
+              "canadienne"
+            ],
+            [
+              "français",
+              "française"
+            ],
+            [
+              "québécois",
+              "québécoise"
+            ],
+            [
+              "fatigué",
+              "fatiguée"
+            ],
+            [
+              "content",
+              "contente"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Listen for the change: in *américain* the n is silent and nasal; in *américaine* you clearly hear the n."
+        },
+        {
+          "type": "qc",
+          "text": "People from Québec usually call themselves **Québécois** (or *Québécoise*). French speakers in Ontario call themselves **Franco-Ontariens** — Ottawa has a big Franco-Ontarian community."
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-etre",
+          "fr": "être",
+          "en": [
+            "to be"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-je-suis",
+          "fr": "je suis",
+          "en": [
+            "I am"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-tu-es",
+          "fr": "tu es",
+          "en": [
+            "you are (informal)",
+            "you are"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-il-est",
+          "fr": "il est",
+          "en": [
+            "he is",
+            "it is"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-elle-est",
+          "fr": "elle est",
+          "en": [
+            "she is",
+            "it is"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-nous-sommes",
+          "fr": "nous sommes",
+          "en": [
+            "we are"
+          ],
+          "alt": [
+            "on est"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-vous-etes",
+          "fr": "vous êtes",
+          "en": [
+            "you are (formal / plural)",
+            "you are"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-ils-sont",
+          "fr": "ils sont",
+          "en": [
+            "they are"
+          ],
+          "alt": [
+            "elles sont"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-americain",
+          "fr": "américain",
+          "en": [
+            "American"
+          ],
+          "alt": [
+            "américaine"
+          ],
+          "pos": "adj",
+          "note": "feminine: américaine"
+        },
+        {
+          "id": "v-canadien",
+          "fr": "canadien",
+          "en": [
+            "Canadian"
+          ],
+          "alt": [
+            "canadienne"
+          ],
+          "pos": "adj",
+          "note": "feminine: canadienne"
+        },
+        {
+          "id": "v-quebecois",
+          "fr": "québécois",
+          "en": [
+            "Quebecer",
+            "Québécois",
+            "from Quebec"
+          ],
+          "alt": [
+            "québécoise"
+          ],
+          "pos": "adj",
+          "note": "feminine: québécoise"
+        },
+        {
+          "id": "v-francais-adj",
+          "fr": "français",
+          "en": [
+            "French"
+          ],
+          "alt": [
+            "française"
+          ],
+          "pos": "adj",
+          "note": "feminine: française"
+        },
+        {
+          "id": "v-fatigue",
+          "fr": "fatigué",
+          "en": [
+            "tired"
+          ],
+          "alt": [
+            "fatiguée"
+          ],
+          "pos": "adj"
+        },
+        {
+          "id": "v-content",
+          "fr": "content",
+          "en": [
+            "happy",
+            "glad"
+          ],
+          "alt": [
+            "contente"
+          ],
+          "pos": "adj"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-je-suis-americain",
+          "fr": "Je suis américain.",
+          "en": "I am American.",
+          "alt": [
+            "Je suis américaine."
+          ]
+        },
+        {
+          "id": "s-julie-quebecoise",
+          "fr": "Julie est québécoise.",
+          "en": "Julie is from Quebec.",
+          "alt": [
+            "Julie est du Québec.",
+            "Julie vient du Québec."
+          ]
+        },
+        {
+          "id": "s-marc-ottawa",
+          "fr": "Marc est d'Ottawa.",
+          "en": "Marc is from Ottawa.",
+          "alt": [
+            "Marc vient d'Ottawa."
+          ]
+        },
+        {
+          "id": "s-nous-sommes-fatigues",
+          "fr": "Nous sommes fatigués.",
+          "en": "We are tired.",
+          "alt": [
+            "Nous sommes fatiguées.",
+            "On est fatigués.",
+            "On est fatigué.",
+            "On est fatiguées."
+          ]
+        },
+        {
+          "id": "s-tu-es-canadien",
+          "fr": "Tu es canadien ?",
+          "en": "Are you Canadian? (informal)",
+          "alt": [
+            "Tu es canadienne ?",
+            "Es-tu canadien ?",
+            "Es-tu canadienne ?",
+            "Est-ce que tu es canadien ?",
+            "Est-ce que tu es canadienne ?"
+          ]
+        },
+        {
+          "id": "s-ils-sont-contents",
+          "fr": "Ils sont contents.",
+          "en": "They are happy.",
+          "alt": [
+            "Elles sont contentes."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u1l3-1",
+          "type": "fill",
+          "prompt": "Je ___ fatigué.",
+          "answers": [
+            "suis"
+          ],
+          "en": "I am tired."
+        },
+        {
+          "id": "x-u1l3-2",
+          "type": "fill",
+          "prompt": "Tu ___ canadien ?",
+          "answers": [
+            "es"
+          ],
+          "en": "Are you Canadian?"
+        },
+        {
+          "id": "x-u1l3-3",
+          "type": "fill",
+          "prompt": "Elle ___ québécoise.",
+          "answers": [
+            "est"
+          ],
+          "en": "She is from Quebec."
+        },
+        {
+          "id": "x-u1l3-4",
+          "type": "fill",
+          "prompt": "Nous ___ américains.",
+          "answers": [
+            "sommes"
+          ],
+          "en": "We are American."
+        },
+        {
+          "id": "x-u1l3-5",
+          "type": "fill",
+          "prompt": "Vous ___ français ?",
+          "answers": [
+            "êtes"
+          ],
+          "en": "Are you French?"
+        },
+        {
+          "id": "x-u1l3-6",
+          "type": "fill",
+          "prompt": "Ils ___ contents.",
+          "answers": [
+            "sont"
+          ],
+          "en": "They are happy."
+        },
+        {
+          "id": "x-u1l3-7",
+          "type": "mcq",
+          "prompt": "Julie is talking about herself: « Je suis… »",
+          "choices": [
+            "canadienne",
+            "canadien"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u1l3-8",
+          "type": "mcq",
+          "prompt": "In everyday French, « on est » usually means…",
+          "choices": [
+            "we are",
+            "one is",
+            "they are"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u1l3-9",
+          "type": "translate",
+          "en": "I am from Ottawa.",
+          "answers": [
+            "Je suis d'Ottawa.",
+            "Je viens d'Ottawa."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "D'où viens-tu ?",
+        "titleEn": "Where are you from?",
+        "paragraphs": [
+          "In the afternoon, Julie's friend Marc joins you. He lives across the river in Ottawa and works in IT, like you.",
+          "**Julie:** {Marc, c'est mon ami. Il est d'Ottawa.|Marc is my friend. He's from Ottawa.}",
+          "Marc shakes your hand and asks if you're American: {Salut ! Tu es américain ?|Hi! Are you American?} (To a woman he'd say *américaine*.)",
+          "{Oui, je suis américain.|Yes, I'm American.}",
+          "**Julie:** {Moi, je suis québécoise. Marc, lui, il est franco-ontarien.|Me, I'm Québécoise. Marc, he's Franco-Ontarian.}",
+          "Marc explains — in English, thankfully — that Franco-Ontarians are French speakers who live in Ontario. {Nous sommes canadiens, mais on parle français.|We're Canadian, but we speak French.}",
+          "Then he yawns. {Je suis fatigué. On est fatigués, hein ?|I'm tired. We're tired, huh?}",
+          "**Julie:** {Non ! Moi, je suis contente !|No! Me, I'm happy!}",
+          "Two things to notice. Julie says *contente*, with an **-e**, because she's a woman. And Marc says *on est*, not *nous sommes* — in everyday conversation, almost everybody uses *on* for *we*.",
+          "The server comes by and looks at your empty cups. {Vous êtes contents ?|Are you all happy?}",
+          "He uses *vous* because he's talking to the whole table. {Oui, merci !|Yes, thank you!} you all answer together."
+        ],
+        "questions": [
+          {
+            "id": "q-u1l3-1",
+            "type": "mcq",
+            "prompt": "Where is Marc from?",
+            "choices": [
+              "Ottawa",
+              "Gatineau",
+              "Québec City"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u1l3-2",
+            "type": "mcq",
+            "prompt": "Julie says « je suis québécoise ». Why not « québécois »?",
+            "choices": [
+              "She's a woman",
+              "She's from Montréal",
+              "It's plural"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u1l3-3",
+            "type": "mcq",
+            "prompt": "« On est fatigués » means…",
+            "choices": [
+              "We're tired",
+              "They're tired",
+              "One is tired"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u1l3-4",
+            "type": "mcq",
+            "prompt": "Why does the server say « vous êtes »?",
+            "choices": [
+              "He's talking to the whole table",
+              "He's angry",
+              "He's talking only to Julie"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Write three sentences about the people in this chapter: where you're from, where Marc is from, and how Julie feels.",
+          "checklist": [
+            {
+              "label": "About you (je suis)",
+              "any": [
+                "je suis"
+              ]
+            },
+            {
+              "label": "About Marc",
+              "any": [
+                "marc est",
+                "il est"
+              ]
+            },
+            {
+              "label": "About Julie",
+              "any": [
+                "julie est",
+                "elle est"
+              ]
+            },
+            {
+              "label": "An adjective that agrees",
+              "any": [
+                "contente",
+                "content",
+                "américain",
+                "américaine",
+                "québécoise",
+                "fatigué",
+                "fatiguée",
+                "canadien",
+                "canadienne"
+              ]
+            }
+          ],
+          "model": "Je suis américain. Marc est d'Ottawa. Julie est contente."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+@import '@fontsource/spectral/latin-400.css';
+@import '@fontsource/spectral/latin-400-italic.css';
+@import '@fontsource/spectral/latin-600.css';
+@import '@fontsource/spectral/latin-700.css';
+@import '@fontsource/atkinson-hyperlegible-next/latin-400.css';
+@import '@fontsource/atkinson-hyperlegible-next/latin-600.css';
+@import '@fontsource/atkinson-hyperlegible-next/latin-700.css';
+
+/* Chaque Jour — a French classroom at night.
+   The surfaces are chalkboards; colour is chalk with a job:
+   blue chalk = French, pink chalk = the teacher's corrections,
+   mint = right, amber = almost, yellow chalk = what to do next. */
+:root {
+  color-scheme: dark;
+
+  --bg: #0f1513;
+  --board: #17201d;
+  --board-hi: #1e2925;
+  --well: #121a17;
+  --edge: #2a3632;
+  --edge-hi: #3a4943;
+
+  --chalk: #eef1ea;
+  --chalk-2: #c9d1ca;
+  --dim: #8e9b94;
+
+  --fr: #a3d4f5;
+  --fr-soft: rgba(163, 212, 245, 0.1);
+  --pen: #ff92a5;
+  --pen-soft: rgba(255, 146, 165, 0.1);
+  --good: #8fe0b3;
+  --good-soft: rgba(143, 224, 179, 0.1);
+  --almost: #f3c66d;
+  --almost-soft: rgba(243, 198, 109, 0.1);
+  --action: #f2dc7a;
+  --action-hi: #f8e79c;
+  --action-ink: #1b1e10;
+  --qc: #9db7ff;
+  --qc-soft: rgba(157, 183, 255, 0.08);
+
+  --serif: 'Spectral', Georgia, serif;
+  --sans: 'Atkinson Hyperlegible Next', system-ui, sans-serif;
+
+  --t-xs: 0.8rem;
+  --t-s: 0.9rem;
+  --t-m: 1rem;
+  --t-l: 1.25rem;
+  --t-xl: 1.563rem;
+  --t-2xl: 1.953rem;
+  --t-3xl: 2.441rem;
+  --t-4xl: 3.052rem;
+
+  --radius: 14px;
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--chalk);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+#app {
+  height: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  color: var(--chalk);
+  line-height: 1.15;
+  margin: 0;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0 0 0.75em;
+}
+
+strong {
+  color: #fff;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--action);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(242, 220, 122, 0.3);
+}
+
+/* A chalkboard: flat slate with a faint smudge of old chalk. */
+.board {
+  background:
+    radial-gradient(120% 80% at 15% 0%, rgba(255, 255, 255, 0.035), transparent 60%),
+    radial-gradient(90% 70% at 100% 100%, rgba(255, 255, 255, 0.02), transparent 60%),
+    var(--board);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+}
+
+.fr {
+  font-family: var(--serif);
+  color: var(--fr);
+}
+
+.btn {
+  border: none;
+  background: var(--action);
+  color: var(--action-ink);
+  padding: 0.7rem 1.4rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: var(--t-m);
+  min-height: 44px;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+  transition: background 0.12s, transform 0.12s;
+}
+
+.btn:hover {
+  background: var(--action-hi);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn.quiet {
+  background: transparent;
+  color: var(--chalk);
+  border: 1px solid var(--edge-hi);
+  box-shadow: none;
+}
+
+.btn.quiet:hover {
+  background: var(--board-hi);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.link {
+  background: none;
+  border: none;
+  color: var(--dim);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 0;
+  font-size: var(--t-s);
+}
+
+.link:hover {
+  color: var(--chalk);
+}
+
+.speak-btn {
+  border: none;
+  background: none;
+  color: var(--fr);
+  opacity: 0.8;
+  padding: 0.2rem 0.35rem;
+  border-radius: 6px;
+  font-size: 1.05em;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.speak-btn:hover {
+  opacity: 1;
+  background: var(--fr-soft);
+}
+
+kbd {
+  font-family: var(--sans);
+  font-size: var(--t-xs);
+  border: 1px solid var(--edge-hi);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  padding: 0 0.4em;
+  color: var(--chalk-2);
+  background: var(--well);
+}
+
+.page-title {
+  font-size: var(--t-3xl);
+  margin-bottom: 0.35rem;
+}
+
+.page-lead {
+  color: var(--dim);
+  max-width: 40rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

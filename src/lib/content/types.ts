@@ -1,0 +1,119 @@
+// Content format for Chaque Jour course units.
+// Units live in /content/<level>/unit-XX.json and are validated by scripts/validate-content.ts.
+
+export type Level = 'A1' | 'A2' | 'B1' | 'B2';
+
+/** A block of lesson explanation. Text fields support **bold** and *italic*. */
+export type Block =
+  | { type: 'p'; text: string }
+  | { type: 'h'; text: string }
+  | { type: 'examples'; items: { fr: string; en: string }[] }
+  | { type: 'table'; headers: string[]; rows: string[][] }
+  | { type: 'tip'; text: string }
+  /** A note about Québécois French. */
+  | { type: 'qc'; text: string };
+
+export interface VocabItem {
+  id: string;
+  /** French form as it should be typed, with article for nouns: "le livre", "l'ami (m)" is written fr: "l'ami", gender: "m". */
+  fr: string;
+  /** Accepted English meanings; the first is shown as the prompt. */
+  en: string[];
+  /** Other French forms accepted as correct (e.g. feminine form). */
+  alt?: string[];
+  gender?: 'm' | 'f';
+  pos?: 'noun' | 'verb' | 'adj' | 'adv' | 'phrase' | 'num' | 'pron' | 'prep' | 'other';
+  note?: string;
+  /** Québec usage note, e.g. a word Quebecers use instead. */
+  qc?: string;
+  /** Which review cards to make. Default "both". Numbers use "en2fr" (seeing "7" → typing "sept"). */
+  directions?: 'both' | 'en2fr' | 'fr2en';
+}
+
+export interface SentenceItem {
+  id: string;
+  fr: string;
+  en: string;
+  /** Other accepted French translations. */
+  alt?: string[];
+  note?: string;
+}
+
+export type Exercise =
+  | {
+      id: string;
+      type: 'mcq';
+      prompt: string;
+      choices: string[];
+      answer: number;
+      explain?: string;
+    }
+  | {
+      /** Fill in the blank. Use ___ in the prompt. Fill exercises also become review cards. */
+      id: string;
+      type: 'fill';
+      prompt: string;
+      answers: string[];
+      /** English meaning of the full sentence. */
+      en?: string;
+      hint?: string;
+      explain?: string;
+    }
+  | {
+      id: string;
+      type: 'translate';
+      en: string;
+      answers: string[];
+      explain?: string;
+    };
+
+/** One item of a writing task's checklist: met when the text contains any of the phrases. */
+export interface ChecklistItem {
+  label: string;
+  any: string[];
+}
+
+export interface WritingTask {
+  prompt: string;
+  checklist: ChecklistItem[];
+  /** A model answer shown after submitting. */
+  model: string;
+}
+
+/**
+ * A textbook chapter. Paragraphs are English narration with French woven in:
+ * write French as {français|English gloss}. **bold** and *italic* work outside the braces.
+ * Early chapters are mostly English; later ones mostly French.
+ */
+export interface Reading {
+  title: string;
+  titleEn: string;
+  paragraphs: string[];
+  /** Comprehension questions, done as homework. */
+  questions: Exercise[];
+  /** Writing homework. */
+  writing: WritingTask;
+}
+
+export interface Lesson {
+  id: string;
+  title: string;
+  titleEn: string;
+  goals: string[];
+  explanation: Block[];
+  vocab: VocabItem[];
+  sentences: SentenceItem[];
+  exercises: Exercise[];
+  /** The textbook chapter read in class before the lesson. */
+  reading?: Reading;
+}
+
+export interface Unit {
+  id: string;
+  level: Level;
+  number: number;
+  title: string;
+  titleEn: string;
+  summary: string;
+  lessons: Lesson[];
+}

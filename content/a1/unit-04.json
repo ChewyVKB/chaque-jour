@@ -1,0 +1,1498 @@
+{
+  "id": "a1-u04",
+  "level": "A1",
+  "number": 4,
+  "title": "Le temps",
+  "titleEn": "Time",
+  "summary": "Days, months and dates, numbers to 100, telling time, and the verb aller for plans.",
+  "lessons": [
+    {
+      "id": "a1-u04-l01",
+      "title": "Lundi, mardi…",
+      "titleEn": "Days of the week",
+      "goals": [
+        "Name the days of the week",
+        "Say today, tomorrow and yesterday",
+        "Say \"on Mondays\" versus \"on Monday\""
+      ],
+      "explanation": [
+        {
+          "type": "table",
+          "headers": [
+            "French",
+            "English"
+          ],
+          "rows": [
+            [
+              "lundi",
+              "Monday"
+            ],
+            [
+              "mardi",
+              "Tuesday"
+            ],
+            [
+              "mercredi",
+              "Wednesday"
+            ],
+            [
+              "jeudi",
+              "Thursday"
+            ],
+            [
+              "vendredi",
+              "Friday"
+            ],
+            [
+              "samedi",
+              "Saturday"
+            ],
+            [
+              "dimanche",
+              "Sunday"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Days are **not capitalized** in French, and the week starts on **lundi**."
+        },
+        {
+          "type": "p",
+          "text": "No word for *on*: **lundi** = on Monday (this one). Add **le** for a habit: **le lundi** = on Mondays."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Aujourd'hui, c'est lundi.",
+              "en": "Today is Monday."
+            },
+            {
+              "fr": "On est quel jour ?",
+              "en": "What day is it?"
+            },
+            {
+              "fr": "Je travaille le samedi.",
+              "en": "I work on Saturdays."
+            },
+            {
+              "fr": "À lundi !",
+              "en": "See you Monday!"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "**le jour** means *day* — and **chaque jour** means *every day*. That's the name of this app."
+        },
+        {
+          "type": "qc",
+          "text": "In Québec the weekend is **la fin de semaine** (literally \"the end of the week\"). In France it's *le week-end*. *Bonne fin de semaine !* = Have a good weekend!"
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-lundi",
+          "fr": "lundi",
+          "en": [
+            "Monday"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "v-mardi",
+          "fr": "mardi",
+          "en": [
+            "Tuesday"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "v-mercredi",
+          "fr": "mercredi",
+          "en": [
+            "Wednesday"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "v-jeudi",
+          "fr": "jeudi",
+          "en": [
+            "Thursday"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "v-vendredi",
+          "fr": "vendredi",
+          "en": [
+            "Friday"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "v-samedi",
+          "fr": "samedi",
+          "en": [
+            "Saturday"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "v-dimanche",
+          "fr": "dimanche",
+          "en": [
+            "Sunday"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "v-aujourd-hui",
+          "fr": "aujourd'hui",
+          "en": [
+            "today"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-demain",
+          "fr": "demain",
+          "en": [
+            "tomorrow"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-hier",
+          "fr": "hier",
+          "en": [
+            "yesterday"
+          ],
+          "pos": "adv"
+        },
+        {
+          "id": "v-jour",
+          "fr": "le jour",
+          "en": [
+            "the day",
+            "day"
+          ],
+          "gender": "m",
+          "pos": "noun"
+        },
+        {
+          "id": "v-semaine",
+          "fr": "la semaine",
+          "en": [
+            "the week",
+            "week"
+          ],
+          "gender": "f",
+          "pos": "noun"
+        },
+        {
+          "id": "v-fin-de-semaine",
+          "fr": "la fin de semaine",
+          "en": [
+            "the weekend",
+            "weekend"
+          ],
+          "alt": [
+            "le week-end",
+            "le weekend"
+          ],
+          "gender": "f",
+          "pos": "noun",
+          "qc": "Québec says la fin de semaine; France says le week-end."
+        },
+        {
+          "id": "v-chaque",
+          "fr": "chaque",
+          "en": [
+            "each",
+            "every"
+          ],
+          "pos": "adj",
+          "note": "chaque jour = every day"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-aujourd-hui-lundi",
+          "fr": "Aujourd'hui, c'est lundi.",
+          "en": "Today is Monday.",
+          "alt": [
+            "C'est lundi aujourd'hui.",
+            "On est lundi."
+          ]
+        },
+        {
+          "id": "s-quel-jour",
+          "fr": "On est quel jour ?",
+          "en": "What day is it?",
+          "alt": [
+            "Quel jour sommes-nous ?",
+            "Quel jour est-on ?",
+            "C'est quel jour ?",
+            "Quel jour on est ?"
+          ]
+        },
+        {
+          "id": "s-demain-samedi",
+          "fr": "Demain, c'est samedi.",
+          "en": "Tomorrow is Saturday."
+        },
+        {
+          "id": "s-travaille-le-lundi",
+          "fr": "Je travaille le lundi.",
+          "en": "I work on Mondays."
+        },
+        {
+          "id": "s-bonne-fin-de-semaine",
+          "fr": "Bonne fin de semaine !",
+          "en": "Have a good weekend!",
+          "alt": [
+            "Bon week-end !",
+            "Bon weekend !"
+          ]
+        },
+        {
+          "id": "s-chaque-jour",
+          "fr": "J'étudie le français chaque jour.",
+          "en": "I study French every day.",
+          "alt": [
+            "J'étudie le français tous les jours.",
+            "Chaque jour, j'étudie le français."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u4l1-1",
+          "type": "mcq",
+          "prompt": "Which day comes after mardi?",
+          "choices": [
+            "mercredi",
+            "jeudi",
+            "lundi"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u4l1-2",
+          "type": "mcq",
+          "prompt": "In Québec, the weekend is…",
+          "choices": [
+            "la fin de semaine",
+            "la semaine",
+            "le dimanche"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u4l1-3",
+          "type": "mcq",
+          "prompt": "« Je travaille le samedi » means…",
+          "choices": [
+            "I work on Saturdays",
+            "I'm working this Saturday"
+          ],
+          "answer": 0,
+          "explain": "le + day = every week."
+        },
+        {
+          "id": "x-u4l1-4",
+          "type": "fill",
+          "prompt": "Aujourd'hui, c'est vendredi. Demain, c'est ___.",
+          "answers": [
+            "samedi"
+          ],
+          "en": "Today is Friday. Tomorrow is…"
+        },
+        {
+          "id": "x-u4l1-5",
+          "type": "fill",
+          "prompt": "Aujourd'hui, c'est lundi. Demain, c'est ___.",
+          "answers": [
+            "mardi"
+          ],
+          "en": "Today is Monday. Tomorrow is…"
+        },
+        {
+          "id": "x-u4l1-6",
+          "type": "fill",
+          "prompt": "Le jour après jeudi, c'est ___.",
+          "answers": [
+            "vendredi"
+          ],
+          "en": "The day after Thursday is…"
+        },
+        {
+          "id": "x-u4l1-7",
+          "type": "translate",
+          "en": "See you Monday!",
+          "answers": [
+            "À lundi !"
+          ]
+        },
+        {
+          "id": "x-u4l1-8",
+          "type": "translate",
+          "en": "Tomorrow is Sunday.",
+          "answers": [
+            "Demain, c'est dimanche."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "La fin de semaine",
+        "titleEn": "The weekend",
+        "paragraphs": [
+          "{Aujourd'hui, c'est jeudi. Julie organise la fin de semaine.|Today is Thursday. Julie is planning the weekend.}",
+          "{Julie : « Vendredi soir, on mange chez Marc. Samedi, on joue au hockey… »|Julie: “Friday night, we're eating at Marc's. Saturday, we're playing hockey…”}",
+          "{« Au hockey ? Moi ? »|“Hockey? Me?”}",
+          "{Thomas : « Oui, toi ! Le samedi, on joue toujours au hockey. »|Thomas: “Yes, you! On Saturdays, we always play hockey.”}",
+          "*Le samedi*, with *le*, means every Saturday — it's their habit. *Samedi* on its own means this Saturday.",
+          "{Julie : « Et dimanche, tu pars… Lundi, tu travailles ? »|Julie: “And Sunday, you leave… Monday, are you working?”}",
+          "{« Non, je ne travaille pas lundi. Mardi, oui. »|“No, I'm not working Monday. Tuesday, yes.”}",
+          "{Marc : « Parfait ! Alors, bonne fin de semaine ! »|Marc: “Perfect! So, have a good weekend!”}",
+          "{Julie : « Marc ! Aujourd'hui, c'est jeudi ! »|Julie: “Marc! Today is Thursday!”}",
+          "{Tout le monde rit.|Everyone laughs.} Marc shrugs: {« Jeudi, vendredi… c'est presque la fin de semaine ! »|“Thursday, Friday… it's almost the weekend!”}"
+        ],
+        "questions": [
+          {
+            "id": "q-u4l1-1",
+            "type": "mcq",
+            "prompt": "What day is it today?",
+            "choices": [
+              "jeudi",
+              "vendredi",
+              "dimanche"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u4l1-2",
+            "type": "mcq",
+            "prompt": "What do they do every Saturday?",
+            "choices": [
+              "play hockey",
+              "go to a restaurant",
+              "eat at Marc's"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u4l1-3",
+            "type": "mcq",
+            "prompt": "Are you working on Monday?",
+            "choices": [
+              "No",
+              "Yes",
+              "Only in the morning"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u4l1-4",
+            "type": "mcq",
+            "prompt": "Why does everyone laugh at Marc?",
+            "choices": [
+              "It's only Thursday",
+              "He can't play hockey",
+              "He's late"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Write your plan for this week: what you do on three different days.",
+          "checklist": [
+            {
+              "label": "A day of the week",
+              "any": [
+                "lundi",
+                "mardi",
+                "mercredi",
+                "jeudi",
+                "vendredi",
+                "samedi",
+                "dimanche"
+              ]
+            },
+            {
+              "label": "An activity (an -er verb)",
+              "any": [
+                "je travaille",
+                "j'étudie",
+                "je joue",
+                "je regarde",
+                "je mange",
+                "j'écoute",
+                "je parle"
+              ]
+            },
+            {
+              "label": "The weekend",
+              "any": [
+                "la fin de semaine",
+                "le week-end",
+                "le weekend",
+                "samedi",
+                "dimanche"
+              ]
+            }
+          ],
+          "model": "Lundi, je travaille. Mercredi, j'étudie le français. Samedi, je joue au hockey avec mes amis."
+        }
+      }
+    },
+    {
+      "id": "a1-u04-l02",
+      "title": "Les mois et les nombres jusqu'à 100",
+      "titleEn": "Months and numbers to 100",
+      "goals": [
+        "Name the months",
+        "Count to 100, including the tricky 70–99",
+        "Say a date and your age"
+      ],
+      "explanation": [
+        {
+          "type": "h",
+          "text": "Months"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "rows": [
+            [
+              "janvier",
+              "mai",
+              "septembre"
+            ],
+            [
+              "février",
+              "juin",
+              "octobre"
+            ],
+            [
+              "mars",
+              "juillet",
+              "novembre"
+            ],
+            [
+              "avril",
+              "août",
+              "décembre"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Like days, months are **not capitalized**. Dates use **le** + number + month: *le 26 novembre*. The first of the month is **le premier**: *le premier janvier*."
+        },
+        {
+          "type": "h",
+          "text": "Numbers 21–100"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Number",
+            "French",
+            "How it's built"
+          ],
+          "rows": [
+            [
+              "21",
+              "vingt et un",
+              "20 and 1"
+            ],
+            [
+              "22",
+              "vingt-deux",
+              "20-2"
+            ],
+            [
+              "30, 40, 50",
+              "trente, quarante, cinquante",
+              ""
+            ],
+            [
+              "60",
+              "soixante",
+              ""
+            ],
+            [
+              "70",
+              "soixante-dix",
+              "60 + 10"
+            ],
+            [
+              "71",
+              "soixante et onze",
+              "60 and 11"
+            ],
+            [
+              "80",
+              "quatre-vingts",
+              "4 × 20"
+            ],
+            [
+              "81",
+              "quatre-vingt-un",
+              "4 × 20 + 1 (no s, no et)"
+            ],
+            [
+              "90",
+              "quatre-vingt-dix",
+              "4 × 20 + 10"
+            ],
+            [
+              "99",
+              "quatre-vingt-dix-neuf",
+              "4 × 20 + 19"
+            ],
+            [
+              "100",
+              "cent",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "**et** appears only in 21, 31, 41, 51, 61 and 71. Everything else uses a hyphen. (Since a 1990 spelling reform, hyphens everywhere are also correct: *vingt-et-un*.)"
+        },
+        {
+          "type": "qc",
+          "text": "Québec and France both say *soixante-dix* and *quatre-vingt-dix*. Belgium and Switzerland use *septante* and *nonante* — you may hear them on TV."
+        }
+      ],
+      "vocab": [
+        {
+          "id": "m-janvier",
+          "fr": "janvier",
+          "en": [
+            "January"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-fevrier",
+          "fr": "février",
+          "en": [
+            "February"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-mars",
+          "fr": "mars",
+          "en": [
+            "March"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-avril",
+          "fr": "avril",
+          "en": [
+            "April"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-mai",
+          "fr": "mai",
+          "en": [
+            "May"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-juin",
+          "fr": "juin",
+          "en": [
+            "June"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-juillet",
+          "fr": "juillet",
+          "en": [
+            "July"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-aout",
+          "fr": "août",
+          "en": [
+            "August"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-septembre",
+          "fr": "septembre",
+          "en": [
+            "September"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-octobre",
+          "fr": "octobre",
+          "en": [
+            "October"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-novembre",
+          "fr": "novembre",
+          "en": [
+            "November"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "m-decembre",
+          "fr": "décembre",
+          "en": [
+            "December"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "n-21",
+          "fr": "vingt et un",
+          "en": [
+            "21",
+            "twenty-one"
+          ],
+          "alt": [
+            "vingt-et-un"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-30",
+          "fr": "trente",
+          "en": [
+            "30",
+            "thirty"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-40",
+          "fr": "quarante",
+          "en": [
+            "40",
+            "forty"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-50",
+          "fr": "cinquante",
+          "en": [
+            "50",
+            "fifty"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-60",
+          "fr": "soixante",
+          "en": [
+            "60",
+            "sixty"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-70",
+          "fr": "soixante-dix",
+          "en": [
+            "70",
+            "seventy"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-80",
+          "fr": "quatre-vingts",
+          "en": [
+            "80",
+            "eighty"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-90",
+          "fr": "quatre-vingt-dix",
+          "en": [
+            "90",
+            "ninety"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        },
+        {
+          "id": "n-100",
+          "fr": "cent",
+          "en": [
+            "100",
+            "one hundred",
+            "a hundred"
+          ],
+          "pos": "num",
+          "directions": "en2fr"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-vingt-sept-ans",
+          "fr": "J'ai vingt-sept ans.",
+          "en": "I am twenty-seven years old.",
+          "alt": [
+            "J'ai 27 ans."
+          ]
+        },
+        {
+          "id": "s-anniversaire-mars",
+          "fr": "Mon anniversaire, c'est le premier mars.",
+          "en": "My birthday is March first.",
+          "alt": [
+            "Mon anniversaire est le premier mars.",
+            "Mon anniversaire, c'est le 1er mars."
+          ],
+          "note": "mon = my"
+        },
+        {
+          "id": "s-vingt-six-novembre",
+          "fr": "Aujourd'hui, c'est le vingt-six novembre.",
+          "en": "Today is November twenty-sixth.",
+          "alt": [
+            "Aujourd'hui, c'est le 26 novembre.",
+            "On est le vingt-six novembre.",
+            "On est le 26 novembre."
+          ]
+        },
+        {
+          "id": "s-trente-jours-avril",
+          "fr": "Il y a trente jours en avril.",
+          "en": "There are thirty days in April.",
+          "alt": [
+            "Il y a 30 jours en avril."
+          ]
+        },
+        {
+          "id": "s-quatre-vingt-dix-dollars",
+          "fr": "Ça coûte quatre-vingt-dix dollars.",
+          "en": "It costs ninety dollars.",
+          "alt": [
+            "Ça coûte 90 dollars.",
+            "Ça coûte 90 $."
+          ],
+          "note": "coûter = to cost"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u4l2-1",
+          "type": "mcq",
+          "prompt": "quatre-vingts =",
+          "choices": [
+            "80",
+            "24",
+            "48"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u4l2-2",
+          "type": "mcq",
+          "prompt": "soixante-quinze =",
+          "choices": [
+            "75",
+            "65",
+            "615"
+          ],
+          "answer": 0,
+          "explain": "60 + 15"
+        },
+        {
+          "id": "x-u4l2-3",
+          "type": "mcq",
+          "prompt": "« juillet » is…",
+          "choices": [
+            "July",
+            "June",
+            "January"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u4l2-4",
+          "type": "mcq",
+          "prompt": "quatre-vingt-douze =",
+          "choices": [
+            "92",
+            "82",
+            "412"
+          ],
+          "answer": 0,
+          "explain": "4 × 20 + 12"
+        },
+        {
+          "id": "x-u4l2-5",
+          "type": "fill",
+          "prompt": "60 + 10 = ___",
+          "answers": [
+            "soixante-dix"
+          ]
+        },
+        {
+          "id": "x-u4l2-6",
+          "type": "fill",
+          "prompt": "4 × 20 = ___",
+          "answers": [
+            "quatre-vingts"
+          ]
+        },
+        {
+          "id": "x-u4l2-7",
+          "type": "fill",
+          "prompt": "Noël, c'est le 25 ___.",
+          "answers": [
+            "décembre"
+          ],
+          "en": "Christmas is December 25th."
+        },
+        {
+          "id": "x-u4l2-8",
+          "type": "translate",
+          "en": "ninety-nine",
+          "answers": [
+            "quatre-vingt-dix-neuf"
+          ]
+        },
+        {
+          "id": "x-u4l2-9",
+          "type": "translate",
+          "en": "Today is January first.",
+          "answers": [
+            "Aujourd'hui, c'est le premier janvier.",
+            "On est le premier janvier."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Bonne fête, Julie !",
+        "titleEn": "Happy birthday, Julie!",
+        "paragraphs": [
+          "{Aujourd'hui, c'est le vingt-huit novembre. C'est l'anniversaire de Julie !|Today is November twenty-eighth. It's Julie's birthday!}",
+          "{Elle a trente ans.|She's thirty.}",
+          "{Avec Thomas, tu vas au dépanneur pour acheter un gâteau.|With Thomas, you go to the dépanneur to buy a cake.} In Québec, a *dépanneur* — or *dep* — is the corner store.",
+          "{Le caissier : « Le gâteau ? Ça coûte vingt-cinq dollars. »|The cashier: “The cake? It costs twenty-five dollars.”}",
+          "{Thomas : « Et les ballons ? »|Thomas: “And the balloons?”}",
+          "{« Huit dollars. »|“Eight dollars.”}",
+          "You add it up in French, slowly: {« Vingt-cinq et huit… trente-trois dollars. »|“Twenty-five and eight… thirty-three dollars.”}",
+          "{Le soir, tout le monde est chez Julie. Il y a un gâteau, des ballons et de la musique.|In the evening, everyone is at Julie's. There's a cake, balloons and music.}",
+          "{Tout le monde dit : « Bonne fête, Julie ! »|Everyone says: “Happy birthday, Julie!”} In Québec, *bonne fête* is the usual way to say happy birthday. In France you'd hear *joyeux anniversaire*.",
+          "{Julie : « Et toi, ton anniversaire, c'est quand ? »|Julie: “And you, when is your birthday?”}",
+          "{« C'est le… »|“It's the…”} — and you tell her the date: the number, then the month."
+        ],
+        "questions": [
+          {
+            "id": "q-u4l2-1",
+            "type": "mcq",
+            "prompt": "How old is Julie?",
+            "choices": [
+              "trente (30)",
+              "treize (13)",
+              "vingt (20)"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u4l2-2",
+            "type": "mcq",
+            "prompt": "How much is the cake?",
+            "choices": [
+              "25 $",
+              "33 $",
+              "8 $"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u4l2-3",
+            "type": "mcq",
+            "prompt": "In Québec, « Bonne fête ! » means…",
+            "choices": [
+              "Happy birthday!",
+              "Good party!",
+              "Have a good weekend!"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u4l2-4",
+            "type": "mcq",
+            "prompt": "What is a « dépanneur »?",
+            "choices": [
+              "a corner store",
+              "a bakery",
+              "a restaurant"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Write when your birthday is, how old you are, and today's date.",
+          "checklist": [
+            {
+              "label": "Your birthday (anniversaire)",
+              "any": [
+                "anniversaire"
+              ]
+            },
+            {
+              "label": "Your age (… ans)",
+              "any": [
+                "ans"
+              ]
+            },
+            {
+              "label": "A month",
+              "any": [
+                "janvier",
+                "février",
+                "mars",
+                "avril",
+                "mai",
+                "juin",
+                "juillet",
+                "août",
+                "septembre",
+                "octobre",
+                "novembre",
+                "décembre"
+              ]
+            },
+            {
+              "label": "Today (aujourd'hui)",
+              "any": [
+                "aujourd'hui"
+              ]
+            }
+          ],
+          "model": "Mon anniversaire, c'est le premier mars. J'ai vingt-huit ans. Aujourd'hui, c'est le trois décembre."
+        }
+      }
+    },
+    {
+      "id": "a1-u04-l03",
+      "title": "Je vais…",
+      "titleEn": "Aller, plans and telling time",
+      "goals": [
+        "Conjugate aller (to go)",
+        "Talk about plans with aller + verb",
+        "Ask and tell the time"
+      ],
+      "explanation": [
+        {
+          "type": "table",
+          "headers": [
+            "French",
+            "English"
+          ],
+          "rows": [
+            [
+              "je vais",
+              "I go / I'm going"
+            ],
+            [
+              "tu vas",
+              "you go (tu)"
+            ],
+            [
+              "il / elle / on va",
+              "he / she / we go"
+            ],
+            [
+              "nous allons",
+              "we go"
+            ],
+            [
+              "vous allez",
+              "you go (vous)"
+            ],
+            [
+              "ils / elles vont",
+              "they go"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Going to do something"
+        },
+        {
+          "type": "p",
+          "text": "**aller + infinitive** is the everyday future, exactly like English *going to*: **Je vais étudier** = I'm going to study. **On va manger** = We're going to eat."
+        },
+        {
+          "type": "h",
+          "text": "à + le = au"
+        },
+        {
+          "type": "p",
+          "text": "**à** joins with **le** and **les**: *à + le = **au*** (au bureau), *à + les = **aux***. **à la** and **à l'** stay as they are: *à la maison*."
+        },
+        {
+          "type": "h",
+          "text": "What time is it?"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "fr": "Quelle heure est-il ?",
+              "en": "What time is it?"
+            },
+            {
+              "fr": "Il est trois heures.",
+              "en": "It's three o'clock."
+            },
+            {
+              "fr": "Il est six heures et demie.",
+              "en": "It's half past six."
+            },
+            {
+              "fr": "Il est huit heures et quart.",
+              "en": "It's a quarter past eight."
+            },
+            {
+              "fr": "Il est midi. / Il est minuit.",
+              "en": "It's noon. / It's midnight."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Schedules, tickets and signs use the 24-hour clock, written with an **h**: *18 h 30* = 6:30 p.m."
+        },
+        {
+          "type": "qc",
+          "text": "In casual Québécois you may hear **je vas** or even **m'as** instead of *je vais* — *M'as y aller* = I'm gonna go. Understand it, but say and write *je vais*."
+        }
+      ],
+      "vocab": [
+        {
+          "id": "v-aller",
+          "fr": "aller",
+          "en": [
+            "to go"
+          ],
+          "pos": "verb"
+        },
+        {
+          "id": "v-je-vais",
+          "fr": "je vais",
+          "en": [
+            "I go",
+            "I am going",
+            "I'm going"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-tu-vas",
+          "fr": "tu vas",
+          "en": [
+            "you go (informal)",
+            "you go",
+            "you are going"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-il-va",
+          "fr": "il va",
+          "en": [
+            "he goes",
+            "he is going"
+          ],
+          "alt": [
+            "elle va",
+            "on va"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-nous-allons",
+          "fr": "nous allons",
+          "en": [
+            "we go",
+            "we are going"
+          ],
+          "alt": [
+            "on va"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-vous-allez",
+          "fr": "vous allez",
+          "en": [
+            "you go (formal / plural)",
+            "you go",
+            "you are going"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-ils-vont",
+          "fr": "ils vont",
+          "en": [
+            "they go",
+            "they are going"
+          ],
+          "alt": [
+            "elles vont"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-heure",
+          "fr": "l'heure",
+          "en": [
+            "the hour",
+            "the time",
+            "hour",
+            "time"
+          ],
+          "gender": "f",
+          "pos": "noun",
+          "note": "Il est trois heures = It's three o'clock"
+        },
+        {
+          "id": "v-quelle-heure",
+          "fr": "quelle heure est-il ?",
+          "en": [
+            "what time is it?",
+            "what time is it"
+          ],
+          "alt": [
+            "il est quelle heure ?"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-midi",
+          "fr": "midi",
+          "en": [
+            "noon",
+            "midday"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "v-minuit",
+          "fr": "minuit",
+          "en": [
+            "midnight"
+          ],
+          "pos": "noun"
+        },
+        {
+          "id": "v-et-demie",
+          "fr": "et demie",
+          "en": [
+            "half past",
+            "thirty"
+          ],
+          "pos": "phrase",
+          "note": "six heures et demie = 6:30"
+        },
+        {
+          "id": "v-et-quart",
+          "fr": "et quart",
+          "en": [
+            "quarter past",
+            "fifteen"
+          ],
+          "pos": "phrase"
+        },
+        {
+          "id": "v-ce-soir",
+          "fr": "ce soir",
+          "en": [
+            "tonight",
+            "this evening"
+          ],
+          "pos": "adv"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-vais-au-bureau",
+          "fr": "Je vais au bureau.",
+          "en": "I'm going to the office."
+        },
+        {
+          "id": "s-allons-maison",
+          "fr": "Nous allons à la maison.",
+          "en": "We are going home.",
+          "alt": [
+            "On va à la maison."
+          ]
+        },
+        {
+          "id": "s-quelle-heure",
+          "fr": "Quelle heure est-il ?",
+          "en": "What time is it?",
+          "alt": [
+            "Il est quelle heure ?"
+          ]
+        },
+        {
+          "id": "s-six-heures-et-demie",
+          "fr": "Il est six heures et demie.",
+          "en": "It's half past six.",
+          "alt": [
+            "Il est six heures trente.",
+            "Il est 6 h 30."
+          ]
+        },
+        {
+          "id": "s-etudier-ce-soir",
+          "fr": "Je vais étudier ce soir.",
+          "en": "I'm going to study tonight.",
+          "alt": [
+            "Ce soir, je vais étudier."
+          ]
+        },
+        {
+          "id": "s-julie-travailler-demain",
+          "fr": "Julie va travailler demain.",
+          "en": "Julie is going to work tomorrow.",
+          "alt": [
+            "Demain, Julie va travailler."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "x-u4l3-1",
+          "type": "fill",
+          "prompt": "Je ___ à Ottawa.",
+          "answers": [
+            "vais"
+          ],
+          "en": "I'm going to Ottawa."
+        },
+        {
+          "id": "x-u4l3-2",
+          "type": "fill",
+          "prompt": "Tu ___ au bureau ?",
+          "answers": [
+            "vas"
+          ],
+          "en": "Are you going to the office?"
+        },
+        {
+          "id": "x-u4l3-3",
+          "type": "fill",
+          "prompt": "Nous ___ manger.",
+          "answers": [
+            "allons"
+          ],
+          "en": "We're going to eat."
+        },
+        {
+          "id": "x-u4l3-4",
+          "type": "fill",
+          "prompt": "Ils ___ au Québec.",
+          "answers": [
+            "vont"
+          ],
+          "en": "They're going to Quebec."
+        },
+        {
+          "id": "x-u4l3-5",
+          "type": "fill",
+          "prompt": "Vous ___ étudier ?",
+          "answers": [
+            "allez"
+          ],
+          "en": "Are you going to study?"
+        },
+        {
+          "id": "x-u4l3-6",
+          "type": "mcq",
+          "prompt": "In « Je vais au bureau », au = …",
+          "choices": [
+            "à + le",
+            "à + la",
+            "en"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u4l3-7",
+          "type": "mcq",
+          "prompt": "« Je vais étudier » means…",
+          "choices": [
+            "I'm going to study",
+            "I studied",
+            "I study"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u4l3-8",
+          "type": "mcq",
+          "prompt": "18 h 30 is…",
+          "choices": [
+            "6:30 p.m.",
+            "8:30 a.m.",
+            "6:30 a.m."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "x-u4l3-9",
+          "type": "translate",
+          "en": "It's ten o'clock.",
+          "answers": [
+            "Il est dix heures."
+          ]
+        },
+        {
+          "id": "x-u4l3-10",
+          "type": "translate",
+          "en": "We are going to eat.",
+          "answers": [
+            "Nous allons manger.",
+            "On va manger."
+          ]
+        }
+      ],
+      "reading": {
+        "title": "À bientôt !",
+        "titleEn": "See you soon!",
+        "paragraphs": [
+          "{C'est dimanche. Il est six heures et demie du matin.|It's Sunday. It's half past six in the morning.}",
+          "{Aujourd'hui, tu vas à l'aéroport. Tu rentres aux États-Unis.|Today, you're going to the airport. You're going home to the United States.}",
+          "{Julie : « Ton avion, c'est à quelle heure ? »|Julie: “What time is your plane?”}",
+          "{« À dix heures. »|“At ten o'clock.”}",
+          "{Marc : « On va prendre un café avant ? »|Marc: “Shall we get a coffee first?”}",
+          "{À la boulangerie, Madame Tremblay est là.|At the bakery, Madame Tremblay is there.} {« Bonjour ! Encore vous ! »|“Hello! You again!”}",
+          "{« Bonjour, madame ! Un café, s'il vous plaît. Je vais à l'aéroport. »|“Hello, ma'am! A coffee, please. I'm going to the airport.”}",
+          "{Madame Tremblay : « Vous allez revenir ? »|Madame Tremblay: “Are you going to come back?”}",
+          "{« Oui ! Je vais étudier le français chaque jour. »|“Yes! I'm going to study French every day.”}",
+          "*Je vais étudier* — I'm going to study. *Aller* plus a verb is how French talks about plans.",
+          "{À la porte, Julie dit : « Bon voyage ! À bientôt ! »|At the door, Julie says: “Have a good trip! See you soon!”}",
+          "One week ago you could barely say *bonjour*. Now you can greet people, introduce yourself, count, talk about your family, your job and your plans — in French. {À bientôt, Gatineau.|See you soon, Gatineau.}"
+        ],
+        "questions": [
+          {
+            "id": "q-u4l3-1",
+            "type": "mcq",
+            "prompt": "What time is it at the start of the chapter?",
+            "choices": [
+              "6:30",
+              "10:00",
+              "noon"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u4l3-2",
+            "type": "mcq",
+            "prompt": "What time is your plane?",
+            "choices": [
+              "10:00",
+              "6:30",
+              "noon"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u4l3-3",
+            "type": "mcq",
+            "prompt": "« Je vais étudier » means…",
+            "choices": [
+              "I'm going to study",
+              "I studied",
+              "I study"
+            ],
+            "answer": 0
+          },
+          {
+            "id": "q-u4l3-4",
+            "type": "mcq",
+            "prompt": "« Vous allez revenir ? » — Madame Tremblay asks if you're going to…",
+            "choices": [
+              "come back",
+              "leave early",
+              "eat"
+            ],
+            "answer": 0
+          }
+        ],
+        "writing": {
+          "prompt": "Write your plans for tomorrow using aller + a verb, with at least one time of day.",
+          "checklist": [
+            {
+              "label": "Aller + verb (je vais…)",
+              "any": [
+                "je vais",
+                "on va",
+                "nous allons"
+              ]
+            },
+            {
+              "label": "A time",
+              "any": [
+                "heure",
+                "heures",
+                "midi",
+                "minuit",
+                "ce soir"
+              ]
+            },
+            {
+              "label": "Tomorrow (demain)",
+              "any": [
+                "demain"
+              ]
+            }
+          ],
+          "model": "Demain, je vais travailler à huit heures. À midi, je vais manger avec un ami. Ce soir, je vais étudier le français."
+        }
+      }
+    }
+  ]
+}
