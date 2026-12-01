@@ -236,7 +236,7 @@
       ],
       "speed": "clear",
       "minutes": 10,
-      "why": "A ten-minute animated classic from 1980. Roch Carrier tells how his mother ordered him a Toronto Maple Leafs sweater when all his friends wore the Montréal Canadiens' colours.",
+      "why": "A ten-minute animated classic from 1980, free to stream from the NFB. Roch Carrier tells how his mother ordered him a Toronto Maple Leafs sweater when all his friends wore the Montréal Canadiens' colours.",
       "tip": "Watch The Sweater in English first, then Le chandail in French. It's the hockey rivalry at the heart of Québec culture.",
       "url": "https://nfb.ca/film/chandail_le",
       "links": [
@@ -245,9 +245,8 @@
           "url": "https://nfb.ca/film/sweater"
         }
       ],
-      "free": false,
-      "availability": "everywhere",
-      "note": "The NFB sells it as an inexpensive digital copy."
+      "free": true,
+      "availability": "everywhere"
     },
     {
       "id": "aujourd-hui-l-histoire",
