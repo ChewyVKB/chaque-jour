@@ -40,7 +40,8 @@ The goal: take an English speaker from zero to **B2 / NCLC 7 in reading, writing
 - [ ] Microphone input with whisper.cpp (runs on the CPU, offline)
 - [ ] Pronunciation check: does Whisper understand you?
 - [ ] Minimal-pair drills (tu/tout, u/ou, nasal vowels)
-- [ ] A1 Units 5–8 (food and Québec meal names, family, home, the passé composé)
+- [x] A1 Units 5–8: food and ordering, Québec meal names, family and possessives, describing people, colours and winter clothes, apartments, faire, weather, the passé composé with avoir and être
+- [x] Textbook chapters 13–24: a second trip to Gatineau for the holidays, mostly in French
 
 ## Phase 3 — AI tutor (local, via Ollama)
 

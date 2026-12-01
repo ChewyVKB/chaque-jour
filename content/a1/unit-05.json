@@ -1,0 +1,295 @@
+{
+  "id": "a1-u05",
+  "level": "A1",
+  "number": 5,
+  "title": "À table !",
+  "titleEn": "Food and drink",
+  "summary": "Order politely, say “some” with du / de la / des, name meals the Québec way, and use boire and prendre.",
+  "lessons": [
+    {
+      "id": "a1-u05-l01",
+      "title": "Je voudrais un café",
+      "titleEn": "Ordering politely",
+      "goals": [
+        "Order politely with je voudrais",
+        "Say “some” with du, de la, de l' and des",
+        "Ask how much something costs"
+      ],
+      "explanation": [
+        { "type": "h", "text": "Ordering politely" },
+        { "type": "p", "text": "**Je voudrais…** means *I would like…* — the polite way to order anything. *Je veux* (I want) is correct French, but from a customer it sounds blunt." },
+        { "type": "examples", "items": [
+          { "fr": "Je voudrais un café, s'il vous plaît.", "en": "I'd like a coffee, please." },
+          { "fr": "Je voudrais du pain et du fromage.", "en": "I'd like some bread and cheese." },
+          { "fr": "C'est combien ?", "en": "How much is it?" }
+        ] },
+        { "type": "h", "text": "“Some”: du, de la, des" },
+        { "type": "p", "text": "English often says nothing before food: *I'd like bread*. French always needs an article. For an amount of something, use the **partitive**:" },
+        { "type": "table", "headers": ["", "French", "Example"], "rows": [
+          ["masculine", "du", "du pain, du café"],
+          ["feminine", "de la", "de la soupe"],
+          ["before a vowel", "de l'", "de l'eau"],
+          ["plural", "des", "des croissants"]
+        ] },
+        { "type": "tip", "text": "After a negative, every one of them becomes **de** (or **d'**): *Je ne veux pas **de** sucre.* It's the same rule you saw with *Je n'ai pas de voiture*." },
+        { "type": "qc", "text": "On Québec menus you'll see **breuvages** for drinks. In France the word is *boissons*. Both are understood." }
+      ],
+      "vocab": [
+        { "id": "v-je-voudrais", "fr": "je voudrais", "en": ["I would like", "I'd like"], "pos": "phrase" },
+        { "id": "v-cafe", "fr": "le café", "en": ["coffee", "the coffee"], "gender": "m", "pos": "noun" },
+        { "id": "v-the", "fr": "le thé", "en": ["tea", "the tea"], "gender": "m", "pos": "noun" },
+        { "id": "v-eau", "fr": "l'eau", "en": ["water", "the water"], "gender": "f", "pos": "noun" },
+        { "id": "v-pain", "fr": "le pain", "en": ["bread", "the bread"], "gender": "m", "pos": "noun" },
+        { "id": "v-lait", "fr": "le lait", "en": ["milk", "the milk"], "gender": "m", "pos": "noun" },
+        { "id": "v-sucre", "fr": "le sucre", "en": ["sugar", "the sugar"], "gender": "m", "pos": "noun" },
+        { "id": "v-croissant", "fr": "le croissant", "en": ["croissant", "the croissant"], "gender": "m", "pos": "noun" },
+        { "id": "v-soupe", "fr": "la soupe", "en": ["soup", "the soup"], "gender": "f", "pos": "noun" },
+        { "id": "v-fromage", "fr": "le fromage", "en": ["cheese", "the cheese"], "gender": "m", "pos": "noun" },
+        { "id": "v-combien", "fr": "combien", "en": ["how much", "how many"], "pos": "adv" },
+        { "id": "v-breuvage", "fr": "le breuvage", "en": ["drink (Québec)", "drink", "beverage"], "alt": ["la boisson"], "gender": "m", "pos": "noun", "qc": "Québec says le breuvage; France says la boisson." }
+      ],
+      "sentences": [
+        { "id": "s-voudrais-cafe", "fr": "Je voudrais un café, s'il vous plaît.", "en": "I'd like a coffee, please.", "alt": ["Un café, s'il vous plaît."] },
+        { "id": "s-pain-fromage", "fr": "Je voudrais du pain et du fromage.", "en": "I'd like some bread and cheese.", "alt": ["Je voudrais du pain et du fromage, s'il vous plaît."] },
+        { "id": "s-c-est-combien", "fr": "C'est combien ?", "en": "How much is it?", "alt": ["Ça coûte combien ?", "Combien ça coûte ?"] },
+        { "id": "s-the-lait", "fr": "Un thé avec du lait, s'il vous plaît.", "en": "A tea with milk, please." },
+        { "id": "s-pas-de-sucre", "fr": "Je ne veux pas de sucre.", "en": "I don't want sugar.", "alt": ["Je veux pas de sucre."] },
+        { "id": "s-de-la-soupe", "fr": "Il y a de la soupe ?", "en": "Is there any soup?", "alt": ["Est-ce qu'il y a de la soupe ?", "Y a-t-il de la soupe ?"] }
+      ],
+      "exercises": [
+        { "id": "x-u5l1-1", "type": "mcq", "prompt": "___ pain", "choices": ["du", "de la", "des"], "answer": 0 },
+        { "id": "x-u5l1-2", "type": "mcq", "prompt": "___ eau", "choices": ["de l'", "du", "de la"], "answer": 0, "explain": "eau starts with a vowel." },
+        { "id": "x-u5l1-3", "type": "mcq", "prompt": "Which is the most polite way to order?", "choices": ["Je voudrais un café.", "Je veux un café.", "Un café !"], "answer": 0 },
+        { "id": "x-u5l1-4", "type": "mcq", "prompt": "On a Québec menu, « breuvages » are…", "choices": ["drinks", "desserts", "breakfasts"], "answer": 0 },
+        { "id": "x-u5l1-5", "type": "fill", "prompt": "Je voudrais ___ soupe.", "answers": ["de la"], "en": "I'd like some soup." },
+        { "id": "x-u5l1-6", "type": "fill", "prompt": "Je voudrais ___ croissants.", "answers": ["des"], "en": "I'd like some croissants." },
+        { "id": "x-u5l1-7", "type": "fill", "prompt": "Je ne veux pas ___ lait.", "answers": ["de"], "en": "I don't want milk." },
+        { "id": "x-u5l1-8", "type": "translate", "en": "How much is it?", "answers": ["C'est combien ?", "Ça coûte combien ?", "Combien ça coûte ?"] },
+        { "id": "x-u5l1-9", "type": "translate", "en": "I'd like some water, please.", "answers": ["Je voudrais de l'eau, s'il vous plaît."] }
+      ],
+      "reading": {
+        "title": "Le retour",
+        "titleEn": "The return",
+        "paragraphs": [
+          "Six weeks later, you're back. {C'est décembre. Il y a de la neige partout à Gatineau.|It's December. There's snow everywhere in Gatineau.}",
+          "{Tu entres dans la boulangerie de Madame Tremblay.|You walk into Madame Tremblay's bakery.} {« Bonjour ! Encore vous ! Bienvenue ! »|“Hello! You again! Welcome!”}",
+          "{« Bonjour, madame ! Je voudrais un café, s'il vous plaît. »|“Hello, ma'am! I'd like a coffee, please.”} *Je voudrais* — I would like — is the polite way to order.",
+          "{« Avec du lait et du sucre ? »|“With milk and sugar?”} {« Du lait, oui. Pas de sucre, merci. »|“Milk, yes. No sugar, thanks.”}",
+          "Notice *du lait* — “some milk.” French needs that little word where English says nothing. And after *pas*, it becomes *de*: *pas de sucre*.",
+          "{« Et je voudrais du pain, aussi. Le pain aux raisins, c'est combien ? »|“And I'd like some bread, too. The raisin bread, how much is it?”} {« Quatre dollars. »|“Four dollars.”}",
+          "On the wall, a little sign says *Breuvages chauds*. {Au Québec, un breuvage, c'est une boisson.|In Québec, a « breuvage » is a drink.}",
+          "{Madame Tremblay : « Vous restez combien de temps ? »|Madame Tremblay: “How long are you staying?”} {« Deux semaines. Je suis ici pour les fêtes ! »|“Two weeks. I'm here for the holidays!”}",
+          "{« Les fêtes » : au Québec, c'est Noël et le jour de l'An.|« Les fêtes »: in Québec, that means Christmas and New Year's Day.}",
+          "{Elle sourit : « Bon séjour ! »|She smiles: “Have a good stay!”}"
+        ],
+        "questions": [
+          { "id": "q-u5l1-1", "type": "mcq", "prompt": "What do you order first?", "choices": ["un café", "une soupe", "du fromage"], "answer": 0 },
+          { "id": "q-u5l1-2", "type": "mcq", "prompt": "Do you take sugar?", "choices": ["No", "Yes", "Two sugars"], "answer": 0 },
+          { "id": "q-u5l1-3", "type": "mcq", "prompt": "How much is the raisin bread?", "choices": ["4 $", "14 $", "40 $"], "answer": 0 },
+          { "id": "q-u5l1-4", "type": "mcq", "prompt": "In Québec, « les fêtes » are…", "choices": ["Christmas and New Year's", "birthdays", "summer festivals"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Order breakfast at a café: politely ask for a drink and something to eat, using du / de la / des, and ask how much it costs.",
+          "checklist": [
+            { "label": "Je voudrais…", "any": ["je voudrais"] },
+            { "label": "du, de la, de l' or des", "any": ["du", "de la", "de l'", "des"] },
+            { "label": "How much (combien)", "any": ["combien"] },
+            { "label": "Please", "any": ["s'il vous plaît", "s'il te plaît"] }
+          ],
+          "model": "Bonjour ! Je voudrais un café et du pain, s'il vous plaît. C'est combien ?"
+        }
+      }
+    },
+    {
+      "id": "a1-u05-l02",
+      "title": "Déjeuner, dîner, souper",
+      "titleEn": "Meals, manger and boire",
+      "goals": [
+        "Name the meals the Québec way and the France way",
+        "Conjugate boire (to drink)",
+        "Choose between le café and du café"
+      ],
+      "explanation": [
+        { "type": "h", "text": "Three meals, two systems" },
+        { "type": "table", "headers": ["", "Québec", "France"], "rows": [
+          ["morning", "le déjeuner", "le petit-déjeuner"],
+          ["noon", "le dîner", "le déjeuner"],
+          ["evening", "le souper", "le dîner"]
+        ] },
+        { "type": "qc", "text": "French Canada kept the older names: **déjeuner, dîner, souper**. If a Quebecer invites you *pour dîner*, show up at noon! The words are verbs too: *on soupe à six heures*." },
+        { "type": "h", "text": "boire — to drink" },
+        { "type": "table", "headers": ["French", "English"], "rows": [
+          ["je bois", "I drink"],
+          ["tu bois", "you drink"],
+          ["il / elle / on boit", "he / she / we drink"],
+          ["nous buvons", "we drink"],
+          ["vous buvez", "you drink"],
+          ["ils / elles boivent", "they drink"]
+        ] },
+        { "type": "h", "text": "le café or du café?" },
+        { "type": "p", "text": "With **aimer, adorer, détester** you talk about a thing in general, so use **le / la / les**: *J'aime le café.* With **manger, boire, prendre, vouloir** you mean some of it, so use **du / de la / des**: *Je bois du café.*" }
+      ],
+      "vocab": [
+        { "id": "v-dejeuner", "fr": "le déjeuner", "en": ["breakfast (Québec)", "breakfast", "lunch (France)", "lunch"], "gender": "m", "pos": "noun" },
+        { "id": "v-diner", "fr": "le dîner", "en": ["lunch (Québec)", "lunch", "dinner (France)", "dinner"], "gender": "m", "pos": "noun" },
+        { "id": "v-souper", "fr": "le souper", "en": ["supper (Québec)", "supper", "dinner"], "gender": "m", "pos": "noun" },
+        { "id": "v-petit-dejeuner", "fr": "le petit-déjeuner", "en": ["breakfast (France)", "breakfast"], "gender": "m", "pos": "noun" },
+        { "id": "v-boire", "fr": "boire", "en": ["to drink"], "pos": "verb" },
+        { "id": "v-je-bois", "fr": "je bois", "en": ["I drink", "I am drinking", "I'm drinking"], "pos": "phrase" },
+        { "id": "v-nous-buvons", "fr": "nous buvons", "en": ["we drink", "we are drinking"], "alt": ["on boit"], "pos": "phrase" },
+        { "id": "v-ils-boivent", "fr": "ils boivent", "en": ["they drink", "they are drinking"], "alt": ["elles boivent"], "pos": "phrase" },
+        { "id": "v-poulet", "fr": "le poulet", "en": ["chicken", "the chicken"], "gender": "m", "pos": "noun" },
+        { "id": "v-poisson", "fr": "le poisson", "en": ["fish", "the fish"], "gender": "m", "pos": "noun" },
+        { "id": "v-legumes", "fr": "les légumes", "en": ["vegetables", "the vegetables"], "gender": "m", "pos": "noun" },
+        { "id": "v-jus", "fr": "le jus", "en": ["juice", "the juice"], "gender": "m", "pos": "noun" },
+        { "id": "v-biere", "fr": "la bière", "en": ["beer", "the beer"], "gender": "f", "pos": "noun" },
+        { "id": "v-vin", "fr": "le vin", "en": ["wine", "the wine"], "gender": "m", "pos": "noun" }
+      ],
+      "sentences": [
+        { "id": "s-souper-six-heures", "fr": "Au Québec, le souper est à six heures.", "en": "In Québec, supper is at six o'clock." },
+        { "id": "s-cafe-dejeuner", "fr": "Je bois du café au déjeuner.", "en": "I drink coffee at breakfast.", "note": "au déjeuner = at breakfast (Québec)" },
+        { "id": "s-poulet-legumes", "fr": "Nous mangeons du poulet et des légumes.", "en": "We're eating chicken and vegetables.", "alt": ["On mange du poulet et des légumes."] },
+        { "id": "s-tu-bois-biere", "fr": "Tu bois de la bière ?", "en": "Do you drink beer? (informal)", "alt": ["Est-ce que tu bois de la bière ?", "Bois-tu de la bière ?"] },
+        { "id": "s-pas-poisson", "fr": "Je n'aime pas le poisson.", "en": "I don't like fish.", "alt": ["J'aime pas le poisson."] },
+        { "id": "s-ils-boivent-jus", "fr": "Ils boivent du jus.", "en": "They are drinking juice.", "alt": ["Elles boivent du jus."] }
+      ],
+      "exercises": [
+        { "id": "x-u5l2-1", "type": "mcq", "prompt": "A Quebecer invites you « pour dîner ». When do you arrive?", "choices": ["At noon", "At 7 p.m.", "At 8 a.m."], "answer": 0 },
+        { "id": "x-u5l2-2", "type": "mcq", "prompt": "In France, « le déjeuner » is…", "choices": ["lunch", "breakfast", "the evening meal"], "answer": 0 },
+        { "id": "x-u5l2-3", "type": "mcq", "prompt": "J'aime ___ café.", "choices": ["le", "du", "de"], "answer": 0, "explain": "aimer talks about coffee in general → le." },
+        { "id": "x-u5l2-4", "type": "mcq", "prompt": "Je bois ___ café tous les matins. (some coffee)", "choices": ["du", "de la", "des"], "answer": 0 },
+        { "id": "x-u5l2-5", "type": "fill", "prompt": "Je ___ de l'eau. (boire)", "answers": ["bois"], "en": "I drink water." },
+        { "id": "x-u5l2-6", "type": "fill", "prompt": "Nous ___ du jus. (boire)", "answers": ["buvons"], "en": "We drink juice." },
+        { "id": "x-u5l2-7", "type": "fill", "prompt": "Vous ___ du vin ? (boire)", "answers": ["buvez"], "en": "Do you drink wine?" },
+        { "id": "x-u5l2-8", "type": "fill", "prompt": "Ils ___ de la bière. (boire)", "answers": ["boivent"], "en": "They drink beer." },
+        { "id": "x-u5l2-9", "type": "translate", "en": "I don't drink beer.", "answers": ["Je ne bois pas de bière.", "Je bois pas de bière."] }
+      ],
+      "reading": {
+        "title": "Le souper",
+        "titleEn": "Supper",
+        "paragraphs": [
+          "{Julie t'invite chez elle : « Viens souper samedi ! »|Julie invites you over: “Come for supper on Saturday!”}",
+          "{Samedi, tu arrives à midi.|On Saturday, you arrive at noon.} Thomas opens the door, surprised. {« Déjà ? Le souper, c'est à six heures ! »|“Already? Supper is at six o'clock!”}",
+          "You explain that in France, *le dîner* is the evening meal. Thomas laughs. {« Ici, on dit le déjeuner le matin, le dîner à midi et le souper le soir. »|“Here, we say déjeuner in the morning, dîner at noon and souper in the evening.”}",
+          "{« Alors, on dîne ensemble maintenant, et on soupe ce soir ! »|“So, we'll have lunch together now, and supper tonight!”}",
+          "{Le soir, il y a du poulet, des légumes et du pain. Julie boit du vin. Thomas boit de la bière.|In the evening, there's chicken, vegetables and bread. Julie drinks wine. Thomas drinks beer.}",
+          "{Julie : « Et toi, qu'est-ce que tu bois ? »|Julie: “And you, what are you drinking?”} {« Je bois de l'eau, merci. »|“I'm drinking water, thanks.”}",
+          "*Je bois, tu bois, il boit… nous buvons, vous buvez, ils boivent.* *Boire* is irregular, but you'll use it every day.",
+          "{Thomas : « Tu aimes le poulet ? »|Thomas: “Do you like chicken?”} {« J'adore le poulet ! Mais je n'aime pas le poisson. »|“I love chicken! But I don't like fish.”}",
+          "Notice the switch: *j'aime **le** poulet* (chicken in general), but *on mange **du** poulet* (some chicken, tonight).",
+          "{Pour le dessert, il y a un gâteau. Caramel, le chien, regarde le gâteau… très, très attentivement.|For dessert, there's a cake. Caramel, the dog, watches the cake… very, very carefully.}"
+        ],
+        "questions": [
+          { "id": "q-u5l2-1", "type": "mcq", "prompt": "Why is Thomas surprised when you arrive?", "choices": ["You came at noon, but supper is at six", "You're late", "You brought a dog"], "answer": 0 },
+          { "id": "q-u5l2-2", "type": "mcq", "prompt": "In Québec, « le dîner » is…", "choices": ["lunch", "the evening meal", "breakfast"], "answer": 0 },
+          { "id": "q-u5l2-3", "type": "mcq", "prompt": "What does Thomas drink?", "choices": ["de la bière", "du vin", "de l'eau"], "answer": 0 },
+          { "id": "q-u5l2-4", "type": "mcq", "prompt": "What don't you like?", "choices": ["le poisson", "le poulet", "le gâteau"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Describe what you eat and drink in a day, using the Québec names: déjeuner, dîner and souper.",
+          "checklist": [
+            { "label": "Déjeuner", "any": ["déjeuner"] },
+            { "label": "Dîner or souper", "any": ["dîner", "souper"] },
+            { "label": "Manger or boire", "any": ["je mange", "je bois", "on mange", "on boit"] },
+            { "label": "du, de la, de l' or des", "any": ["du", "de la", "de l'", "des"] }
+          ],
+          "model": "Au déjeuner, je mange du pain et je bois du café. Au dîner, je mange de la soupe. Au souper, je mange du poulet avec des légumes."
+        }
+      }
+    },
+    {
+      "id": "a1-u05-l03",
+      "title": "Au restaurant",
+      "titleEn": "At the restaurant: prendre",
+      "goals": [
+        "Conjugate prendre",
+        "Order a starter and a main course",
+        "Ask for the bill and understand tipping"
+      ],
+      "explanation": [
+        { "type": "h", "text": "prendre — to take, to have" },
+        { "type": "p", "text": "**prendre** means *to take*, and it's also what you say when ordering food or drink: *Je prends le poulet* = I'll have the chicken." },
+        { "type": "table", "headers": ["French", "English"], "rows": [
+          ["je prends", "I take / I'll have"],
+          ["tu prends", "you take"],
+          ["il / elle / on prend", "he / she / we take"],
+          ["nous prenons", "we take"],
+          ["vous prenez", "you take"],
+          ["ils / elles prennent", "they take"]
+        ] },
+        { "type": "tip", "text": "Watch out: in French, **l'entrée** is the *starter*, not the main course as in American English. The main course is **le plat principal**." },
+        { "type": "examples", "items": [
+          { "fr": "Une table pour deux, s'il vous plaît.", "en": "A table for two, please." },
+          { "fr": "Qu'est-ce que vous prenez ?", "en": "What are you having?" },
+          { "fr": "L'addition, s'il vous plaît.", "en": "The bill, please." }
+        ] },
+        { "type": "qc", "text": "In Québec and Ontario you'll often hear **la facture** for the bill. Tipping (**le pourboire**) at a sit-down restaurant is usually 15–20%, as you read in the Canada chapters." }
+      ],
+      "vocab": [
+        { "id": "v-prendre", "fr": "prendre", "en": ["to take", "to have (food or drink)"], "pos": "verb" },
+        { "id": "v-je-prends", "fr": "je prends", "en": ["I take", "I'll have", "I am taking"], "pos": "phrase" },
+        { "id": "v-nous-prenons", "fr": "nous prenons", "en": ["we take", "we'll have"], "alt": ["on prend"], "pos": "phrase" },
+        { "id": "v-ils-prennent", "fr": "ils prennent", "en": ["they take", "they'll have"], "alt": ["elles prennent"], "pos": "phrase" },
+        { "id": "v-menu", "fr": "le menu", "en": ["the menu", "menu"], "gender": "m", "pos": "noun" },
+        { "id": "v-entree", "fr": "l'entrée", "en": ["the starter", "starter", "the appetizer", "appetizer"], "gender": "f", "pos": "noun", "note": "not the main course!" },
+        { "id": "v-plat-principal", "fr": "le plat principal", "en": ["the main course", "main course"], "gender": "m", "pos": "noun" },
+        { "id": "v-dessert", "fr": "le dessert", "en": ["dessert", "the dessert"], "gender": "m", "pos": "noun" },
+        { "id": "v-addition", "fr": "l'addition", "en": ["the bill", "bill", "the check", "check"], "alt": ["la facture"], "gender": "f", "pos": "noun", "qc": "Québec and Ontario also say la facture." },
+        { "id": "v-pourboire", "fr": "le pourboire", "en": ["the tip", "tip"], "gender": "m", "pos": "noun" },
+        { "id": "v-table-pour-deux", "fr": "une table pour deux", "en": ["a table for two"], "pos": "phrase" },
+        { "id": "v-delicieux", "fr": "délicieux", "en": ["delicious"], "alt": ["délicieuse"], "pos": "adj" }
+      ],
+      "sentences": [
+        { "id": "s-table-deux", "fr": "Une table pour deux, s'il vous plaît.", "en": "A table for two, please." },
+        { "id": "s-vous-prenez", "fr": "Qu'est-ce que vous prenez ?", "en": "What are you having? (formal)", "alt": ["Vous prenez quoi ?"] },
+        { "id": "s-prends-poulet-biere", "fr": "Je prends le poulet et une bière.", "en": "I'll have the chicken and a beer." },
+        { "id": "s-prenons-dessert", "fr": "Nous prenons un dessert.", "en": "We'll have a dessert.", "alt": ["On prend un dessert."] },
+        { "id": "s-addition-svp", "fr": "L'addition, s'il vous plaît.", "en": "The bill, please.", "alt": ["La facture, s'il vous plaît."] },
+        { "id": "s-delicieux", "fr": "C'est délicieux !", "en": "It's delicious!" }
+      ],
+      "exercises": [
+        { "id": "x-u5l3-1", "type": "mcq", "prompt": "In French, « l'entrée » is…", "choices": ["the starter", "the main course", "the dessert"], "answer": 0 },
+        { "id": "x-u5l3-2", "type": "mcq", "prompt": "To ask for the bill in Québec, you'll often hear…", "choices": ["La facture, s'il vous plaît.", "Le pourboire, s'il vous plaît.", "L'entrée, s'il vous plaît."], "answer": 0 },
+        { "id": "x-u5l3-3", "type": "mcq", "prompt": "A usual tip at a sit-down restaurant in Canada is…", "choices": ["15–20%", "0%", "50%"], "answer": 0 },
+        { "id": "x-u5l3-4", "type": "fill", "prompt": "Je ___ le poisson. (prendre)", "answers": ["prends"], "en": "I'll have the fish." },
+        { "id": "x-u5l3-5", "type": "fill", "prompt": "Vous ___ un café ? (prendre)", "answers": ["prenez"], "en": "Will you have a coffee?" },
+        { "id": "x-u5l3-6", "type": "fill", "prompt": "Ils ___ le menu. (prendre)", "answers": ["prennent"], "en": "They take the menu." },
+        { "id": "x-u5l3-7", "type": "fill", "prompt": "Nous ___ une table pour quatre. (prendre)", "answers": ["prenons"], "en": "We'll take a table for four." },
+        { "id": "x-u5l3-8", "type": "translate", "en": "I'll have the soup, please.", "answers": ["Je prends la soupe, s'il vous plaît.", "Je voudrais la soupe, s'il vous plaît."] },
+        { "id": "x-u5l3-9", "type": "translate", "en": "It's delicious!", "answers": ["C'est délicieux !"] }
+      ],
+      "reading": {
+        "title": "La facture",
+        "titleEn": "The bill",
+        "paragraphs": [
+          "{Lundi, Marc t'invite au restaurant à Ottawa.|On Monday, Marc takes you to a restaurant in Ottawa.}",
+          "{Le serveur : « Bonsoir ! Une table pour deux ? »|The server: “Good evening! A table for two?”} {« Oui, merci. »|“Yes, thank you.”}",
+          "{Il donne le menu. Marc : « Qu'est-ce que tu prends ? »|He hands you the menus. Marc: “What are you having?”}",
+          "You point at the list of *entrées*: {« Je prends les pâtes… c'est une entrée ? »|“I'll have the pasta… that's an entrée?”}",
+          "Marc laughs. {« Non ! L'entrée, c'est avant le plat principal. Une petite soupe, une salade… »|“No! The entrée comes before the main course. A small soup, a salad…”} In French, *une entrée* is the starter — the opposite of American English.",
+          "{« D'accord. Alors, je prends une soupe, et les pâtes comme plat principal. »|“OK. Then I'll have a soup, and the pasta as my main course.”} {Marc prend le poulet. Vous prenez aussi une bière.|Marc has the chicken. You both have a beer, too.}",
+          "{« C'est délicieux ! »|“It's delicious!”}",
+          "{À la fin, Marc dit : « L'addition, s'il vous plaît ! » Ici, on entend aussi « la facture ».|At the end, Marc says: “The bill, please!” Here, you also hear « la facture ».}",
+          "{La facture : soixante dollars, plus les taxes. Marc calcule le pourboire : quinze pour cent.|The bill: sixty dollars, plus tax. Marc works out the tip: fifteen percent.}",
+          "{« C'est moi qui paie, » dit Marc. « Toi, tu paies le café demain ! »|“I'm paying,” says Marc. “You pay for coffee tomorrow!”}"
+        ],
+        "questions": [
+          { "id": "q-u5l3-1", "type": "mcq", "prompt": "In French, « une entrée » is…", "choices": ["a starter", "the main course", "a dessert"], "answer": 0 },
+          { "id": "q-u5l3-2", "type": "mcq", "prompt": "What do you have as your main course?", "choices": ["les pâtes", "le poulet", "la soupe"], "answer": 0 },
+          { "id": "q-u5l3-3", "type": "mcq", "prompt": "How much does Marc tip?", "choices": ["15%", "5%", "50%"], "answer": 0 },
+          { "id": "q-u5l3-4", "type": "mcq", "prompt": "Who pays for dinner?", "choices": ["Marc", "You", "The server"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Write a short restaurant scene: ask for a table, order a starter and a main course with prendre, and ask for the bill.",
+          "checklist": [
+            { "label": "A table for…", "any": ["une table pour"] },
+            { "label": "Order with prendre", "any": ["je prends", "nous prenons", "on prend"] },
+            { "label": "A starter (entrée)", "any": ["entrée"] },
+            { "label": "Ask for the bill", "any": ["l'addition", "la facture"] }
+          ],
+          "model": "Une table pour deux, s'il vous plaît. Je prends une soupe comme entrée et le poulet comme plat principal. L'addition, s'il vous plaît !"
+        }
+      }
+    }
+  ]
+}

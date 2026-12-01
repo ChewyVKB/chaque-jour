@@ -1,0 +1,280 @@
+{
+  "id": "a1-u08",
+  "level": "A1",
+  "number": 8,
+  "title": "Hier",
+  "titleEn": "Yesterday",
+  "summary": "The passé composé: talking about what you did, with avoir and with être, including the most common irregular verbs.",
+  "lessons": [
+    {
+      "id": "a1-u08-l01",
+      "title": "J'ai mangé",
+      "titleEn": "The passé composé with avoir",
+      "goals": [
+        "Talk about the past with avoir + past participle",
+        "Form the participle of any -er verb",
+        "Use time words like hier, ce matin and la semaine dernière"
+      ],
+      "explanation": [
+        { "type": "p", "text": "The **passé composé** is the everyday past tense. It has two parts: **avoir** in the present + the **past participle**." },
+        { "type": "p", "text": "For *-er* verbs, the participle is easy: drop *-er*, add **-é**. *manger → mangé, parler → parlé, regarder → regardé*. It sounds exactly like the infinitive." },
+        { "type": "table", "headers": ["French", "English"], "rows": [
+          ["j'ai parlé", "I spoke / I have spoken"],
+          ["tu as parlé", "you spoke"],
+          ["il / elle / on a parlé", "he / she / we spoke"],
+          ["nous avons parlé", "we spoke"],
+          ["vous avez parlé", "you spoke"],
+          ["ils / elles ont parlé", "they spoke"]
+        ] },
+        { "type": "tip", "text": "One French tense covers two English ones: **j'ai mangé** = *I ate* and *I have eaten*." },
+        { "type": "tip", "text": "In the negative, **ne… pas** wraps around *avoir*: *Je **n'**ai **pas** mangé.* Small adverbs like *déjà* and *beaucoup* go between avoir and the participle: *J'ai **déjà** mangé.*" },
+        { "type": "examples", "items": [
+          { "fr": "Hier soir, j'ai regardé un film.", "en": "Last night, I watched a movie." },
+          { "fr": "Nous avons beaucoup parlé.", "en": "We talked a lot." },
+          { "fr": "Je n'ai pas encore mangé.", "en": "I haven't eaten yet." }
+        ] }
+      ],
+      "vocab": [
+        { "id": "v-j-ai-mange", "fr": "j'ai mangé", "en": ["I ate", "I have eaten", "I've eaten"], "pos": "phrase" },
+        { "id": "v-j-ai-parle", "fr": "j'ai parlé", "en": ["I spoke", "I talked", "I have spoken"], "pos": "phrase" },
+        { "id": "v-j-ai-travaille", "fr": "j'ai travaillé", "en": ["I worked", "I have worked"], "pos": "phrase" },
+        { "id": "v-j-ai-regarde", "fr": "j'ai regardé", "en": ["I watched", "I looked at"], "pos": "phrase" },
+        { "id": "v-j-ai-ecoute", "fr": "j'ai écouté", "en": ["I listened", "I listened to"], "pos": "phrase" },
+        { "id": "v-j-ai-joue", "fr": "j'ai joué", "en": ["I played"], "pos": "phrase" },
+        { "id": "v-j-ai-etudie", "fr": "j'ai étudié", "en": ["I studied", "I have studied"], "pos": "phrase" },
+        { "id": "v-hier-soir", "fr": "hier soir", "en": ["last night", "yesterday evening"], "pos": "adv" },
+        { "id": "v-semaine-derniere", "fr": "la semaine dernière", "en": ["last week"], "pos": "adv" },
+        { "id": "v-ce-matin", "fr": "ce matin", "en": ["this morning"], "pos": "adv" },
+        { "id": "v-deja", "fr": "déjà", "en": ["already"], "pos": "adv" },
+        { "id": "v-pas-encore", "fr": "pas encore", "en": ["not yet"], "pos": "adv" }
+      ],
+      "sentences": [
+        { "id": "s-hier-poutine", "fr": "Hier, j'ai mangé une poutine.", "en": "Yesterday, I ate a poutine.", "alt": ["J'ai mangé une poutine hier."] },
+        { "id": "s-regarde-hockey", "fr": "Nous avons regardé le hockey hier soir.", "en": "We watched hockey last night.", "alt": ["On a regardé le hockey hier soir.", "Hier soir, nous avons regardé le hockey.", "Hier soir, on a regardé le hockey."] },
+        { "id": "s-etudie-ce-matin", "fr": "Tu as étudié ce matin ?", "en": "Did you study this morning? (informal)", "alt": ["Est-ce que tu as étudié ce matin ?", "As-tu étudié ce matin ?"] },
+        { "id": "s-pas-encore-mange", "fr": "Je n'ai pas encore mangé.", "en": "I haven't eaten yet.", "alt": ["J'ai pas encore mangé."] },
+        { "id": "s-marc-travaille", "fr": "Marc a travaillé la semaine dernière.", "en": "Marc worked last week.", "alt": ["La semaine dernière, Marc a travaillé."] },
+        { "id": "s-ont-parle-francais", "fr": "Ils ont parlé français !", "en": "They spoke French!", "alt": ["Elles ont parlé français !"] }
+      ],
+      "exercises": [
+        { "id": "x-u8l1-1", "type": "mcq", "prompt": "« J'ai mangé » can mean…", "choices": ["I ate and I have eaten", "only I am eating", "I will eat"], "answer": 0 },
+        { "id": "x-u8l1-2", "type": "mcq", "prompt": "The past participle of « parler » is…", "choices": ["parlé", "parlu", "parlait"], "answer": 0 },
+        { "id": "x-u8l1-3", "type": "fill", "prompt": "Hier, j'___ travaillé.", "answers": ["ai"], "en": "Yesterday, I worked." },
+        { "id": "x-u8l1-4", "type": "fill", "prompt": "Nous avons ___ la télé. (regarder)", "answers": ["regardé"], "en": "We watched TV." },
+        { "id": "x-u8l1-5", "type": "fill", "prompt": "Tu ___ écouté la radio ? (avoir)", "answers": ["as"], "en": "Did you listen to the radio?" },
+        { "id": "x-u8l1-6", "type": "fill", "prompt": "Ils ont ___ au hockey. (jouer)", "answers": ["joué"], "en": "They played hockey." },
+        { "id": "x-u8l1-7", "type": "fill", "prompt": "Je n'ai ___ mangé.", "answers": ["pas"], "en": "I didn't eat." },
+        { "id": "x-u8l1-8", "type": "translate", "en": "I studied French yesterday.", "answers": ["J'ai étudié le français hier.", "Hier, j'ai étudié le français."] },
+        { "id": "x-u8l1-9", "type": "translate", "en": "We talked a lot.", "answers": ["Nous avons beaucoup parlé.", "On a beaucoup parlé."] }
+      ],
+      "reading": {
+        "title": "Hier soir",
+        "titleEn": "Last night",
+        "paragraphs": [
+          "{Ce matin, Julie te demande : « Alors, hier soir ? »|This morning, Julie asks you: “So, last night?”} Last night you went to Marc's to watch hockey.",
+          "{« Hier soir, j'ai regardé le match de hockey chez Marc. »|“Last night, I watched the hockey game at Marc's.”}",
+          "*J'ai regardé* — I watched. *Avoir* + the past participle: for *-er* verbs, *-er* becomes *-é*. This is the *passé composé*, the everyday past tense.",
+          "{« On a mangé de la poutine et on a parlé de hockey… en français ! »|“We ate poutine and talked about hockey… in French!”}",
+          "{Julie : « Bravo ! Et les Sénateurs ont gagné ? »|Julie: “Bravo! And did the Senators win?”} {« Non, ils ont perdu. Marc n'a pas parlé pendant dix minutes. »|“No, they lost. Marc didn't say a word for ten minutes.”}",
+          "Look at the negative: *Marc **n'a pas** parlé* — *ne… pas* wraps around *avoir*, not the participle.",
+          "{« Et toi, Julie, qu'est-ce que tu as fait ? »|“And you, Julie, what did you do?”} {« J'ai travaillé, puis j'ai écouté de la musique. Tranquille. »|“I worked, then I listened to music. A quiet night.”}",
+          "{Thomas arrive : « Vous avez déjà mangé ? J'ai faim ! »|Thomas arrives: “Have you already eaten? I'm hungry!”} {« Non, pas encore. »|“No, not yet.”}"
+        ],
+        "questions": [
+          { "id": "q-u8l1-1", "type": "mcq", "prompt": "Where did you watch hockey?", "choices": ["at Marc's", "at Julie's", "at a bar"], "answer": 0 },
+          { "id": "q-u8l1-2", "type": "mcq", "prompt": "Did the Senators win?", "choices": ["No, they lost", "Yes", "It was a tie"], "answer": 0 },
+          { "id": "q-u8l1-3", "type": "mcq", "prompt": "What did Julie do last night?", "choices": ["She worked and listened to music", "She watched hockey", "She went skiing"], "answer": 0 },
+          { "id": "q-u8l1-4", "type": "mcq", "prompt": "In the passé composé, « ne… pas » goes around…", "choices": ["avoir", "the participle", "the whole sentence"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Write what you did yesterday: at least three sentences in the passé composé with avoir.",
+          "checklist": [
+            { "label": "J'ai…", "any": ["j'ai"] },
+            { "label": "An -er verb in the past", "any": ["mangé", "parlé", "travaillé", "regardé", "écouté", "joué", "étudié", "acheté", "cherché", "visité", "aimé"] },
+            { "label": "A time word", "any": ["hier", "hier soir", "ce matin", "la semaine dernière"] }
+          ],
+          "model": "Hier, j'ai travaillé de huit heures à cinq heures. Le soir, j'ai mangé du poulet et j'ai regardé un film. J'ai étudié le français."
+        }
+      }
+    },
+    {
+      "id": "a1-u08-l02",
+      "title": "J'ai fait, j'ai pris, j'ai vu",
+      "titleEn": "Irregular past participles",
+      "goals": [
+        "Use the most common irregular past participles",
+        "Ask someone what they did",
+        "Recognize casual Québec speech like t'as and pis"
+      ],
+      "explanation": [
+        { "type": "p", "text": "The most common verbs have irregular participles. There's no rule — you just learn them, and you'll use them every day." },
+        { "type": "table", "headers": ["Verb", "Participle", "Example"], "rows": [
+          ["faire", "fait", "J'ai fait mes devoirs."],
+          ["prendre", "pris", "J'ai pris un café."],
+          ["boire", "bu", "J'ai bu de l'eau."],
+          ["avoir", "eu", "J'ai eu une bonne semaine."],
+          ["être", "été", "J'ai été malade."],
+          ["voir", "vu", "J'ai vu un film."]
+        ] },
+        { "type": "examples", "items": [
+          { "fr": "Qu'est-ce que tu as fait hier ?", "en": "What did you do yesterday?" },
+          { "fr": "Tu as vu le match ?", "en": "Did you see the game?" }
+        ] },
+        { "type": "qc", "text": "In casual speech, **tu as** shrinks to **t'as**: *Qu'est-ce que t'as fait ?* And Quebecers often say **pis** for *puis* (and / so / then): *Pis, t'as aimé le film ?*" }
+      ],
+      "vocab": [
+        { "id": "v-voir", "fr": "voir", "en": ["to see"], "pos": "verb" },
+        { "id": "v-j-ai-fait", "fr": "j'ai fait", "en": ["I did", "I made", "I have done"], "pos": "phrase" },
+        { "id": "v-j-ai-pris", "fr": "j'ai pris", "en": ["I took", "I had (food or drink)"], "pos": "phrase" },
+        { "id": "v-j-ai-bu", "fr": "j'ai bu", "en": ["I drank", "I have drunk"], "pos": "phrase" },
+        { "id": "v-j-ai-eu", "fr": "j'ai eu", "en": ["I had", "I got", "I have had"], "pos": "phrase" },
+        { "id": "v-j-ai-ete", "fr": "j'ai été", "en": ["I was", "I have been"], "pos": "phrase" },
+        { "id": "v-j-ai-vu", "fr": "j'ai vu", "en": ["I saw", "I have seen"], "pos": "phrase" },
+        { "id": "v-film", "fr": "le film", "en": ["the movie", "movie", "the film", "film"], "gender": "m", "pos": "noun" },
+        { "id": "v-match", "fr": "le match", "en": ["the game", "game", "the match", "match"], "gender": "m", "pos": "noun" },
+        { "id": "v-voyage", "fr": "le voyage", "en": ["the trip", "trip", "the journey"], "gender": "m", "pos": "noun" },
+        { "id": "v-fete", "fr": "la fête", "en": ["the party", "party", "the holiday"], "gender": "f", "pos": "noun" }
+      ],
+      "sentences": [
+        { "id": "s-fait-hier", "fr": "Qu'est-ce que tu as fait hier ?", "en": "What did you do yesterday? (informal)", "alt": ["Qu'est-ce que t'as fait hier ?", "Tu as fait quoi hier ?", "T'as fait quoi hier ?"] },
+        { "id": "s-vu-film-julie", "fr": "J'ai vu un film avec Julie.", "en": "I saw a movie with Julie." },
+        { "id": "s-pris-cafe", "fr": "Nous avons pris un café.", "en": "We had a coffee.", "alt": ["On a pris un café."] },
+        { "id": "s-bu-beaucoup-cafe", "fr": "Il a bu beaucoup de café !", "en": "He drank a lot of coffee!", "note": "beaucoup de = a lot of" },
+        { "id": "s-eu-bonne-semaine", "fr": "J'ai eu une bonne semaine.", "en": "I had a good week." },
+        { "id": "s-vu-match", "fr": "Tu as vu le match ?", "en": "Did you see the game? (informal)", "alt": ["As-tu vu le match ?", "Est-ce que tu as vu le match ?", "T'as vu le match ?"] }
+      ],
+      "exercises": [
+        { "id": "x-u8l2-1", "type": "mcq", "prompt": "The past participle of « prendre » is…", "choices": ["pris", "prendu", "prené"], "answer": 0 },
+        { "id": "x-u8l2-2", "type": "mcq", "prompt": "The past participle of « voir » is…", "choices": ["vu", "voiré", "vi"], "answer": 0 },
+        { "id": "x-u8l2-3", "type": "mcq", "prompt": "In casual speech, « tu as » often becomes…", "choices": ["t'as", "tu'as", "t'ai"], "answer": 0 },
+        { "id": "x-u8l2-4", "type": "fill", "prompt": "J'ai ___ mes devoirs. (faire)", "answers": ["fait"], "en": "I did my homework." },
+        { "id": "x-u8l2-5", "type": "fill", "prompt": "Elle a ___ un thé. (prendre)", "answers": ["pris"], "en": "She had a tea." },
+        { "id": "x-u8l2-6", "type": "fill", "prompt": "Nous avons ___ de l'eau. (boire)", "answers": ["bu"], "en": "We drank water." },
+        { "id": "x-u8l2-7", "type": "fill", "prompt": "Vous avez ___ le film ? (voir)", "answers": ["vu"], "en": "Did you see the movie?" },
+        { "id": "x-u8l2-8", "type": "translate", "en": "I saw the game.", "answers": ["J'ai vu le match."] },
+        { "id": "x-u8l2-9", "type": "translate", "en": "What did you do? (formal)", "answers": ["Qu'est-ce que vous avez fait ?", "Vous avez fait quoi ?"] }
+      ],
+      "reading": {
+        "title": "Qu'est-ce que t'as fait ?",
+        "titleEn": "What did you do?",
+        "paragraphs": [
+          "{Vendredi, Thomas te texte : « Pis, qu'est-ce que t'as fait aujourd'hui ? »|On Friday, Thomas texts you: “So, what did you do today?”} *Pis* is casual Québécois for *puis* (so, and then); *t'as* is casual *tu as*.",
+          "{Tu réponds : « J'ai fait une promenade au marché By. »|You answer: “I went for a walk at the ByWard Market.”}",
+          "{« J'ai pris un café et j'ai vu des queues de castor ! »|“I had a coffee and I saw BeaverTails!”}",
+          "{Thomas : « Pis ? T'as eu une queue de castor ? »|Thomas: “And? Did you get a BeaverTail?”} {« Oui, j'ai eu une queue de castor à la cannelle. Délicieuse ! »|“Yes, I got a cinnamon BeaverTail. Delicious!”}",
+          "*Fait, pris, vu, eu, bu* — the most common verbs have irregular participles. You just learn them: *faire → fait, prendre → pris, voir → vu, avoir → eu, boire → bu*.",
+          "{Thomas : « Moi, j'ai été au bureau toute la journée. Ça a été long ! »|Thomas: “Me, I was at the office all day. It was a long one!”}",
+          "{« Ce soir, on voit un film ? »|“Shall we see a movie tonight?”} {« Oui ! Mais pas un film d'horreur, s'il te plaît ! »|“Yes! But not a horror movie, please!”}",
+          "{Le soir, vous avez vu une comédie québécoise. Tu as compris… la moitié. C'est mieux qu'en novembre !|That evening, you saw a Québec comedy. You understood… half of it. That's better than in November!}"
+        ],
+        "questions": [
+          { "id": "q-u8l2-1", "type": "mcq", "prompt": "Where did you go for a walk?", "choices": ["the ByWard Market", "Gatineau Park", "the airport"], "answer": 0 },
+          { "id": "q-u8l2-2", "type": "mcq", "prompt": "What did you eat?", "choices": ["a cinnamon BeaverTail", "a poutine", "a croissant"], "answer": 0 },
+          { "id": "q-u8l2-3", "type": "mcq", "prompt": "In casual Québec speech, « pis » means…", "choices": ["so, and then", "please", "fish"], "answer": 0 },
+          { "id": "q-u8l2-4", "type": "mcq", "prompt": "How much of the comedy did you understand?", "choices": ["about half", "everything", "nothing"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Text a friend about your day: what you did, what you ate or drank, and something you saw — using fait, pris or bu, and vu.",
+          "checklist": [
+            { "label": "J'ai fait…", "any": ["j'ai fait"] },
+            { "label": "J'ai pris… or j'ai bu…", "any": ["j'ai pris", "j'ai bu"] },
+            { "label": "J'ai vu…", "any": ["j'ai vu"] }
+          ],
+          "model": "Salut ! Aujourd'hui, j'ai fait une promenade. J'ai pris un café et j'ai vu un vieux film. Et toi ?"
+        }
+      }
+    },
+    {
+      "id": "a1-u08-l03",
+      "title": "Je suis allé",
+      "titleEn": "The passé composé with être",
+      "goals": [
+        "Use être with verbs of movement and staying",
+        "Make the participle agree with the subject",
+        "Tell the story of a trip"
+      ],
+      "explanation": [
+        { "type": "p", "text": "A small group of verbs — mostly about **moving** or **staying** — use **être** instead of avoir in the passé composé: *aller, venir, arriver, partir, entrer, sortir, rester, rentrer, naître, mourir*." },
+        { "type": "p", "text": "With être, the participle **agrees with the subject**, like an adjective: add **-e** for a woman, **-s** for a group." },
+        { "type": "table", "headers": ["French", "English"], "rows": [
+          ["je suis allé(e)", "I went"],
+          ["tu es allé(e)", "you went"],
+          ["il est allé / elle est allée", "he / she went"],
+          ["nous sommes allé(e)s", "we went"],
+          ["vous êtes allé(e)(s)", "you went"],
+          ["ils sont allés / elles sont allées", "they went"]
+        ] },
+        { "type": "examples", "items": [
+          { "fr": "Julie est arrivée à huit heures.", "en": "Julie arrived at eight o'clock." },
+          { "fr": "Nous sommes restés une semaine.", "en": "We stayed for a week." },
+          { "fr": "Je suis né en mars.", "en": "I was born in March." }
+        ] },
+        { "type": "qc", "text": "In fast Québécois speech, **je suis** often sounds like **chu**: *Chu allé au dépanneur* = I went to the corner store. Understand it; write *je suis*." }
+      ],
+      "vocab": [
+        { "id": "v-je-suis-alle", "fr": "je suis allé", "en": ["I went", "I have gone"], "alt": ["je suis allée"], "pos": "phrase" },
+        { "id": "v-je-suis-venu", "fr": "je suis venu", "en": ["I came"], "alt": ["je suis venue"], "pos": "phrase" },
+        { "id": "v-je-suis-arrive", "fr": "je suis arrivé", "en": ["I arrived"], "alt": ["je suis arrivée"], "pos": "phrase" },
+        { "id": "v-je-suis-parti", "fr": "je suis parti", "en": ["I left"], "alt": ["je suis partie"], "pos": "phrase" },
+        { "id": "v-je-suis-rentre", "fr": "je suis rentré", "en": ["I went home", "I came back", "I got home"], "alt": ["je suis rentrée"], "pos": "phrase" },
+        { "id": "v-je-suis-reste", "fr": "je suis resté", "en": ["I stayed"], "alt": ["je suis restée"], "pos": "phrase" },
+        { "id": "v-je-suis-ne", "fr": "je suis né", "en": ["I was born"], "alt": ["je suis née"], "pos": "phrase" },
+        { "id": "v-venir", "fr": "venir", "en": ["to come"], "pos": "verb" },
+        { "id": "v-partir", "fr": "partir", "en": ["to leave"], "pos": "verb" },
+        { "id": "v-arriver", "fr": "arriver", "en": ["to arrive"], "pos": "verb" },
+        { "id": "v-rester", "fr": "rester", "en": ["to stay"], "pos": "verb" }
+      ],
+      "sentences": [
+        { "id": "s-alle-gatineau", "fr": "Je suis allé à Gatineau la semaine dernière.", "en": "I went to Gatineau last week.", "alt": ["Je suis allée à Gatineau la semaine dernière.", "La semaine dernière, je suis allé à Gatineau.", "La semaine dernière, je suis allée à Gatineau."] },
+        { "id": "s-julie-arrivee", "fr": "Julie est arrivée à huit heures.", "en": "Julie arrived at eight o'clock.", "alt": ["Julie est arrivée à 8 h."] },
+        { "id": "s-restes-semaine", "fr": "Nous sommes restés une semaine.", "en": "We stayed for a week.", "alt": ["Nous sommes restées une semaine.", "On est restés une semaine.", "On est resté une semaine."] },
+        { "id": "s-partis-hier", "fr": "Ils sont partis hier.", "en": "They left yesterday.", "alt": ["Elles sont parties hier."] },
+        { "id": "s-ne-en-mars", "fr": "Je suis né en mars.", "en": "I was born in March.", "alt": ["Je suis née en mars."] },
+        { "id": "s-rentre-quand", "fr": "Tu es rentré quand ?", "en": "When did you get home? (informal)", "alt": ["Tu es rentrée quand ?", "Quand est-ce que tu es rentré ?", "Quand est-ce que tu es rentrée ?", "Quand es-tu rentré ?"] }
+      ],
+      "exercises": [
+        { "id": "x-u8l3-1", "type": "mcq", "prompt": "Which verb uses être in the passé composé?", "choices": ["aller", "manger", "regarder"], "answer": 0 },
+        { "id": "x-u8l3-2", "type": "mcq", "prompt": "Julie ___ allée au cinéma.", "choices": ["est", "a"], "answer": 0 },
+        { "id": "x-u8l3-3", "type": "mcq", "prompt": "Marc et Julie sont ___. (arrived)", "choices": ["arrivés", "arrivé", "arrivée"], "answer": 0, "explain": "A mixed group takes -s." },
+        { "id": "x-u8l3-4", "type": "fill", "prompt": "Je ___ allé à Ottawa. (être)", "answers": ["suis"], "en": "I went to Ottawa." },
+        { "id": "x-u8l3-5", "type": "fill", "prompt": "Elle est ___ à neuf heures. (partir)", "answers": ["partie"], "en": "She left at nine o'clock." },
+        { "id": "x-u8l3-6", "type": "fill", "prompt": "Nous sommes ___ à la maison. (rester)", "answers": ["restés", "restées"], "en": "We stayed home." },
+        { "id": "x-u8l3-7", "type": "fill", "prompt": "Ils ___ arrivés hier. (être)", "answers": ["sont"], "en": "They arrived yesterday." },
+        { "id": "x-u8l3-8", "type": "translate", "en": "I went to Montréal.", "answers": ["Je suis allé à Montréal.", "Je suis allée à Montréal."] },
+        { "id": "x-u8l3-9", "type": "translate", "en": "She came yesterday.", "answers": ["Elle est venue hier."] }
+      ],
+      "reading": {
+        "title": "Je suis venu, je suis resté",
+        "titleEn": "I came, I stayed",
+        "paragraphs": [
+          "{C'est ton dernier jour à Gatineau. Tu es arrivé il y a deux semaines… et tu es resté dehors dans la neige presque tous les jours !|It's your last day in Gatineau. You arrived two weeks ago… and you stayed out in the snow almost every day!} (A woman would write *arrivée, restée*.)",
+          "{Tu écris une carte postale à ta famille, en français :|You write a postcard to your family, in French:}",
+          "{« Je suis arrivé le 18 décembre. Je suis allé chez Julie pour Noël. »|“I arrived on December 18th. I went to Julie's for Christmas.”}",
+          "{« Je suis allé au restaurant avec Marc, et nous sommes allés patiner sur le canal. »|“I went to a restaurant with Marc, and we went skating on the canal.”}",
+          "{« Il a fait frette, mais je suis resté dehors tous les jours ! »|“It was freezing, but I stayed outside every day!”}",
+          "Notice the two helpers: *il **a** fait* (avoir), but *je **suis** allé, je **suis** resté* (être). Verbs of moving and staying — *aller, venir, arriver, partir, rester, rentrer* — use *être*, and the participle agrees like an adjective.",
+          "{À l'aéroport, Julie, Thomas et Marc sont venus te dire au revoir.|At the airport, Julie, Thomas and Marc came to say goodbye.}",
+          "{Julie : « Tu reviens quand ? »|Julie: “When are you coming back?”} You don't hesitate: {« Je ne sais pas encore. Mais un jour, je vais rester. »|“I don't know yet. But one day, I'm going to stay.”}",
+          "{L'avion est parti à dix heures. Par la fenêtre, tu as vu la rivière, la neige, et Gatineau, toute blanche.|The plane left at ten o'clock. Through the window, you saw the river, the snow, and Gatineau, all white.}",
+          "{Fin du deuxième voyage.|End of the second trip.} *À suivre…* — to be continued."
+        ],
+        "questions": [
+          { "id": "q-u8l3-1", "type": "mcq", "prompt": "When did you arrive?", "choices": ["December 18th", "December 25th", "January 2nd"], "answer": 0 },
+          { "id": "q-u8l3-2", "type": "mcq", "prompt": "Which helper verb does « aller » use in the passé composé?", "choices": ["être", "avoir"], "answer": 0 },
+          { "id": "q-u8l3-3", "type": "mcq", "prompt": "Who came to the airport?", "choices": ["Julie, Thomas and Marc", "Only Julie", "Madame Tremblay"], "answer": 0 },
+          { "id": "q-u8l3-4", "type": "mcq", "prompt": "What do you tell Julie?", "choices": ["One day, I'm going to stay", "I'm never coming back", "I'll be back next week"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Write a postcard about a trip, real or imagined: when you arrived, where you went, how long you stayed, and when you left.",
+          "checklist": [
+            { "label": "Je suis arrivé(e)…", "any": ["je suis arrivé", "je suis arrivée", "nous sommes arrivés", "nous sommes arrivées"] },
+            { "label": "Je suis allé(e)…", "any": ["je suis allé", "je suis allée", "nous sommes allés", "nous sommes allées", "on est allés"] },
+            { "label": "Je suis resté(e)…", "any": ["je suis resté", "je suis restée", "nous sommes restés", "nous sommes restées"] },
+            { "label": "Je suis parti(e) or rentré(e)…", "any": ["je suis parti", "je suis partie", "je suis rentré", "je suis rentrée"] }
+          ],
+          "model": "Je suis arrivé à Québec le 3 juillet. Je suis allé au Château Frontenac. Je suis resté une semaine. Je suis parti le 10 juillet, très content !"
+        }
+      }
+    }
+  ]
+}

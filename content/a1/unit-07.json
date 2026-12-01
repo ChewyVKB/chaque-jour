@@ -1,0 +1,280 @@
+{
+  "id": "a1-u07",
+  "level": "A1",
+  "number": 7,
+  "title": "Chez moi",
+  "titleEn": "At home",
+  "summary": "Rooms and where things are, the verb faire for chores and activities, and talking about the weather and the seasons.",
+  "lessons": [
+    {
+      "id": "a1-u07-l01",
+      "title": "Mon appartement",
+      "titleEn": "Rooms and where things are",
+      "goals": [
+        "Name the rooms of a home",
+        "Say where things are with sur, sous, dans, devant, derrière, à côté de",
+        "Understand a Québec apartment ad"
+      ],
+      "explanation": [
+        { "type": "h", "text": "Where is it?" },
+        { "type": "table", "headers": ["French", "English"], "rows": [
+          ["sur", "on"],
+          ["sous", "under"],
+          ["dans", "in"],
+          ["devant", "in front of"],
+          ["derrière", "behind"],
+          ["à côté de", "next to"],
+          ["entre", "between"]
+        ] },
+        { "type": "tip", "text": "**de** joins with **le** and **les**, just like **à** does: *à côté **du** salon* (de + le), *à côté **des** chambres* (de + les). But *à côté **de la** cuisine* stays as it is." },
+        { "type": "examples", "items": [
+          { "fr": "Le chat est sous le lit.", "en": "The cat is under the bed." },
+          { "fr": "La cuisine est à côté du salon.", "en": "The kitchen is next to the living room." },
+          { "fr": "Il y a deux chambres dans l'appartement.", "en": "There are two bedrooms in the apartment." }
+        ] },
+        { "type": "qc", "text": "Québec apartments are counted in rooms, and the bathroom counts as a half. A **3 ½** has one bedroom; a **4 ½** usually has two bedrooms, a living room and a kitchen. And most leases (**le bail**) run from July 1." }
+      ],
+      "vocab": [
+        { "id": "v-appartement", "fr": "l'appartement", "en": ["the apartment", "apartment"], "gender": "m", "pos": "noun" },
+        { "id": "v-chambre", "fr": "la chambre", "en": ["the bedroom", "bedroom"], "gender": "f", "pos": "noun" },
+        { "id": "v-cuisine", "fr": "la cuisine", "en": ["the kitchen", "kitchen", "cooking"], "gender": "f", "pos": "noun" },
+        { "id": "v-salle-de-bain", "fr": "la salle de bain", "en": ["the bathroom", "bathroom"], "alt": ["la salle de bains"], "gender": "f", "pos": "noun" },
+        { "id": "v-salon", "fr": "le salon", "en": ["the living room", "living room"], "gender": "m", "pos": "noun" },
+        { "id": "v-lit", "fr": "le lit", "en": ["the bed", "bed"], "gender": "m", "pos": "noun" },
+        { "id": "v-sur", "fr": "sur", "en": ["on", "on top of"], "pos": "prep" },
+        { "id": "v-sous", "fr": "sous", "en": ["under"], "pos": "prep" },
+        { "id": "v-devant", "fr": "devant", "en": ["in front of"], "pos": "prep" },
+        { "id": "v-derriere", "fr": "derrière", "en": ["behind"], "pos": "prep" },
+        { "id": "v-a-cote-de", "fr": "à côté de", "en": ["next to", "beside"], "pos": "prep" },
+        { "id": "v-loyer", "fr": "le loyer", "en": ["the rent", "rent"], "gender": "m", "pos": "noun" }
+      ],
+      "sentences": [
+        { "id": "s-deux-chambres", "fr": "Il y a deux chambres dans l'appartement.", "en": "There are two bedrooms in the apartment." },
+        { "id": "s-chat-sous-lit", "fr": "Le chat est sous le lit.", "en": "The cat is under the bed." },
+        { "id": "s-ordi-sur-table", "fr": "Mon ordinateur est sur la table.", "en": "My computer is on the table." },
+        { "id": "s-cuisine-cote-salon", "fr": "La cuisine est à côté du salon.", "en": "The kitchen is next to the living room." },
+        { "id": "s-loyer-combien", "fr": "Le loyer, c'est combien ?", "en": "How much is the rent?", "alt": ["C'est combien, le loyer ?", "Le loyer est de combien ?"] },
+        { "id": "s-quatre-et-demi", "fr": "C'est un quatre et demi.", "en": "It's a four-and-a-half.", "alt": ["C'est un 4 et demi.", "C'est un 4 ½."] }
+      ],
+      "exercises": [
+        { "id": "x-u7l1-1", "type": "mcq", "prompt": "In Québec, a « 4 ½ » usually has…", "choices": ["two bedrooms, a living room, a kitchen and a bathroom", "four and a half bedrooms", "four bathrooms"], "answer": 0 },
+        { "id": "x-u7l1-2", "type": "mcq", "prompt": "Next to the living room:", "choices": ["à côté du salon", "à côté de le salon"], "answer": 0, "explain": "de + le = du" },
+        { "id": "x-u7l1-3", "type": "mcq", "prompt": "« Le loyer » is…", "choices": ["the rent", "the landlord", "the lease"], "answer": 0 },
+        { "id": "x-u7l1-4", "type": "fill", "prompt": "Le chien est ___ la table. (under)", "answers": ["sous"], "en": "The dog is under the table." },
+        { "id": "x-u7l1-5", "type": "fill", "prompt": "Les livres sont ___ le lit. (on)", "answers": ["sur"], "en": "The books are on the bed." },
+        { "id": "x-u7l1-6", "type": "fill", "prompt": "La voiture est ___ la maison. (behind)", "answers": ["derrière"], "en": "The car is behind the house." },
+        { "id": "x-u7l1-7", "type": "fill", "prompt": "Il y a une table ___ la cuisine. (in)", "answers": ["dans"], "en": "There's a table in the kitchen." },
+        { "id": "x-u7l1-8", "type": "translate", "en": "The bathroom is next to the bedroom.", "answers": ["La salle de bain est à côté de la chambre.", "La salle de bains est à côté de la chambre."] },
+        { "id": "x-u7l1-9", "type": "translate", "en": "There are three bedrooms.", "answers": ["Il y a trois chambres."] }
+      ],
+      "reading": {
+        "title": "Un quatre et demi",
+        "titleEn": "A four-and-a-half",
+        "paragraphs": [
+          "{Un jour, tu vas peut-être habiter ici. Alors, avec Marc, tu visites un appartement à Gatineau.|One day, you might live here. So, with Marc, you visit an apartment in Gatineau.}",
+          "{L'annonce dit : « 4 ½ à louer. 1 300 $ par mois. »|The ad says: “4½ for rent. $1,300 a month.”}",
+          "{Marc explique : « Un quatre et demi, c'est quatre pièces, plus la salle de bain. Le « demi », c'est la salle de bain ! »|Marc explains: “A four-and-a-half is four rooms, plus the bathroom. The “half” is the bathroom!”}",
+          "{La propriétaire ouvre la porte. « Voici le salon. La cuisine est à côté du salon. »|The landlady opens the door. “Here's the living room. The kitchen is next to the living room.”}",
+          "{« Il y a deux chambres. La salle de bain est entre les deux chambres. »|“There are two bedrooms. The bathroom is between the two bedrooms.”}",
+          "{Dans la cuisine, il y a un frigo et une cuisinière. Sous la fenêtre, il y a un vieux radiateur.|In the kitchen, there's a fridge and a stove. Under the window, there's an old radiator.}",
+          "{Marc demande : « Le chauffage est inclus dans le loyer ? »|Marc asks: “Is heating included in the rent?”} {« Oui. Et le bail commence le premier juillet. »|“Yes. And the lease starts on July 1st.”}",
+          "July 1st — Québec's Moving Day, from the Canada chapter. Most leases here start and end that day.",
+          "{Dehors, Marc dit : « Pas mal, mais c'est un peu cher. On cherche encore ? »|Outside, Marc says: “Not bad, but it's a bit expensive. Shall we keep looking?”} {« Oui, on cherche encore. »|“Yes, let's keep looking.”}"
+        ],
+        "questions": [
+          { "id": "q-u7l1-1", "type": "mcq", "prompt": "In a « 4 ½ », the half is…", "choices": ["the bathroom", "the balcony", "the kitchen"], "answer": 0 },
+          { "id": "q-u7l1-2", "type": "mcq", "prompt": "Where is the kitchen?", "choices": ["next to the living room", "between the bedrooms", "under the window"], "answer": 0 },
+          { "id": "q-u7l1-3", "type": "mcq", "prompt": "When does the lease start?", "choices": ["July 1st", "January 1st", "June 24th"], "answer": 0 },
+          { "id": "q-u7l1-4", "type": "mcq", "prompt": "What does Marc think of the apartment?", "choices": ["Not bad, but a bit expensive", "Perfect — take it!", "Much too small"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Describe your home: how many rooms there are, and where three things are, using sur, sous, dans, devant, derrière or à côté de.",
+          "checklist": [
+            { "label": "Il y a…", "any": ["il y a"] },
+            { "label": "A room", "any": ["chambre", "chambres", "cuisine", "salon", "salle de bain", "salle de bains"] },
+            { "label": "A preposition of place", "any": ["sur", "sous", "dans", "devant", "derrière", "à côté de", "à côté du", "entre"] }
+          ],
+          "model": "Il y a trois chambres et un salon chez moi. Mon ordinateur est sur la table. Le chat est sous le lit. La cuisine est à côté du salon."
+        }
+      }
+    },
+    {
+      "id": "a1-u07-l02",
+      "title": "Qu'est-ce que tu fais ?",
+      "titleEn": "The verb faire",
+      "goals": [
+        "Conjugate faire",
+        "Talk about chores and free time",
+        "Ask what someone is doing"
+      ],
+      "explanation": [
+        { "type": "p", "text": "**faire** means *to do* or *to make*, and it shows up in dozens of everyday expressions." },
+        { "type": "table", "headers": ["French", "English"], "rows": [
+          ["je fais", "I do / make"],
+          ["tu fais", "you do"],
+          ["il / elle / on fait", "he / she / we do"],
+          ["nous faisons", "we do"],
+          ["vous faites", "you do"],
+          ["ils / elles font", "they do"]
+        ] },
+        { "type": "tip", "text": "**vous faites** — never *vous faisez*. It's one of only three *-tes* forms in French, with *vous êtes* and *vous dites*. And *nous faisons* is pronounced “nou fuh-ZON”." },
+        { "type": "table", "headers": ["Expression", "English"], "rows": [
+          ["faire la cuisine", "to cook"],
+          ["faire le ménage", "to clean (the house)"],
+          ["faire les courses", "to go grocery shopping"],
+          ["faire du sport", "to play sports, to exercise"],
+          ["faire du ski", "to ski"],
+          ["faire une promenade", "to go for a walk"]
+        ] },
+        { "type": "qc", "text": "In Québec, grocery shopping is **faire l'épicerie**. *Faire les courses* is understood, but it sounds like France." }
+      ],
+      "vocab": [
+        { "id": "v-faire", "fr": "faire", "en": ["to do", "to make"], "pos": "verb" },
+        { "id": "v-je-fais", "fr": "je fais", "en": ["I do", "I make", "I am doing"], "pos": "phrase" },
+        { "id": "v-tu-fais", "fr": "tu fais", "en": ["you do (informal)", "you do", "you make"], "pos": "phrase" },
+        { "id": "v-il-fait", "fr": "il fait", "en": ["he does", "he makes"], "alt": ["elle fait", "on fait"], "pos": "phrase" },
+        { "id": "v-nous-faisons", "fr": "nous faisons", "en": ["we do", "we make"], "alt": ["on fait"], "pos": "phrase" },
+        { "id": "v-vous-faites", "fr": "vous faites", "en": ["you do (formal / plural)", "you do", "you make"], "pos": "phrase" },
+        { "id": "v-ils-font", "fr": "ils font", "en": ["they do", "they make"], "alt": ["elles font"], "pos": "phrase" },
+        { "id": "v-faire-cuisine", "fr": "faire la cuisine", "en": ["to cook"], "pos": "phrase" },
+        { "id": "v-faire-menage", "fr": "faire le ménage", "en": ["to clean the house", "to clean", "to do housework"], "pos": "phrase" },
+        { "id": "v-faire-courses", "fr": "faire les courses", "en": ["to go grocery shopping", "to do the groceries", "to do the shopping"], "alt": ["faire l'épicerie"], "pos": "phrase", "qc": "Québec says faire l'épicerie." },
+        { "id": "v-faire-sport", "fr": "faire du sport", "en": ["to play sports", "to exercise", "to do sports"], "pos": "phrase" },
+        { "id": "v-faire-ski", "fr": "faire du ski", "en": ["to ski", "to go skiing"], "pos": "phrase" }
+      ],
+      "sentences": [
+        { "id": "s-tu-fais-ce-soir", "fr": "Qu'est-ce que tu fais ce soir ?", "en": "What are you doing tonight? (informal)", "alt": ["Tu fais quoi ce soir ?"] },
+        { "id": "s-je-fais-cuisine", "fr": "Je fais la cuisine.", "en": "I'm cooking.", "alt": ["Je cuisine."] },
+        { "id": "s-ski-gatineau", "fr": "Nous faisons du ski à Gatineau.", "en": "We go skiing in Gatineau.", "alt": ["On fait du ski à Gatineau."] },
+        { "id": "s-vous-faites-sport", "fr": "Vous faites du sport ?", "en": "Do you play sports? (formal)", "alt": ["Est-ce que vous faites du sport ?", "Faites-vous du sport ?"] },
+        { "id": "s-samedi-menage", "fr": "Le samedi, ils font le ménage.", "en": "On Saturdays, they clean the house.", "alt": ["Ils font le ménage le samedi."] },
+        { "id": "s-epicerie-dimanche", "fr": "Je fais l'épicerie le dimanche.", "en": "I do the groceries on Sundays.", "alt": ["Je fais les courses le dimanche."] }
+      ],
+      "exercises": [
+        { "id": "x-u7l2-1", "type": "mcq", "prompt": "Vous ___ du sport ?", "choices": ["faites", "faisez", "fais"], "answer": 0 },
+        { "id": "x-u7l2-2", "type": "mcq", "prompt": "In Québec, « faire l'épicerie » means…", "choices": ["to do the groceries", "to work at a store", "to cook"], "answer": 0 },
+        { "id": "x-u7l2-3", "type": "fill", "prompt": "Je ___ le ménage. (faire)", "answers": ["fais"], "en": "I clean the house." },
+        { "id": "x-u7l2-4", "type": "fill", "prompt": "Nous ___ la cuisine. (faire)", "answers": ["faisons"], "en": "We're cooking." },
+        { "id": "x-u7l2-5", "type": "fill", "prompt": "Ils ___ du ski. (faire)", "answers": ["font"], "en": "They're skiing." },
+        { "id": "x-u7l2-6", "type": "fill", "prompt": "Qu'est-ce que tu ___ ? (faire)", "answers": ["fais"], "en": "What are you doing?" },
+        { "id": "x-u7l2-7", "type": "fill", "prompt": "Elle ___ l'épicerie. (faire)", "answers": ["fait"], "en": "She's doing the groceries." },
+        { "id": "x-u7l2-8", "type": "translate", "en": "What are you doing? (formal)", "answers": ["Qu'est-ce que vous faites ?", "Vous faites quoi ?"] },
+        { "id": "x-u7l2-9", "type": "translate", "en": "We're cooking.", "answers": ["Nous faisons la cuisine.", "On fait la cuisine."] }
+      ],
+      "reading": {
+        "title": "Le samedi",
+        "titleEn": "Saturday",
+        "paragraphs": [
+          "{C'est samedi. Qu'est-ce que tout le monde fait ?|It's Saturday. What is everyone doing?}",
+          "{Le matin, Julie fait le ménage. Thomas fait l'épicerie.|In the morning, Julie cleans the house. Thomas does the groceries.} *Faire l'épicerie* is Québec's way of saying grocery shopping.",
+          "{Toi, tu fais la cuisine : des crêpes pour tout le monde !|You're cooking: crêpes for everyone!}",
+          "{L'après-midi, vous faites du ski de fond dans le parc de la Gatineau.|In the afternoon, you all go cross-country skiing in Gatineau Park.}",
+          "{Julie : « Tu fais souvent du ski ? »|Julie: “Do you ski often?”} {« Non, c'est ma première fois ! »|“No, it's my first time!”}",
+          "{Tu tombes. Une fois, deux fois, trois fois. Thomas fait une vidéo.|You fall. Once, twice, three times. Thomas makes a video.}",
+          "*Faire* is everywhere: *faire la cuisine, faire le ménage, faire du ski, faire une vidéo*. It can mean to do, to make — or even to go (skiing).",
+          "{Le soir, Marc demande : « Qu'est-ce que vous faites ce soir ? » Julie : « Rien. On est trop fatigués ! »|In the evening, Marc asks: “What are you all doing tonight?” Julie: “Nothing. We're too tired!”}",
+          "And remember: *vous **faites***, never *vous faisez*."
+        ],
+        "questions": [
+          { "id": "q-u7l2-1", "type": "mcq", "prompt": "What does Thomas do in the morning?", "choices": ["the groceries", "the cleaning", "the cooking"], "answer": 0 },
+          { "id": "q-u7l2-2", "type": "mcq", "prompt": "What do you cook?", "choices": ["crêpes", "poutine", "soup"], "answer": 0 },
+          { "id": "q-u7l2-3", "type": "mcq", "prompt": "Where do you go skiing?", "choices": ["Gatineau Park", "Montréal", "the Rideau Canal"], "answer": 0 },
+          { "id": "q-u7l2-4", "type": "mcq", "prompt": "Which form is correct?", "choices": ["vous faites", "vous faisez", "vous faitez"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Write about a typical Saturday for you: at least three activities with faire, and when you do them.",
+          "checklist": [
+            { "label": "Faire (je fais, on fait…)", "any": ["je fais", "on fait", "nous faisons"] },
+            { "label": "An activity", "any": ["le ménage", "la cuisine", "les courses", "l'épicerie", "du sport", "du ski", "une promenade", "du vélo"] },
+            { "label": "A time of day", "any": ["le matin", "l'après-midi", "le soir", "samedi", "le samedi"] }
+          ],
+          "model": "Le samedi, je fais le ménage le matin. L'après-midi, je fais l'épicerie. Le soir, je fais la cuisine pour mes amis."
+        }
+      }
+    },
+    {
+      "id": "a1-u07-l03",
+      "title": "Quel temps fait-il ?",
+      "titleEn": "Weather and seasons",
+      "goals": [
+        "Talk about the weather",
+        "Name the seasons and use en / au with them",
+        "Survive small talk about winter"
+      ],
+      "explanation": [
+        { "type": "p", "text": "Most weather expressions use **il fait**: *il fait beau* (it's nice out), *il fait chaud* (it's hot), *il fait froid* (it's cold), *il fait mauvais* (the weather's bad)." },
+        { "type": "p", "text": "Rain and snow have their own verbs: **il pleut** (it's raining), **il neige** (it's snowing). Temperatures use *moins* for below zero: *Il fait moins vingt* = it's −20 °C." },
+        { "type": "table", "headers": ["Season", "In the…"], "rows": [
+          ["l'hiver", "en hiver"],
+          ["le printemps", "au printemps"],
+          ["l'été", "en été"],
+          ["l'automne", "en automne"]
+        ] },
+        { "type": "tip", "text": "Three seasons take **en** because they start with a vowel sound; *printemps* starts with a consonant, so it's **au printemps**." },
+        { "type": "qc", "text": "Québécois winter vocabulary: **Il fait frette !** (it's freezing — very colloquial), **la poudrerie** (blowing snow), and **le facteur vent** (the wind chill) on the weather report." }
+      ],
+      "vocab": [
+        { "id": "v-quel-temps", "fr": "quel temps fait-il ?", "en": ["what's the weather like?", "what's the weather like", "how's the weather"], "alt": ["il fait quel temps ?"], "pos": "phrase" },
+        { "id": "v-il-fait-beau", "fr": "il fait beau", "en": ["it's nice out", "the weather is nice", "it's nice"], "pos": "phrase" },
+        { "id": "v-il-fait-chaud", "fr": "il fait chaud", "en": ["it's hot", "it's warm"], "pos": "phrase" },
+        { "id": "v-il-fait-froid", "fr": "il fait froid", "en": ["it's cold"], "pos": "phrase" },
+        { "id": "v-il-neige", "fr": "il neige", "en": ["it's snowing", "it snows"], "pos": "phrase" },
+        { "id": "v-il-pleut", "fr": "il pleut", "en": ["it's raining", "it rains"], "pos": "phrase" },
+        { "id": "v-neige", "fr": "la neige", "en": ["snow", "the snow"], "gender": "f", "pos": "noun" },
+        { "id": "v-hiver", "fr": "l'hiver", "en": ["winter", "the winter"], "gender": "m", "pos": "noun" },
+        { "id": "v-ete", "fr": "l'été", "en": ["summer", "the summer"], "gender": "m", "pos": "noun" },
+        { "id": "v-printemps", "fr": "le printemps", "en": ["spring", "the spring"], "gender": "m", "pos": "noun" },
+        { "id": "v-automne", "fr": "l'automne", "en": ["fall", "autumn", "the fall"], "gender": "m", "pos": "noun" },
+        { "id": "v-saison", "fr": "la saison", "en": ["the season", "season"], "gender": "f", "pos": "noun" }
+      ],
+      "sentences": [
+        { "id": "s-froid-aujourd-hui", "fr": "Il fait froid aujourd'hui.", "en": "It's cold today.", "alt": ["Aujourd'hui, il fait froid."] },
+        { "id": "s-hiver-neige-ottawa", "fr": "En hiver, il neige beaucoup à Ottawa.", "en": "In winter, it snows a lot in Ottawa.", "alt": ["Il neige beaucoup à Ottawa en hiver."] },
+        { "id": "s-moins-vingt", "fr": "Il fait moins vingt !", "en": "It's minus twenty!", "alt": ["Il fait moins 20 !", "Il fait -20 !"] },
+        { "id": "s-printemps-pleut", "fr": "Au printemps, il pleut.", "en": "In spring, it rains.", "alt": ["Il pleut au printemps."] },
+        { "id": "s-aime-ete", "fr": "J'aime l'été parce qu'il fait chaud.", "en": "I like summer because it's hot." },
+        { "id": "s-temps-gatineau", "fr": "Quel temps fait-il à Gatineau ?", "en": "What's the weather like in Gatineau?", "alt": ["Il fait quel temps à Gatineau ?"] }
+      ],
+      "exercises": [
+        { "id": "x-u7l3-1", "type": "mcq", "prompt": "« Il fait frette ! » (Québec) means…", "choices": ["It's freezing!", "It's foggy!", "It's nice out!"], "answer": 0 },
+        { "id": "x-u7l3-2", "type": "mcq", "prompt": "___ printemps", "choices": ["au", "en"], "answer": 0 },
+        { "id": "x-u7l3-3", "type": "mcq", "prompt": "___ hiver", "choices": ["en", "au"], "answer": 0 },
+        { "id": "x-u7l3-4", "type": "fill", "prompt": "Il ___ froid. (faire)", "answers": ["fait"], "en": "It's cold." },
+        { "id": "x-u7l3-5", "type": "fill", "prompt": "En hiver, il ___ beaucoup.", "answers": ["neige"], "en": "In winter, it snows a lot." },
+        { "id": "x-u7l3-6", "type": "fill", "prompt": "En été, il fait ___.", "answers": ["chaud"], "en": "In summer, it's hot." },
+        { "id": "x-u7l3-7", "type": "translate", "en": "It's raining.", "answers": ["Il pleut."] },
+        { "id": "x-u7l3-8", "type": "translate", "en": "It's nice out today.", "answers": ["Il fait beau aujourd'hui.", "Aujourd'hui, il fait beau."] }
+      ],
+      "reading": {
+        "title": "Il fait frette !",
+        "titleEn": "It's freezing!",
+        "paragraphs": [
+          "{Ce matin, il fait moins trente avec le facteur vent.|This morning, it's minus thirty with the wind chill.}",
+          "{Thomas regarde par la fenêtre : « Il fait frette ! »|Thomas looks out the window: “It's freezing!”} *Frette* is Québécois for very cold — you'll hear it every winter.",
+          "{Il neige depuis hier. Il y a de la poudrerie : le vent souffle la neige partout.|It's been snowing since yesterday. There's blowing snow: the wind blows the snow everywhere.}",
+          "{Julie : « Quel temps fait-il chez toi en hiver ? »|Julie: “What's the weather like where you live in winter?”}",
+          "You answer for where you live: {« Il fait froid, mais pas comme ça ! »|“It's cold, but not like this!”}",
+          "{Julie : « Ici, l'hiver est long. Mais au printemps, il pleut, et en été, il fait chaud. L'automne est très beau. »|Julie: “Here, winter is long. But in spring, it rains, and in summer, it's hot. Fall is very beautiful.”}",
+          "Seasons: *en hiver, en été, en automne* — but *au printemps*, because *printemps* starts with a consonant.",
+          "{L'après-midi, il fait beau. Le soleil brille. Vous allez patiner sur le canal Rideau.|In the afternoon, it's nice out. The sun is shining. You all go skating on the Rideau Canal.}",
+          "{Avec ta tuque rouge et tes mitaines, tu patines… lentement. Mais tu patines !|With your red toque and your mittens, you skate… slowly. But you skate!}"
+        ],
+        "questions": [
+          { "id": "q-u7l3-1", "type": "mcq", "prompt": "How cold is it this morning with the wind chill?", "choices": ["−30", "−3", "−13"], "answer": 0 },
+          { "id": "q-u7l3-2", "type": "mcq", "prompt": "« Il fait frette » means…", "choices": ["It's freezing", "It's windy", "It's foggy"], "answer": 0 },
+          { "id": "q-u7l3-3", "type": "mcq", "prompt": "What is « la poudrerie »?", "choices": ["blowing snow", "a bakery", "ice on the road"], "answer": 0 },
+          { "id": "q-u7l3-4", "type": "mcq", "prompt": "Where do you go skating?", "choices": ["the Rideau Canal", "Gatineau Park", "Marc's office"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Describe today's weather where you live, then say which season you like best and why.",
+          "checklist": [
+            { "label": "The weather (il fait, il pleut, il neige)", "any": ["il fait", "il pleut", "il neige"] },
+            { "label": "A season", "any": ["l'hiver", "l'été", "l'automne", "le printemps", "hiver", "été", "automne", "printemps"] },
+            { "label": "Because (parce que)", "any": ["parce que", "parce qu'"] }
+          ],
+          "model": "Aujourd'hui, il fait froid et il pleut. J'aime l'automne parce qu'il fait beau et les arbres sont jolis."
+        }
+      }
+    }
+  ]
+}

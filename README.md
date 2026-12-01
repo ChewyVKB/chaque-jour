@@ -22,7 +22,7 @@ It's built for one clear goal: get an English speaker from zero to **B2 / NCLC 7
 
 ## Status
 
-Phase 1 of the [roadmap](ROADMAP.md) is done: the daily class, the textbook and homework, the Canada history and culture track (12 chapters), spaced repetition, typed drills, audio, and A1 Units 1–4 (12 lessons and 12 textbook chapters, ~180 words, ~70 sentences, ~110 exercises). Next up are speaking practice and dictation, then a local AI conversation tutor.
+Phase 1 of the [roadmap](ROADMAP.md) is done: the daily class, the textbook and homework, the Canada history and culture track (12 chapters), spaced repetition, typed drills, audio, and A1 Units 1–8 (24 lessons and 24 textbook chapters, ~340 words, ~140 sentences, ~215 exercises). Next up are speaking practice and dictation, then a local AI conversation tutor.
 
 ## Install (Ubuntu / Debian)
 

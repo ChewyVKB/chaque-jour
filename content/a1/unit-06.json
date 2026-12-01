@@ -1,0 +1,283 @@
+{
+  "id": "a1-u06",
+  "level": "A1",
+  "number": 6,
+  "title": "Les gens",
+  "titleEn": "People",
+  "summary": "Family members, possessives (mon, ma, mes…), describing people with adjectives, and colours and winter clothes.",
+  "lessons": [
+    {
+      "id": "a1-u06-l01",
+      "title": "Mon père, ma mère",
+      "titleEn": "Family and possessives",
+      "goals": [
+        "Name family members",
+        "Use mon / ma / mes, ton / ta / tes, son / sa / ses",
+        "Talk about someone else's family"
+      ],
+      "explanation": [
+        { "type": "p", "text": "In French, the word for *my, your, his…* agrees with the **thing owned**, not with the owner." },
+        { "type": "table", "headers": ["", "masculine", "feminine", "plural"], "rows": [
+          ["my", "mon", "ma", "mes"],
+          ["your (tu)", "ton", "ta", "tes"],
+          ["his / her", "son", "sa", "ses"],
+          ["our", "notre", "notre", "nos"],
+          ["your (vous)", "votre", "votre", "vos"],
+          ["their", "leur", "leur", "leurs"]
+        ] },
+        { "type": "tip", "text": "**Sa mère** means *his mother* or *her mother* — *sa* agrees with *mère*, not with the person. Context tells you whose." },
+        { "type": "tip", "text": "Before a vowel, **ma, ta, sa** become **mon, ton, son**, just to sound smoother: *mon amie Julie*, even though *amie* is feminine." },
+        { "type": "examples", "items": [
+          { "fr": "Ma mère s'appelle Sylvie.", "en": "My mother's name is Sylvie." },
+          { "fr": "Ce sont mes parents.", "en": "These are my parents." },
+          { "fr": "Marc et son frère", "en": "Marc and his brother" }
+        ] }
+      ],
+      "vocab": [
+        { "id": "v-pere", "fr": "le père", "en": ["the father", "father"], "gender": "m", "pos": "noun" },
+        { "id": "v-mere", "fr": "la mère", "en": ["the mother", "mother"], "gender": "f", "pos": "noun" },
+        { "id": "v-parents", "fr": "les parents", "en": ["the parents", "parents"], "gender": "m", "pos": "noun" },
+        { "id": "v-fils", "fr": "le fils", "en": ["the son", "son"], "gender": "m", "pos": "noun", "note": "the s is pronounced: « fiss »" },
+        { "id": "v-fille", "fr": "la fille", "en": ["the daughter", "daughter", "the girl", "girl"], "gender": "f", "pos": "noun" },
+        { "id": "v-mari", "fr": "le mari", "en": ["the husband", "husband"], "gender": "m", "pos": "noun" },
+        { "id": "v-enfant", "fr": "l'enfant", "en": ["the child", "child", "kid"], "gender": "m", "pos": "noun" },
+        { "id": "v-cousin", "fr": "le cousin", "en": ["the cousin (male)", "cousin"], "gender": "m", "pos": "noun" },
+        { "id": "v-cousine", "fr": "la cousine", "en": ["the cousin (female)", "cousin"], "gender": "f", "pos": "noun" },
+        { "id": "v-mon", "fr": "mon", "en": ["my (with a masculine noun)", "my"], "pos": "other" },
+        { "id": "v-ma", "fr": "ma", "en": ["my (with a feminine noun)", "my"], "pos": "other" },
+        { "id": "v-mes", "fr": "mes", "en": ["my (with a plural noun)", "my"], "pos": "other" },
+        { "id": "v-son", "fr": "son", "en": ["his or her (with a masculine noun)", "his", "her", "its"], "pos": "other" },
+        { "id": "v-sa", "fr": "sa", "en": ["his or her (with a feminine noun)", "his", "her", "its"], "pos": "other" }
+      ],
+      "sentences": [
+        { "id": "s-mere-sylvie", "fr": "Ma mère s'appelle Sylvie.", "en": "My mother's name is Sylvie." },
+        { "id": "s-pere-canadien", "fr": "Mon père est canadien.", "en": "My father is Canadian." },
+        { "id": "s-mes-parents", "fr": "Ce sont mes parents.", "en": "These are my parents.", "alt": ["C'est mes parents."] },
+        { "id": "s-fils-sylvie", "fr": "David est le fils de Sylvie.", "en": "David is Sylvie's son." },
+        { "id": "s-sa-soeur-seize", "fr": "Sa sœur a seize ans.", "en": "His sister is sixteen.", "alt": ["Sa sœur a 16 ans."] },
+        { "id": "s-mon-amie-ottawa", "fr": "Mon amie habite à Ottawa.", "en": "My friend (female) lives in Ottawa." }
+      ],
+      "exercises": [
+        { "id": "x-u6l1-1", "type": "mcq", "prompt": "« Sa mère » can mean…", "choices": ["his mother or her mother", "only her mother", "their mother"], "answer": 0 },
+        { "id": "x-u6l1-2", "type": "mcq", "prompt": "My friend Julie: « ___ amie Julie »", "choices": ["mon", "ma", "mes"], "answer": 0, "explain": "amie starts with a vowel, so ma becomes mon." },
+        { "id": "x-u6l1-3", "type": "fill", "prompt": "___ père est canadien. (my)", "answers": ["mon"], "en": "My father is Canadian." },
+        { "id": "x-u6l1-4", "type": "fill", "prompt": "___ parents habitent à Québec. (my)", "answers": ["mes"], "en": "My parents live in Québec City." },
+        { "id": "x-u6l1-5", "type": "fill", "prompt": "C'est ___ sœur ? (your, informal)", "answers": ["ta"], "en": "Is that your sister?" },
+        { "id": "x-u6l1-6", "type": "fill", "prompt": "Marc et ___ frère jouent au hockey. (his)", "answers": ["son"], "en": "Marc and his brother play hockey." },
+        { "id": "x-u6l1-7", "type": "fill", "prompt": "Vous avez ___ téléphone ? (your, formal)", "answers": ["votre"], "en": "Do you have your phone?" },
+        { "id": "x-u6l1-8", "type": "translate", "en": "My parents live in Gatineau.", "answers": ["Mes parents habitent à Gatineau."] },
+        { "id": "x-u6l1-9", "type": "translate", "en": "Her son is twenty.", "answers": ["Son fils a vingt ans.", "Son fils a 20 ans."] }
+      ],
+      "reading": {
+        "title": "La famille de Julie",
+        "titleEn": "Julie's family",
+        "paragraphs": [
+          "{Le 25 décembre, Julie t'invite chez ses parents, à Chelsea, près de Gatineau.|On December 25th, Julie invites you to her parents' home in Chelsea, near Gatineau.}",
+          "{« Je te présente ma famille ! Mon père, Robert. Ma mère, Sylvie. »|“Let me introduce my family! My father, Robert. My mother, Sylvie.”}",
+          "{« Et voici mon frère David et ma sœur Émilie. »|“And here are my brother David and my sister Émilie.”}",
+          "*Mon père, ma mère, mes parents* — the word for *my* changes with the noun: masculine *mon*, feminine *ma*, plural *mes*.",
+          "{Sylvie : « Bienvenue ! Tu es l'ami américain de Julie ? »|Sylvie: “Welcome! You're Julie's American friend?”} {« Oui. Enchanté, madame. »|“Yes. Nice to meet you, ma'am.”} She uses *tu* right away: {« Appelle-moi Sylvie ! »|“Call me Sylvie!”}",
+          "{Thomas arrive aussi, avec ses parents. Son père est le frère de Robert.|Thomas arrives too, with his parents. His father is Robert's brother.}",
+          "{Robert montre une photo : « Ça, c'est ma mère, la grand-mère de Julie. Elle a quatre-vingt-douze ans ! »|Robert shows a photo: “That's my mother, Julie's grandmother. She's ninety-two!”}",
+          "Careful with *son* and *sa*: they mean *his* **or** *her*, and they agree with the noun after them. *Sa mère* can be his mother or her mother.",
+          "{Émilie, seize ans, te demande : « Tu as des enfants ? »|Émilie, sixteen, asks you: “Do you have children?”} {« Non, je n'ai pas d'enfants. »|“No, I don't have kids.”}",
+          "{Toute la famille parle français, très vite. Tu comprends… peut-être un mot sur trois. Mais c'est un début !|The whole family speaks French, very fast. You understand… maybe one word in three. But it's a start!}"
+        ],
+        "questions": [
+          { "id": "q-u6l1-1", "type": "mcq", "prompt": "Where do Julie's parents live?", "choices": ["Chelsea, near Gatineau", "Ottawa", "Montréal"], "answer": 0 },
+          { "id": "q-u6l1-2", "type": "mcq", "prompt": "What is Julie's mother's name?", "choices": ["Sylvie", "Émilie", "Amina"], "answer": 0 },
+          { "id": "q-u6l1-3", "type": "mcq", "prompt": "Who is Thomas's father?", "choices": ["Robert's brother", "Robert", "David"], "answer": 0 },
+          { "id": "q-u6l1-4", "type": "mcq", "prompt": "« Sa mère » means…", "choices": ["his mother or her mother", "only her mother", "their mother"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Introduce three members of your family (real or invented) with mon / ma / mes, and say one thing about each.",
+          "checklist": [
+            { "label": "mon", "any": ["mon"] },
+            { "label": "ma", "any": ["ma"] },
+            { "label": "mes", "any": ["mes"] },
+            { "label": "A detail (name, age, home…)", "any": ["s'appelle", "ans", "habite", "habitent", "travaille", "est", "sont"] }
+          ],
+          "model": "Ma mère s'appelle Linda. Elle habite au Texas. Mon frère a vingt-cinq ans. Mes parents sont gentils."
+        }
+      }
+    },
+    {
+      "id": "a1-u06-l02",
+      "title": "Grand, petit, sympa",
+      "titleEn": "Describing people",
+      "goals": [
+        "Describe people with common adjectives",
+        "Make adjectives agree, including irregular ones",
+        "Know which adjectives go before the noun"
+      ],
+      "explanation": [
+        { "type": "p", "text": "Most adjectives come **after** the noun: *un ami canadien, une voiture rouge*." },
+        { "type": "p", "text": "A small group of very common ones come **before** — think **B-A-G-S**: **B**eauty (*beau, joli*), **A**ge (*jeune, vieux, nouveau*), **G**oodness (*bon, mauvais*), **S**ize (*grand, petit*). *Un **petit** chien, une **belle** maison.*" },
+        { "type": "table", "headers": ["masculine", "feminine", "English"], "rows": [
+          ["grand", "grande", "tall, big"],
+          ["petit", "petite", "small, short"],
+          ["beau", "belle", "beautiful, handsome"],
+          ["vieux", "vieille", "old"],
+          ["gentil", "gentille", "kind"],
+          ["sportif", "sportive", "athletic"],
+          ["drôle", "drôle", "funny"],
+          ["sympa", "sympa", "friendly, nice"]
+        ] },
+        { "type": "tip", "text": "Position can change meaning: **un grand homme** is *a great man*; **un homme grand** is *a tall man*. To say tall, it's safest to say *il est grand*." },
+        { "type": "qc", "text": "In Québec, **fin / fine** means *kind, nice*: *Il est ben fin !* = He's really nice! (*Ben* is how *bien* often sounds in conversation.)" }
+      ],
+      "vocab": [
+        { "id": "v-grand", "fr": "grand", "en": ["tall", "big"], "alt": ["grande"], "pos": "adj" },
+        { "id": "v-petit", "fr": "petit", "en": ["small", "short", "little"], "alt": ["petite"], "pos": "adj" },
+        { "id": "v-jeune", "fr": "jeune", "en": ["young"], "pos": "adj" },
+        { "id": "v-vieux", "fr": "vieux", "en": ["old"], "alt": ["vieille"], "pos": "adj" },
+        { "id": "v-beau", "fr": "beau", "en": ["beautiful", "handsome", "nice-looking"], "alt": ["belle"], "pos": "adj" },
+        { "id": "v-gentil", "fr": "gentil", "en": ["kind", "nice"], "alt": ["gentille"], "pos": "adj", "qc": "Québec also says fin / fine." },
+        { "id": "v-sympa", "fr": "sympa", "en": ["friendly", "nice"], "alt": ["sympathique"], "pos": "adj" },
+        { "id": "v-drole", "fr": "drôle", "en": ["funny"], "pos": "adj" },
+        { "id": "v-intelligent", "fr": "intelligent", "en": ["smart", "intelligent"], "alt": ["intelligente"], "pos": "adj" },
+        { "id": "v-timide", "fr": "timide", "en": ["shy"], "pos": "adj" },
+        { "id": "v-sportif", "fr": "sportif", "en": ["athletic", "sporty"], "alt": ["sportive"], "pos": "adj" }
+      ],
+      "sentences": [
+        { "id": "s-marc-grand-sympa", "fr": "Marc est grand et sympa.", "en": "Marc is tall and friendly." },
+        { "id": "s-julie-petite-drole", "fr": "Julie est petite et drôle.", "en": "Julie is short and funny." },
+        { "id": "s-vieux-chien", "fr": "C'est un vieux chien.", "en": "It's an old dog." },
+        { "id": "s-mere-gentille", "fr": "Ma mère est très gentille.", "en": "My mother is very kind.", "alt": ["Ma mère est très fine."] },
+        { "id": "s-enfants-timides", "fr": "Les enfants sont timides.", "en": "The children are shy." },
+        { "id": "s-belle-maison", "fr": "C'est une belle maison.", "en": "It's a beautiful house.", "alt": ["C'est une jolie maison."] }
+      ],
+      "exercises": [
+        { "id": "x-u6l2-1", "type": "mcq", "prompt": "A Canadian friend:", "choices": ["un ami canadien", "un canadien ami"], "answer": 0, "explain": "Nationalities go after the noun." },
+        { "id": "x-u6l2-2", "type": "mcq", "prompt": "A small dog:", "choices": ["un petit chien", "un chien petit"], "answer": 0, "explain": "petit is a size adjective — it goes before." },
+        { "id": "x-u6l2-3", "type": "mcq", "prompt": "The feminine of « beau » is…", "choices": ["belle", "beaue", "bonne"], "answer": 0 },
+        { "id": "x-u6l2-4", "type": "mcq", "prompt": "In Québec, « Il est ben fin » means…", "choices": ["He's really nice", "He's very thin", "He's finished"], "answer": 0 },
+        { "id": "x-u6l2-5", "type": "fill", "prompt": "Julie est très ___. (gentil)", "answers": ["gentille"], "en": "Julie is very kind." },
+        { "id": "x-u6l2-6", "type": "fill", "prompt": "Mes sœurs sont ___. (grand)", "answers": ["grandes"], "en": "My sisters are tall." },
+        { "id": "x-u6l2-7", "type": "fill", "prompt": "C'est une ___ maison. (vieux)", "answers": ["vieille"], "en": "It's an old house." },
+        { "id": "x-u6l2-8", "type": "translate", "en": "My brother is tall and funny.", "answers": ["Mon frère est grand et drôle."] },
+        { "id": "x-u6l2-9", "type": "translate", "en": "It's a small house.", "answers": ["C'est une petite maison."] }
+      ],
+      "reading": {
+        "title": "Qui est qui ?",
+        "titleEn": "Who's who?",
+        "paragraphs": [
+          "{Le soir du 31 décembre, il y a une grande fête chez Marc.|On the evening of December 31st, there's a big party at Marc's.}",
+          "{Il y a beaucoup de gens. Julie t'explique qui est qui.|There are lots of people. Julie explains who's who.}",
+          "{« Le grand gars, là-bas, c'est Paul. C'est un collègue très drôle. »|“The tall guy over there, that's Paul. He's a very funny coworker.”}",
+          "{« La femme aux cheveux noirs, c'est Amina. Elle est petite, intelligente et un peu timide. »|“The woman with black hair, that's Amina. She's short, smart and a bit shy.”}",
+          "Look where the adjectives sit: *le **grand** gars* — *grand* goes before the noun — but *un collègue **drôle*** — *drôle* goes after.",
+          "{« Et le vieux monsieur avec le beau chandail ? C'est le père de Marc. Il est ben fin ! »|“And the old man with the nice sweater? That's Marc's father. He's really nice!”}",
+          "*Ben fin* — in Québec, *fin* means kind or nice, and *ben* is how *bien* (really) often sounds.",
+          "{Le père de Marc te parle de hockey pendant vingt minutes. Tu comprends : « Sénateurs », « Canadiens », « pas content ».|Marc's father talks to you about hockey for twenty minutes. You catch: “Senators”, “Canadiens”, “not happy”.}",
+          "{À minuit, tout le monde crie : « Bonne année ! »|At midnight, everyone shouts: “Happy New Year!”}"
+        ],
+        "questions": [
+          { "id": "q-u6l2-1", "type": "mcq", "prompt": "Who is very funny?", "choices": ["Paul", "Amina", "Marc's father"], "answer": 0 },
+          { "id": "q-u6l2-2", "type": "mcq", "prompt": "How does Julie describe Amina?", "choices": ["short, smart and a bit shy", "tall and funny", "old and kind"], "answer": 0 },
+          { "id": "q-u6l2-3", "type": "mcq", "prompt": "In Québec, « Il est ben fin » means…", "choices": ["He's really nice", "He's very thin", "He's finished"], "answer": 0 },
+          { "id": "q-u6l2-4", "type": "mcq", "prompt": "What does everyone shout at midnight?", "choices": ["Bonne année !", "Bonne fête !", "Bon voyage !"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Describe two people you know — one man, one woman — with at least three adjectives. Make the adjectives agree.",
+          "checklist": [
+            { "label": "Il est…", "any": ["il est"] },
+            { "label": "Elle est…", "any": ["elle est"] },
+            { "label": "A size or age adjective", "any": ["grand", "grande", "petit", "petite", "jeune", "vieux", "vieille"] },
+            { "label": "A feminine adjective", "any": ["grande", "petite", "vieille", "belle", "gentille", "intelligente", "sportive", "contente", "canadienne", "américaine", "fine"] }
+          ],
+          "model": "Mon père est grand et drôle. Il est très gentil. Ma sœur s'appelle Sarah. Elle est petite et intelligente."
+        }
+      }
+    },
+    {
+      "id": "a1-u06-l03",
+      "title": "La tuque et les bottes",
+      "titleEn": "Colours and winter clothes",
+      "goals": [
+        "Name the colours and make them agree",
+        "Name the clothes you need for a Canadian winter",
+        "Say what you're wearing with porter"
+      ],
+      "explanation": [
+        { "type": "p", "text": "Colours go **after** the noun and agree like other adjectives: *un manteau noir, une tuque noire, des bottes noires*." },
+        { "type": "table", "headers": ["masculine", "feminine", "English"], "rows": [
+          ["noir", "noire", "black"],
+          ["blanc", "blanche", "white"],
+          ["bleu", "bleue", "blue"],
+          ["vert", "verte", "green"],
+          ["gris", "grise", "grey"],
+          ["rouge", "rouge", "red"],
+          ["jaune", "jaune", "yellow"]
+        ] },
+        { "type": "p", "text": "**porter** (to wear) is a regular *-er* verb: *je porte, tu portes, nous portons…*" },
+        { "type": "qc", "text": "Winter words differ: Québec says **la tuque** (France: *le bonnet*), **les mitaines** (France: *les moufles*), **le chandail** (France: *le pull*), and **les bas** for socks (France: *les chaussettes*)." }
+      ],
+      "vocab": [
+        { "id": "v-rouge", "fr": "rouge", "en": ["red"], "pos": "adj" },
+        { "id": "v-bleu", "fr": "bleu", "en": ["blue"], "alt": ["bleue"], "pos": "adj" },
+        { "id": "v-vert", "fr": "vert", "en": ["green"], "alt": ["verte"], "pos": "adj" },
+        { "id": "v-blanc", "fr": "blanc", "en": ["white"], "alt": ["blanche"], "pos": "adj" },
+        { "id": "v-noir", "fr": "noir", "en": ["black"], "alt": ["noire"], "pos": "adj" },
+        { "id": "v-gris", "fr": "gris", "en": ["grey", "gray"], "alt": ["grise"], "pos": "adj" },
+        { "id": "v-jaune", "fr": "jaune", "en": ["yellow"], "pos": "adj" },
+        { "id": "v-porter", "fr": "porter", "en": ["to wear", "to carry"], "pos": "verb" },
+        { "id": "v-manteau", "fr": "le manteau", "en": ["the coat", "coat"], "gender": "m", "pos": "noun" },
+        { "id": "v-tuque", "fr": "la tuque", "en": ["the toque", "toque", "winter hat", "the winter hat"], "alt": ["le bonnet"], "gender": "f", "pos": "noun", "qc": "France says le bonnet." },
+        { "id": "v-bottes", "fr": "les bottes", "en": ["the boots", "boots"], "gender": "f", "pos": "noun" },
+        { "id": "v-mitaines", "fr": "les mitaines", "en": ["the mittens", "mittens"], "alt": ["les moufles"], "gender": "f", "pos": "noun", "qc": "France says les moufles." },
+        { "id": "v-chandail", "fr": "le chandail", "en": ["the sweater", "sweater"], "alt": ["le pull"], "gender": "m", "pos": "noun", "qc": "France says le pull." },
+        { "id": "v-bas", "fr": "les bas", "en": ["the socks", "socks"], "alt": ["les chaussettes"], "gender": "m", "pos": "noun", "qc": "France says les chaussettes." }
+      ],
+      "sentences": [
+        { "id": "s-manteau-noir", "fr": "Je porte un manteau noir.", "en": "I'm wearing a black coat." },
+        { "id": "s-tuque-rouge", "fr": "Julie porte une tuque rouge.", "en": "Julie is wearing a red toque." },
+        { "id": "s-ou-bottes", "fr": "Où sont mes bottes ?", "en": "Where are my boots?" },
+        { "id": "s-voiture-blanche", "fr": "Ma voiture est blanche.", "en": "My car is white.", "alt": ["Mon char est blanc."] },
+        { "id": "s-chandail-vert", "fr": "Tu portes un chandail vert ?", "en": "Are you wearing a green sweater? (informal)", "alt": ["Tu portes un pull vert ?", "Est-ce que tu portes un chandail vert ?"] },
+        { "id": "s-drapeau-rouge-blanc", "fr": "Le drapeau du Canada est rouge et blanc.", "en": "The flag of Canada is red and white.", "alt": ["Le drapeau canadien est rouge et blanc."] }
+      ],
+      "exercises": [
+        { "id": "x-u6l3-1", "type": "mcq", "prompt": "In Québec, « des bas » are…", "choices": ["socks", "pants", "boots"], "answer": 0 },
+        { "id": "x-u6l3-2", "type": "mcq", "prompt": "The feminine of « blanc » is…", "choices": ["blanche", "blance", "blanc"], "answer": 0 },
+        { "id": "x-u6l3-3", "type": "mcq", "prompt": "Une tuque, c'est…", "choices": ["a knit winter hat", "a scarf", "a coat"], "answer": 0 },
+        { "id": "x-u6l3-4", "type": "fill", "prompt": "Elle porte une tuque ___. (blanc)", "answers": ["blanche"], "en": "She's wearing a white toque." },
+        { "id": "x-u6l3-5", "type": "fill", "prompt": "J'ai des bottes ___. (noir)", "answers": ["noires"], "en": "I have black boots." },
+        { "id": "x-u6l3-6", "type": "fill", "prompt": "Nous ___ des mitaines. (porter)", "answers": ["portons"], "en": "We're wearing mittens." },
+        { "id": "x-u6l3-7", "type": "fill", "prompt": "Le drapeau du Québec est ___ et blanc.", "answers": ["bleu"], "en": "The Québec flag is blue and white." },
+        { "id": "x-u6l3-8", "type": "translate", "en": "I'm wearing a grey coat.", "answers": ["Je porte un manteau gris."] },
+        { "id": "x-u6l3-9", "type": "translate", "en": "My boots are black.", "answers": ["Mes bottes sont noires."] }
+      ],
+      "reading": {
+        "title": "La tuque rouge",
+        "titleEn": "The red toque",
+        "paragraphs": [
+          "{Le 2 janvier, il fait moins vingt-cinq. Ton manteau américain n'est pas assez chaud.|On January 2nd, it's minus twenty-five. Your American coat isn't warm enough.}",
+          "{Julie : « On va magasiner ! »|Julie: “Let's go shopping!”} *Magasiner* — to shop — is pure Québécois. In France, people say *faire du shopping*.",
+          "{Au magasin, Julie choisit pour toi : « Un manteau noir, des bottes grises, des mitaines bleues… »|At the store, Julie picks things out for you: “A black coat, grey boots, blue mittens…”}",
+          "Colours go after the noun and agree: *des bottes gris**es***, *des mitaines bleu**es***.",
+          "{« Et une tuque ! Rouge, comme le drapeau du Canada. »|“And a toque! Red, like the Canadian flag.”}",
+          "{Tu essaies la tuque rouge. Thomas rit : « T'as l'air d'un vrai Canadien ! »|You try on the red toque. Thomas laughs: “You look like a real Canadian!”}",
+          "{Julie : « Et des bas chauds, aussi. » Au Québec, les bas, ce sont les chaussettes.|Julie: “And warm socks, too.” In Québec, « bas » are socks.}",
+          "{À la caisse : deux cent quarante dollars. Aïe !|At the register: two hundred forty dollars. Ouch!}",
+          "{Mais dehors, avec ta tuque, tes mitaines et ton chandail, tu n'as pas froid du tout.|But outside, with your toque, your mittens and your sweater, you're not cold at all.}"
+        ],
+        "questions": [
+          { "id": "q-u6l3-1", "type": "mcq", "prompt": "What is the temperature on January 2nd?", "choices": ["−25 °C", "−5 °C", "25 °C"], "answer": 0 },
+          { "id": "q-u6l3-2", "type": "mcq", "prompt": "« Magasiner » means…", "choices": ["to go shopping", "to store things", "to work in a store"], "answer": 0 },
+          { "id": "q-u6l3-3", "type": "mcq", "prompt": "What colour is your toque?", "choices": ["red", "black", "blue"], "answer": 0 },
+          { "id": "q-u6l3-4", "type": "mcq", "prompt": "In Québec, « des bas » are…", "choices": ["socks", "pants", "boots"], "answer": 0 }
+        ],
+        "writing": {
+          "prompt": "Describe what you're wearing today, with colours. Make the colours agree with the clothes.",
+          "checklist": [
+            { "label": "Je porte…", "any": ["je porte"] },
+            { "label": "A colour", "any": ["rouge", "bleu", "bleue", "bleus", "bleues", "vert", "verte", "blanc", "blanche", "noir", "noire", "noirs", "noires", "gris", "grise", "grises", "jaune", "rose", "orange", "brun", "brune"] },
+            { "label": "A piece of clothing", "any": ["manteau", "tuque", "bottes", "mitaines", "chandail", "bas", "pantalon", "chemise", "t-shirt", "jean", "souliers", "chaussures", "pull"] }
+          ],
+          "model": "Aujourd'hui, je porte un chandail gris, un jean bleu et des bottes noires. Dehors, je porte une tuque rouge."
+        }
+      }
+    }
+  ]
+}
