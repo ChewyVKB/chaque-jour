@@ -148,3 +148,46 @@ export interface CanadaTrack {
   asOf: string;
   chapters: CanadaChapter[];
 }
+
+// ---------- La médiathèque: things to listen to and watch ----------
+
+export type MediaKind = 'podcast' | 'channel' | 'video' | 'song' | 'film' | 'radio' | 'app';
+export type MediaShelf = 'learn' | 'canada' | 'music' | 'later';
+
+export interface MediaItem {
+  id: string;
+  shelf: MediaShelf;
+  kind: MediaKind;
+  title: string;
+  /** The title is French (shown in the French colour). */
+  titleFr?: boolean;
+  creator: string;
+  /** What you hear: French, English, both versions exist, or a lesson taught in English. */
+  lang: 'fr' | 'en' | 'both' | 'lesson';
+  /** Whose French it is. Left out when it varies or the item is in English. */
+  accent?: 'qc' | 'on' | 'fr';
+  /** The range of levels it suits, lowest first. */
+  level: [Level, Level];
+  speed: 'slow' | 'clear' | 'natural';
+  /** Typical length in minutes. */
+  minutes?: number;
+  /** One or two sentences: what it is and why it's here. */
+  why: string;
+  /** How to get the most out of it. */
+  tip?: string;
+  url: string;
+  /** Extra links, e.g. the English version. */
+  links?: { label: string; url: string }[];
+  free: boolean;
+  availability: 'everywhere' | 'varies' | 'canada';
+  /** Cost or availability caveat. */
+  note?: string;
+  /** Marks the best place to start at its lowest level. */
+  start?: boolean;
+}
+
+export interface MediaCatalog {
+  /** When the links were last checked. */
+  asOf: string;
+  items: MediaItem[];
+}

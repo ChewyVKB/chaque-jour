@@ -17,6 +17,8 @@ export interface Settings {
   /** Slower speech for new learners. */
   slowSpeech: boolean;
   voice: string;
+  /** Daily listening goal in minutes. */
+  listenGoal: number;
 }
 
 export interface DayRecord {
@@ -62,6 +64,8 @@ export interface LearnerState {
   /** Keyed by local date YYYY-MM-DD. */
   days: Record<string, DayRecord>;
   mistakes: Mistake[];
+  /** Listening minutes: day (YYYY-MM-DD) → media item id → minutes. */
+  listening: Record<string, Record<string, number>>;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -71,6 +75,7 @@ export const DEFAULT_SETTINGS: Settings = {
   autoSpeak: true,
   slowSpeech: false,
   voice: 'fr_FR-siwis-medium',
+  listenGoal: 15,
 };
 
 export function newLearnerState(now = new Date()): LearnerState {
@@ -85,6 +90,7 @@ export function newLearnerState(now = new Date()): LearnerState {
     canadaRead: [],
     days: {},
     mistakes: [],
+    listening: {},
   };
 }
 
@@ -104,6 +110,7 @@ export function migrate(raw: unknown): LearnerState {
     canadaRead: s.canadaRead ?? [],
     days: s.days ?? {},
     mistakes: s.mistakes ?? [],
+    listening: s.listening ?? {},
   };
 }
 

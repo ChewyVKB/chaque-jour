@@ -41,6 +41,15 @@
   </section>
 
   <section class="board">
+    <h2>Listening</h2>
+    <label>
+      <span>Daily listening goal (minutes)</span>
+      <input type="number" min="0" max="240" step="5" bind:value={app.learner.settings.listenGoal} oninput={save} />
+      <small>Logged in La médiathèque. Fifteen minutes a day is about 90 hours a year of real French in your ears.</small>
+    </label>
+  </section>
+
+  <section class="board">
     <h2>Audio</h2>
     <label class="check">
       <input type="checkbox" bind:checked={app.learner.settings.autoSpeak} onchange={save} />

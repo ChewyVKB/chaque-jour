@@ -6,19 +6,22 @@
   import ClassFlow from './lib/ui/ClassFlow.svelte';
   import Course from './lib/ui/Course.svelte';
   import Homework from './lib/ui/Homework.svelte';
+  import MediaPage from './lib/ui/MediaPage.svelte';
   import Mistakes from './lib/ui/Mistakes.svelte';
   import Settings from './lib/ui/Settings.svelte';
   import Textbook from './lib/ui/Textbook.svelte';
   import Today from './lib/ui/Today.svelte';
 
-  type Page = 'today' | 'class' | 'textbook' | 'canada' | 'homework' | 'course' | 'mistakes' | 'settings';
+  type Page = 'today' | 'class' | 'textbook' | 'canada' | 'media' | 'homework' | 'course' | 'mistakes' | 'settings';
   let page = $state<Page>('today');
   let homeworkStart = $state<string | null>(null);
+  let mediaFocus = $state<'canada' | null>(null);
 
   const NAV: { id: Page; fr: string; en: string }[] = [
     { id: 'today', fr: "Aujourd'hui", en: 'Today' },
     { id: 'textbook', fr: 'Le manuel', en: 'Textbook' },
     { id: 'canada', fr: 'Le Canada', en: 'History & culture' },
+    { id: 'media', fr: 'La médiathèque', en: 'Listen & watch' },
     { id: 'homework', fr: 'Devoirs', en: 'Homework' },
     { id: 'course', fr: 'Le cours', en: 'Lessons' },
     { id: 'mistakes', fr: 'Mes erreurs', en: 'Mistakes' },
@@ -30,6 +33,7 @@
 
   function go(p: Page, lessonId?: string) {
     homeworkStart = p === 'homework' ? (lessonId ?? null) : null;
+    mediaFocus = p === 'media' && lessonId === 'canada' ? 'canada' : null;
     page = p;
     document.querySelector('main')?.scrollTo({ top: 0 });
   }
@@ -80,7 +84,9 @@
     {:else if page === 'textbook'}
       <Textbook />
     {:else if page === 'canada'}
-      <CanadaPage />
+      <CanadaPage onMedia={() => go('media', 'canada')} />
+    {:else if page === 'media'}
+      <MediaPage focus={mediaFocus} />
     {:else if page === 'homework'}
       <Homework start={homeworkStart} />
     {:else if page === 'course'}

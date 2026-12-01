@@ -42,6 +42,8 @@ The goal: take an English speaker from zero to **B2 / NCLC 7 in reading, writing
 - [ ] Minimal-pair drills (tu/tout, u/ou, nasal vowels)
 - [x] A1 Units 5–8: food and ordering, Québec meal names, family and possessives, describing people, colours and winter clothes, apartments, faire, weather, the passé composé with avoir and être
 - [x] Textbook chapters 13–24: a second trip to Gatineau for the holidays, mostly in French
+- [x] La médiathèque: 28 curated podcasts, videos, songs and films, tagged by level, accent and speed, with a daily pick and a listening log
+- [ ] Play the médiathèque's podcasts inside the app, so there's no browser to get distracted in
 
 ## Phase 3 — AI tutor (local, via Ollama)
 

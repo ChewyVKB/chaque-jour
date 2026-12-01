@@ -1,0 +1,582 @@
+{
+  "asOf": "December 2026",
+  "items": [
+    {
+      "id": "coffee-break-french",
+      "shelf": "learn",
+      "kind": "podcast",
+      "title": "Coffee Break French",
+      "creator": "Radio Lingua",
+      "lang": "lesson",
+      "accent": "fr",
+      "level": [
+        "A1",
+        "A2"
+      ],
+      "speed": "slow",
+      "minutes": 20,
+      "why": "Short lessons taught in English, starting from zero. Each season gets a little harder, so it grows with you.",
+      "tip": "Start at season 1, episode 1. When they pause for you to answer, say it out loud before they do.",
+      "url": "https://podcasts.apple.com/us/podcast/coffee-break-french/id263170419",
+      "free": true,
+      "availability": "everywhere",
+      "start": true
+    },
+    {
+      "id": "easy-french",
+      "shelf": "learn",
+      "kind": "channel",
+      "title": "Easy French",
+      "creator": "Easy Languages",
+      "lang": "fr",
+      "accent": "fr",
+      "level": [
+        "A1",
+        "B1"
+      ],
+      "speed": "slow",
+      "why": "Street interviews and “Super Easy French” videos in slower French. Every video has French and English subtitles.",
+      "tip": "Start with the Super Easy French videos. Watch once with French subtitles, then again without.",
+      "url": "https://www.youtube.com/@easyfrench",
+      "links": [
+        {
+          "label": "Super Easy French videos",
+          "url": "https://www.youtube.com/results?search_query=Super+Easy+French"
+        }
+      ],
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "rfi-journal-facile",
+      "shelf": "learn",
+      "kind": "podcast",
+      "title": "Journal en français facile",
+      "titleFr": true,
+      "creator": "RFI",
+      "lang": "fr",
+      "accent": "fr",
+      "level": [
+        "A2",
+        "B1"
+      ],
+      "speed": "clear",
+      "minutes": 10,
+      "why": "A real ten-minute world news broadcast in simpler French, every weekday. The website has a transcript that follows the audio, and you can slow it down.",
+      "tip": "Listen once without reading. Then listen again with the transcript and look up the three words you heard most.",
+      "url": "https://francaisfacile.rfi.fr/fr",
+      "free": true,
+      "availability": "everywhere",
+      "start": true
+    },
+    {
+      "id": "languatalk-slow-french",
+      "shelf": "learn",
+      "kind": "podcast",
+      "title": "Slow French with Gaëlle",
+      "creator": "LanguaTalk",
+      "lang": "fr",
+      "accent": "fr",
+      "level": [
+        "A2",
+        "B1"
+      ],
+      "speed": "slow",
+      "why": "A French teacher talks about culture and the news almost entirely in French, at a careful pace meant for A2 and B1.",
+      "url": "https://podcasts.apple.com/us/podcast/languatalk-slow-french-learn-french-with-ga%C3%ABlle-french/id1580594077",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "innerfrench",
+      "shelf": "learn",
+      "kind": "podcast",
+      "title": "innerFrench",
+      "creator": "Hugo, innerFrench",
+      "lang": "fr",
+      "accent": "fr",
+      "level": [
+        "B1",
+        "B2"
+      ],
+      "speed": "clear",
+      "minutes": 30,
+      "why": "Hugo, a French teacher, explores interesting topics a little slower than normal speech, explaining new words in French. Free transcripts on his site.",
+      "tip": "Pick topics you'd enjoy in English. When you're interested, you stop noticing it's work.",
+      "url": "https://innerfrench.com/podcast/",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "learn-quebec-french",
+      "shelf": "learn",
+      "kind": "podcast",
+      "title": "Learn Quebec French",
+      "creator": "Frédéric, French with Frédéric",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "B1",
+        "B2"
+      ],
+      "speed": "clear",
+      "minutes": 12,
+      "why": "A Montréal teacher speaks modern Québec French for intermediate learners: the expressions, the culture, and how people actually talk. Many episodes come with the text.",
+      "tip": "Read the episode's text first, listen, then listen again without it.",
+      "url": "https://www.frenchwithfrederic.com",
+      "free": true,
+      "availability": "everywhere",
+      "start": true
+    },
+    {
+      "id": "easy-french-quebec",
+      "shelf": "learn",
+      "kind": "video",
+      "title": "Welcome to Quebec",
+      "creator": "Easy French",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "A2",
+        "B2"
+      ],
+      "speed": "natural",
+      "why": "An Easy French episode filmed in Québec: Québécois voices at real speed, with French and English subtitles.",
+      "tip": "Watch it every few weeks. It's a good way to notice your ear getting better.",
+      "url": "https://www.youtube.com/watch?v=ePUEHt-qKpI",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "heritage-minutes",
+      "shelf": "canada",
+      "kind": "video",
+      "title": "Heritage Minutes",
+      "creator": "Historica Canada",
+      "lang": "both",
+      "level": [
+        "A1",
+        "B2"
+      ],
+      "speed": "clear",
+      "why": "Sixty-second films of moments from Canadian history, made in English and in French since 1991. Every Canadian knows a few by heart.",
+      "tip": "Watch three or four in English, then the same ones in French (Minutes du patrimoine). Since you know the stories, your ear can focus on the words.",
+      "url": "https://thecanadianencyclopedia.ca/en/collection/heritage-minutes",
+      "links": [
+        {
+          "label": "In French: Minutes du patrimoine",
+          "url": "https://www.youtube.com/results?search_query=Minutes+du+patrimoine+Historica+Canada"
+        }
+      ],
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "voyages-histoire-canadienne",
+      "shelf": "canada",
+      "kind": "podcast",
+      "title": "Voyages dans l'histoire canadienne",
+      "titleFr": true,
+      "creator": "The Walrus Lab",
+      "lang": "fr",
+      "level": [
+        "B1",
+        "B2"
+      ],
+      "speed": "clear",
+      "minutes": 30,
+      "why": "Key moments in Canadian history, one per episode, in French. It has an English twin, Canadian Time Machine, on the same topics.",
+      "tip": "Listen to the English episode first, then the French one on the same subject.",
+      "url": "https://podcasts.apple.com/podcast/id1727412084",
+      "links": [
+        {
+          "label": "English twin: Canadian Time Machine",
+          "url": "https://podcasts.apple.com/us/podcast/canadian-time-machine/id1671819674"
+        }
+      ],
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "canadiana",
+      "shelf": "canada",
+      "kind": "channel",
+      "title": "Canadiana",
+      "creator": "Adam Bunch and the Canadiana Project",
+      "lang": "en",
+      "level": [
+        "A1",
+        "B2"
+      ],
+      "speed": "natural",
+      "why": "A documentary series in English that travels the country looking for the strangest, most overlooked stories in Canadian history. Free on YouTube.",
+      "tip": "Start with their Rideau Canal episode, about the canal from your textbook chapters.",
+      "url": "https://thisiscanadiana.com/",
+      "links": [
+        {
+          "label": "The Rideau Canal episode",
+          "url": "https://www.youtube.com/results?search_query=Canadiana+Rideau+Canal+history"
+        }
+      ],
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "le-chandail",
+      "shelf": "canada",
+      "kind": "film",
+      "title": "Le chandail",
+      "titleFr": true,
+      "creator": "Roch Carrier and Sheldon Cohen, NFB",
+      "lang": "both",
+      "accent": "qc",
+      "level": [
+        "A2",
+        "B2"
+      ],
+      "speed": "clear",
+      "minutes": 10,
+      "why": "A ten-minute animated classic from 1980. Roch Carrier tells how his mother ordered him a Toronto Maple Leafs sweater when all his friends wore the Montréal Canadiens' colours.",
+      "tip": "Watch The Sweater in English first, then Le chandail in French. It's the hockey rivalry at the heart of Québec culture.",
+      "url": "https://nfb.ca/film/chandail_le",
+      "links": [
+        {
+          "label": "In English: The Sweater",
+          "url": "https://nfb.ca/film/sweater"
+        }
+      ],
+      "free": false,
+      "availability": "everywhere",
+      "note": "The NFB sells it as an inexpensive digital copy."
+    },
+    {
+      "id": "aujourd-hui-l-histoire",
+      "shelf": "canada",
+      "kind": "podcast",
+      "title": "Aujourd'hui l'histoire",
+      "titleFr": true,
+      "creator": "Radio-Canada",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "B2",
+        "B2"
+      ],
+      "speed": "natural",
+      "why": "Radio-Canada's history show. Each episode, an expert tells one story from history, with clips from Radio-Canada's sound archives.",
+      "tip": "Choose topics you already know in English, so the context carries you.",
+      "url": "https://podcasts.apple.com/podcast/id1040170456",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "bon-cop-bad-cop",
+      "shelf": "canada",
+      "kind": "film",
+      "title": "Bon Cop, Bad Cop",
+      "creator": "Érik Canuel, 2006",
+      "lang": "both",
+      "accent": "qc",
+      "level": [
+        "B1",
+        "B2"
+      ],
+      "speed": "natural",
+      "minutes": 116,
+      "why": "A Québec cop and an Ontario cop must solve a murder found on the Ontario–Québec border sign. The dialogue flips between French and English, just like Ottawa–Gatineau.",
+      "tip": "Action comedy with violence and a lot of Québec swearing.",
+      "url": "https://www.justwatch.com/us/search?q=Bon%20Cop%20Bad%20Cop",
+      "free": false,
+      "availability": "varies",
+      "note": "Rent or stream it; which services have it changes by country."
+    },
+    {
+      "id": "la-grande-seduction",
+      "shelf": "canada",
+      "kind": "film",
+      "title": "La grande séduction",
+      "titleFr": true,
+      "creator": "Jean-François Pouliot, 2003",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "B2",
+        "B2"
+      ],
+      "speed": "natural",
+      "why": "A tiny Québec fishing village needs a doctor to land a factory, so the whole village sets out to charm one into staying. A beloved Québec comedy.",
+      "tip": "Watch with French subtitles. The village accent is strong, even for people from Montréal.",
+      "url": "https://www.justwatch.com/us/search?q=La%20grande%20s%C3%A9duction",
+      "free": false,
+      "availability": "varies",
+      "note": "Rent or stream it; which services have it changes by country."
+    },
+    {
+      "id": "song-coton-ouate",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Coton ouaté",
+      "titleFr": true,
+      "creator": "Bleu Jeans Bleu",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "A2",
+        "B1"
+      ],
+      "speed": "clear",
+      "why": "A 2019 Québec hit about whether it's cold enough for a hoodie, which Québécois call a coton ouaté. Full of everyday Québec speech, frette included.",
+      "url": "https://www.youtube.com/results?search_query=Bleu+Jeans+Bleu+Coton+ouat%C3%A9",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-etoiles-filantes",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Les étoiles filantes",
+      "titleFr": true,
+      "creator": "Les Cowboys Fringants",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "A2",
+        "B1"
+      ],
+      "speed": "clear",
+      "why": "A much-loved Québec sing-along about the small, passing moments that make life good.",
+      "url": "https://www.youtube.com/results?search_query=Les+Cowboys+Fringants+Les+%C3%A9toiles+filantes",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-comme-des-enfants",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Comme des enfants",
+      "titleFr": true,
+      "creator": "Cœur de pirate",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "A2",
+        "B1"
+      ],
+      "speed": "clear",
+      "why": "Piano and a clear, unhurried voice from Montréal's Béatrice Martin. An easy first song to follow word by word.",
+      "url": "https://www.youtube.com/results?search_query=Coeur+de+pirate+Comme+des+enfants",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-on-va-saimer-encore",
+      "shelf": "music",
+      "kind": "song",
+      "title": "On va s'aimer encore",
+      "titleFr": true,
+      "creator": "Vincent Vallières",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "A2",
+        "B1"
+      ],
+      "speed": "slow",
+      "why": "A slow, warm love song with very clear diction.",
+      "url": "https://www.youtube.com/results?search_query=Vincent+Valli%C3%A8res+On+va+s%27aimer+encore",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-gens-du-pays",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Gens du pays",
+      "titleFr": true,
+      "creator": "Gilles Vigneault",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "A2",
+        "B2"
+      ],
+      "speed": "slow",
+      "why": "Often called Québec's unofficial anthem. Québécois sing its chorus at birthdays instead of Happy Birthday, so you'll hear it at your first party.",
+      "url": "https://www.youtube.com/results?search_query=Gilles+Vigneault+Gens+du+pays",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-notre-place",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Notre place",
+      "titleFr": true,
+      "creator": "Paul Demers",
+      "lang": "fr",
+      "accent": "on",
+      "level": [
+        "A2",
+        "B1"
+      ],
+      "speed": "clear",
+      "why": "The official anthem of Franco-Ontarians, first performed in 1989 and sung every September 25 on Franco-Ontarian Day. This is the French of your side of the river.",
+      "url": "https://www.youtube.com/results?search_query=Paul+Demers+Notre+place",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-le-petit-bonheur",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Le petit bonheur",
+      "titleFr": true,
+      "creator": "Félix Leclerc",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "A2",
+        "B1"
+      ],
+      "speed": "slow",
+      "why": "From the father of Québec song: a simple story told slowly over a guitar.",
+      "url": "https://www.youtube.com/results?search_query=F%C3%A9lix+Leclerc+Le+petit+bonheur",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-helene",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Hélène",
+      "titleFr": true,
+      "creator": "Roch Voisine",
+      "lang": "fr",
+      "level": [
+        "A2",
+        "B1"
+      ],
+      "speed": "slow",
+      "why": "A slow, simple ballad from New Brunswick's Roch Voisine. Every word is easy to hear.",
+      "url": "https://www.youtube.com/results?search_query=Roch+Voisine+H%C3%A9l%C3%A8ne",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-degenerations",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Dégénérations",
+      "titleFr": true,
+      "creator": "Mes Aïeux",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "B1",
+        "B2"
+      ],
+      "speed": "clear",
+      "why": "Fiddle-driven folk about how life changed from one generation of a Québec family to the next.",
+      "url": "https://www.youtube.com/results?search_query=Mes+A%C3%AFeux+D%C3%A9g%C3%A9n%C3%A9rations",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-hawaienne",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Hawaïenne",
+      "titleFr": true,
+      "creator": "Les Trois Accords",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "B1",
+        "B2"
+      ],
+      "speed": "clear",
+      "why": "Absurd, catchy pop-rock from Drummondville.",
+      "url": "https://www.youtube.com/results?search_query=Les+Trois+Accords+Hawa%C3%AFenne",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "song-tassez-vous",
+      "shelf": "music",
+      "kind": "song",
+      "title": "Tassez-vous de d'là",
+      "titleFr": true,
+      "creator": "Les Colocs",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "B2",
+        "B2"
+      ],
+      "speed": "natural",
+      "why": "A reggae-tinged Montréal classic sung in fast, casual Québec French. A real stretch.",
+      "url": "https://www.youtube.com/results?search_query=Les+Colocs+Tassez-vous+de+d%27l%C3%A0",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "ici-premiere",
+      "shelf": "later",
+      "kind": "radio",
+      "title": "ICI Première",
+      "titleFr": true,
+      "creator": "Radio-Canada",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "B2",
+        "B2"
+      ],
+      "speed": "natural",
+      "why": "Radio-Canada's public French radio. In Ottawa–Gatineau it's 90.7 FM, the station your future neighbours have on in the car.",
+      "tip": "Leave it on in the background while you cook. You won't follow much yet; your ear is still learning the rhythm.",
+      "url": "https://ici.radio-canada.ca/ohdio/premiere",
+      "free": true,
+      "availability": "varies",
+      "note": "Live streams may be blocked outside Canada. In the US it's also on SiriusXM."
+    },
+    {
+      "id": "tetes-a-claques",
+      "shelf": "later",
+      "kind": "channel",
+      "title": "Têtes à claques",
+      "titleFr": true,
+      "creator": "Michel Beaudet",
+      "lang": "fr",
+      "accent": "qc",
+      "level": [
+        "B2",
+        "B2"
+      ],
+      "speed": "natural",
+      "why": "Cult Québec comedy shorts since 2006: clay figures with real human eyes and mouths, and very thick Québécois accents. Some of the humour is crude.",
+      "tip": "Aim to catch one joke per clip. That's a win.",
+      "url": "https://www.youtube.com/results?search_query=T%C3%AAtes+%C3%A0+claques",
+      "free": true,
+      "availability": "everywhere"
+    },
+    {
+      "id": "mauril",
+      "shelf": "later",
+      "kind": "app",
+      "title": "Mauril",
+      "creator": "CBC/Radio-Canada",
+      "lang": "both",
+      "level": [
+        "A1",
+        "B2"
+      ],
+      "speed": "clear",
+      "why": "CBC/Radio-Canada's free app for learning French with real Canadian shows and podcasts, with exercises at every level.",
+      "url": "https://mauril.ca/en/",
+      "free": true,
+      "availability": "canada",
+      "note": "It only works from inside Canada. Save it for after the move."
+    }
+  ]
+}

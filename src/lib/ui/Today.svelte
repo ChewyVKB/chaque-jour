@@ -1,10 +1,13 @@
 <script lang="ts">
   import { itemsForLesson } from '../engine/items';
   import { dateKey, dueItems, nextCanada, nextLesson, pendingHomework, streak, totals, unstartedItems } from '../engine/learner';
+  import { media } from '../content';
+  import { minutesOn, todaysPick, totalListening } from '../engine/media';
   import { app, index } from '../store.svelte';
   import { frenchDate, plural } from '../text';
+  import Tally from './Tally.svelte';
 
-  type Go = 'homework' | 'textbook' | 'mistakes' | 'course';
+  type Go = 'homework' | 'textbook' | 'mistakes' | 'course' | 'media';
   let { onStart, onGo }: { onStart: () => void; onGo: (page: Go, lessonId?: string) => void } = $props();
 
   // The full course plan: 4 levels × 12 units × 3 lessons.
@@ -25,6 +28,9 @@
   const nothingToDo = $derived(!due.length && !upcoming && !leftovers.length && !canada);
   const lessonsDone = $derived(learner.completedLessons.length);
   const progress = $derived(Math.min(1, lessonsDone / PLANNED_LESSONS));
+  const listenPick = $derived(todaysPick(media.items, learner, now));
+  const listened = $derived(minutesOn(learner, dateKey(now)));
+  const listenGoal = $derived(learner.settings.listenGoal);
 
   const estimate = $derived(
     Math.max(
@@ -158,6 +164,18 @@
         {/if}
       </section>
 
+      <section class="board card listen" class:met={listened >= listenGoal && listenGoal > 0} aria-labelledby="listen-h">
+        <h2 id="listen-h">Écoute</h2>
+        <div class="listen-count">
+          <Tally minutes={listened} goal={listenGoal} label="{listened} of {listenGoal} minutes listened today" />
+          <span class="lead">{listened >= listenGoal && listenGoal > 0 ? `${listened} min today. Goal met.` : `${listened} of ${listenGoal} min today`}</span>
+        </div>
+        {#if listenPick}
+          <p class="lead">Today's pick: <span class:fr={listenPick.titleFr} class:pick-name={!listenPick.titleFr}>{listenPick.title}</span>, {listenPick.creator}.</p>
+        {/if}
+        <button class="btn quiet" onclick={() => onGo('media')}>Open la médiathèque</button>
+      </section>
+
       <section class="board card" aria-labelledby="att-h">
         <h2 id="att-h">Présence</h2>
         <p class="streak">
@@ -182,6 +200,7 @@
   <dl class="totals">
     <div><dt>Classes attended</dt><dd>{t.classes}</dd></div>
     <div><dt>Hours in class</dt><dd>{(t.minutes / 60).toFixed(1)}</dd></div>
+    <div><dt>Hours listening</dt><dd>{(totalListening(learner) / 60).toFixed(1)}</dd></div>
     <div><dt>Cards learned</dt><dd>{t.learned}</dd></div>
     <div><dt>Chapters read</dt><dd>{learner.readChapters.length}</dd></div>
     <div><dt>Canada chapters</dt><dd>{learner.canadaRead.length}</dd></div>
@@ -356,6 +375,22 @@
     gap: 0.8rem;
     flex-wrap: wrap;
     margin-top: 1rem;
+  }
+  .listen.met {
+    border-color: rgba(143, 224, 179, 0.4);
+  }
+  .listen-count {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 0.9rem;
+    margin: 0.4rem 0 0.2rem;
+  }
+  .listen-count .lead {
+    margin: 0;
+  }
+  .pick-name {
+    color: var(--chalk);
   }
   .hw.due {
     border-color: rgba(255, 146, 165, 0.4);

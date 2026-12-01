@@ -1,4 +1,4 @@
-import type { CanadaChapter, CanadaTrack, Unit } from './types';
+import type { CanadaChapter, CanadaTrack, MediaCatalog, MediaItem, Unit } from './types';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2'];
 
@@ -20,3 +20,14 @@ export const canadaTracks: CanadaTrack[] = Object.entries(canadaModules)
   .map(([, t]) => t);
 
 export const canadaChapters: CanadaChapter[] = canadaTracks.flatMap((t) => t.chapters);
+
+// La médiathèque: podcasts, videos, songs and films, curated by level and accent.
+const mediaModules = import.meta.glob<MediaCatalog>('/content/media/*.json', { eager: true, import: 'default' });
+const catalogs = Object.entries(mediaModules)
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([, c]) => c);
+
+export const media: { asOf: string; items: MediaItem[] } = {
+  asOf: catalogs[0]?.asOf ?? '',
+  items: catalogs.flatMap((c) => c.items),
+};

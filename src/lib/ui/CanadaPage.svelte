@@ -5,6 +5,7 @@
   import { app, index } from '../store.svelte';
   import CanadaView from './CanadaView.svelte';
 
+  let { onMedia }: { onMedia: () => void } = $props();
   let open = $state<{ chapter: CanadaChapter; number: number } | null>(null);
   const track = canadaTracks[0];
   const upcoming = $derived(nextCanada(app.learner, index));
@@ -53,6 +54,13 @@
         </li>
       {/each}
     </ol>
+    <aside class="board watch">
+      <p>
+        <strong>To watch and hear:</strong> Heritage Minutes, <span class="fr">Le chandail</span>, Bon Cop, Bad Cop, and history podcasts in French and English.
+      </p>
+      <button class="btn quiet" onclick={onMedia}>Open la médiathèque</button>
+    </aside>
+
     <p class="later">Next tracks: the provinces and territories one by one, Canadian arts and sports, and the economy — written more and more in French.</p>
   </div>
 {/if}
@@ -61,6 +69,25 @@
   .canada-page,
   .reader {
     max-width: 56rem;
+  }
+  .watch {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem 1.4rem;
+    padding: 1rem 1.3rem;
+    margin-top: 1.4rem;
+  }
+  .watch p {
+    margin: 0;
+    color: var(--chalk-2);
+    max-width: 36rem;
+  }
+  .watch strong {
+    font-family: var(--serif);
+    font-weight: 600;
+    color: var(--chalk);
   }
   .why {
     padding: 1rem 1.3rem;

@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkFrench } from '../engine/check';
 import { buildIndex, itemsForLesson } from '../engine/items';
-import { canadaChapters, canadaTracks, units } from './index';
+import { canadaChapters, canadaTracks, media, units } from './index';
 import { checklistMet, frenchShare, glossesWellFormed } from './reading';
 
 describe('course content', () => {
@@ -132,5 +132,46 @@ describe('course content', () => {
     const index = buildIndex(units);
     expect(index.lessonOrder[0].lesson.id).toBe('a1-u01-l01');
     expect(index.byId.size).toBeGreaterThan(100);
+  });
+});
+
+describe('la médiathèque', () => {
+  const LEVELS = ['A1', 'A2', 'B1', 'B2'];
+  const https = (u: string) => /^https:\/\/[^\s]+$/.test(u);
+
+  it('has a curated list with unique ids', () => {
+    expect(media.items.length).toBeGreaterThan(10);
+    expect(media.asOf).toMatch(/\d{4}/);
+    const ids = media.items.map((i) => i.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it('describes every item completely, with secure links', () => {
+    const problems: string[] = [];
+    for (const i of media.items) {
+      if (!https(i.url)) problems.push(`${i.id}: url`);
+      for (const l of i.links ?? []) if (!https(l.url) || !l.label) problems.push(`${i.id}: link ${l.label}`);
+      if (!i.title || !i.creator || !i.why) problems.push(`${i.id}: missing text`);
+      if (i.why.length > 280) problems.push(`${i.id}: why is too long`);
+      const [lo, hi] = i.level.map((l) => LEVELS.indexOf(l));
+      if (lo < 0 || hi < lo) problems.push(`${i.id}: level ${i.level}`);
+      if (!i.free && !i.note) problems.push(`${i.id}: paid items need a note`);
+      if (i.availability !== 'everywhere' && !i.note) problems.push(`${i.id}: availability needs a note`);
+      if (i.lang === 'en' && i.accent) problems.push(`${i.id}: English items have no accent`);
+    }
+    expect(problems).toEqual([]);
+  });
+
+  it('has something to suggest at every level, and a place to start', () => {
+    for (let level = 0; level < 4; level++) {
+      const fits = media.items.filter(
+        (i) => i.free && i.availability !== 'canada' && LEVELS.indexOf(i.level[0]) <= level + 1 && LEVELS.indexOf(i.level[1]) >= level,
+      );
+      expect(fits.filter((i) => i.shelf !== 'music').length, `level ${LEVELS[level]}`).toBeGreaterThan(2);
+      expect(fits.filter((i) => i.shelf === 'music').length, `songs at ${LEVELS[level]}`).toBeGreaterThan(0);
+    }
+    expect(media.items.some((i) => i.start && i.level[0] === 'A1')).toBe(true);
+    expect(media.items.some((i) => i.accent === 'qc')).toBe(true);
+    expect(media.items.some((i) => i.accent === 'on')).toBe(true);
   });
 });
