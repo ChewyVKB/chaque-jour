@@ -1,9 +1,9 @@
 // Turns course content into reviewable items. Every item has a stable id so its
 // FSRS memory state survives content edits.
 
-import type { Lesson, Unit } from '../content/types';
+import type { CanadaChapter, Lesson, Unit } from '../content/types';
 
-export type ItemKind = 'vocab-fr2en' | 'vocab-en2fr' | 'sentence-en2fr' | 'fill';
+export type ItemKind = 'vocab-fr2en' | 'vocab-en2fr' | 'sentence-en2fr' | 'fill' | 'fact';
 
 export interface ReviewItem {
   id: string;
@@ -88,12 +88,27 @@ export function itemsForLesson(unit: Unit, lesson: Lesson): ReviewItem[] {
   return items;
 }
 
+/** Review cards for a Canada chapter's key facts (answered in English). */
+export function itemsForCanada(chapter: CanadaChapter): ReviewItem[] {
+  return chapter.facts.map((f) => ({
+    id: `${f.id}:fact`,
+    kind: 'fact' as const,
+    unitId: 'canada',
+    lessonId: chapter.id,
+    prompt: f.q,
+    instruction: `Le Canada — ${chapter.title}`,
+    answers: f.answers,
+    answerLang: 'en' as const,
+  }));
+}
+
 export interface ItemIndex {
   byId: Map<string, ReviewItem>;
   lessonOrder: { unit: Unit; lesson: Lesson }[];
+  canada: CanadaChapter[];
 }
 
-export function buildIndex(units: Unit[]): ItemIndex {
+export function buildIndex(units: Unit[], canada: CanadaChapter[] = []): ItemIndex {
   const byId = new Map<string, ReviewItem>();
   const lessonOrder: { unit: Unit; lesson: Lesson }[] = [];
   const sorted = [...units].sort((a, b) => levelRank(a.level) - levelRank(b.level) || a.number - b.number);
@@ -103,7 +118,8 @@ export function buildIndex(units: Unit[]): ItemIndex {
       for (const item of itemsForLesson(unit, lesson)) byId.set(item.id, item);
     }
   }
-  return { byId, lessonOrder };
+  for (const chapter of canada) for (const item of itemsForCanada(chapter)) byId.set(item.id, item);
+  return { byId, lessonOrder, canada };
 }
 
 function levelRank(l: string): number {

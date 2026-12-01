@@ -1,6 +1,6 @@
 <script lang="ts">
   import { itemsForLesson } from '../engine/items';
-  import { dateKey, dueItems, nextLesson, pendingHomework, streak, totals, unstartedItems } from '../engine/learner';
+  import { dateKey, dueItems, nextCanada, nextLesson, pendingHomework, streak, totals, unstartedItems } from '../engine/learner';
   import { app, index } from '../store.svelte';
   import { frenchDate, plural } from '../text';
 
@@ -15,13 +15,14 @@
   const learner = $derived(app.learner);
   const due = $derived(dueItems(learner, index, now).slice(0, learner.settings.maxReviewsPerClass));
   const upcoming = $derived(nextLesson(learner, index));
+  const canada = $derived(nextCanada(learner, index));
   const leftovers = $derived(unstartedItems(learner, index));
   const newItems = $derived(upcoming ? itemsForLesson(upcoming.unit, upcoming.lesson).length : leftovers.length);
   const doneToday = $derived(!!learner.days[dateKey(now)]?.classCompleted);
   const days = $derived(streak(learner, now));
   const t = $derived(totals(learner));
   const homework = $derived(pendingHomework(learner, index));
-  const nothingToDo = $derived(!due.length && !upcoming && !leftovers.length);
+  const nothingToDo = $derived(!due.length && !upcoming && !leftovers.length && !canada);
   const lessonsDone = $derived(learner.completedLessons.length);
   const progress = $derived(Math.min(1, lessonsDone / PLANNED_LESSONS));
 
@@ -29,7 +30,7 @@
     Math.max(
       5,
       Math.round(
-        due.length * 0.25 + (upcoming ? 12 + upcoming.lesson.exercises.length * 0.5 : 0) + newItems * 0.6,
+        due.length * 0.25 + (upcoming ? 12 + upcoming.lesson.exercises.length * 0.5 : 0) + newItems * 0.6 + (canada ? 7 : 0),
       ),
     ),
   );
@@ -101,10 +102,11 @@
             <p class="next-label">Next class</p>
             {#if upcoming.lesson.reading}<p><span class="slot">Lecture</span> <span class="fr">{upcoming.lesson.reading.title}</span></p>{/if}
             <p><span class="slot">Leçon</span> <span class="fr">{upcoming.lesson.title}</span></p>
+            {#if canada}<p><span class="slot">Canada</span> {canada.title}</p>{/if}
           </div>
         {/if}
         <div class="buttons">
-          {#if due.length || upcoming}
+          {#if due.length || upcoming || canada}
             <button class="btn quiet" onclick={onStart}>
               {due.length ? `Do ${plural(due.length, 'more review')}` : "Take tomorrow's lesson early"}
             </button>
@@ -132,6 +134,9 @@
           {/if}
           {#if newItems}
             <li><span class="slot">Mémorisation</span><span>{plural(newItems, 'new card')}</span></li>
+          {/if}
+          {#if canada}
+            <li><span class="slot">Le Canada</span><span>{canada.title}<span class="dim block">{canada.topic}</span></span></li>
           {/if}
         </ol>
         <button class="btn big" onclick={onStart}>Start today's class</button>
@@ -179,6 +184,7 @@
     <div><dt>Hours in class</dt><dd>{(t.minutes / 60).toFixed(1)}</dd></div>
     <div><dt>Cards learned</dt><dd>{t.learned}</dd></div>
     <div><dt>Chapters read</dt><dd>{learner.readChapters.length}</dd></div>
+    <div><dt>Canada chapters</dt><dd>{learner.canadaRead.length}</dd></div>
     <div><dt>Accuracy</dt><dd>{t.answers ? Math.round((100 * t.correct) / t.answers) : 0}%</dd></div>
   </dl>
 </div>

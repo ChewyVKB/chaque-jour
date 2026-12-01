@@ -13,6 +13,7 @@ The goal: take an English speaker from zero to **B2 / NCLC 7 in reading, writing
 | Mémorisation | Lock in the new cards | ✅ |
 | Dictée | Listen and type what you hear | Phase 2 |
 | Conversation | Spoken roleplay with a local AI tutor | Phase 3 |
+| Le Canada | A chapter of Canadian history and culture, a quiz, three facts | ✅ |
 | Devoirs | Homework on the chapter: questions and writing | ✅ |
 | Écoute | Listen to the chapter read aloud | Phase 2 |
 
@@ -28,6 +29,7 @@ The goal: take an English speaker from zero to **B2 / NCLC 7 in reading, writing
 - [x] Le manuel: 12 story chapters that move from 14% to ~70% French, with click-to-hear glosses
 - [x] Homework: comprehension questions and writing with a checklist and model answer
 - [x] Dark chalkboard design
+- [x] Le Canada, track 1: 12 chapters on geography, Indigenous peoples, New France, the Conquest and Loyalists, Confederation, government, official languages, Québec, rights, reconciliation, the world wars and everyday customs
 - [x] A1 Units 1–4: greetings, être, gender and articles, numbers, avoir, -er verbs, negation, questions, places, days, dates, time, aller
 - [x] Content validation tests (unique ids, valid answers, no ambiguous prompts)
 
@@ -55,6 +57,13 @@ The goal: take an English speaker from zero to **B2 / NCLC 7 in reading, writing
 - [ ] B1–B2 readings from public-domain French and Québécois literature (Louis Hémon's *Maria Chapdelaine*, Maupassant's short stories)
 - [ ] Chapter-end conversation challenges
 - [ ] Québécois listening track: accent, everyday vocabulary, joual you'll hear
+
+## Le Canada — next tracks
+
+- [ ] Track 2: the provinces and territories, one by one
+- [ ] Track 3: arts, sports, science and the economy
+- [ ] Later tracks written mostly in French, at B1–B2 level
+- [ ] Citizenship-test practice mode drawing on all Canada fact cards
 
 ## Phase 5 — Measuring progress and public release
 

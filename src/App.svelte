@@ -2,6 +2,7 @@
   import { onMount } from 'svelte';
   import { pendingHomework, streak } from './lib/engine/learner';
   import { app, flush, index, init } from './lib/store.svelte';
+  import CanadaPage from './lib/ui/CanadaPage.svelte';
   import ClassFlow from './lib/ui/ClassFlow.svelte';
   import Course from './lib/ui/Course.svelte';
   import Homework from './lib/ui/Homework.svelte';
@@ -10,13 +11,14 @@
   import Textbook from './lib/ui/Textbook.svelte';
   import Today from './lib/ui/Today.svelte';
 
-  type Page = 'today' | 'class' | 'textbook' | 'homework' | 'course' | 'mistakes' | 'settings';
+  type Page = 'today' | 'class' | 'textbook' | 'canada' | 'homework' | 'course' | 'mistakes' | 'settings';
   let page = $state<Page>('today');
   let homeworkStart = $state<string | null>(null);
 
   const NAV: { id: Page; fr: string; en: string }[] = [
     { id: 'today', fr: "Aujourd'hui", en: 'Today' },
     { id: 'textbook', fr: 'Le manuel', en: 'Textbook' },
+    { id: 'canada', fr: 'Le Canada', en: 'History & culture' },
     { id: 'homework', fr: 'Devoirs', en: 'Homework' },
     { id: 'course', fr: 'Le cours', en: 'Lessons' },
     { id: 'mistakes', fr: 'Mes erreurs', en: 'Mistakes' },
@@ -77,6 +79,8 @@
       <ClassFlow onExit={(to) => (to ? go(to.page, to.lessonId) : go('today'))} />
     {:else if page === 'textbook'}
       <Textbook />
+    {:else if page === 'canada'}
+      <CanadaPage />
     {:else if page === 'homework'}
       <Homework start={homeworkStart} />
     {:else if page === 'course'}

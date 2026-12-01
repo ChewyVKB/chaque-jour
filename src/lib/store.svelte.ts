@@ -1,11 +1,11 @@
 // App-wide reactive state: the learner's save file, the course index and audio status.
 
-import { units } from './content';
+import { canadaChapters, units } from './content';
 import { buildIndex } from './engine/items';
 import { dateKey, migrate, newLearnerState, type LearnerState } from './engine/learner';
 import { audioStatus, loadStateJson, saveStateJson, type AudioStatus } from './platform';
 
-export const index = buildIndex(units);
+export const index = buildIndex(units, canadaChapters);
 
 export const app = $state({
   ready: false,

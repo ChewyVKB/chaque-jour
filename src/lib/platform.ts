@@ -58,3 +58,12 @@ export async function audioStatus(voice: string): Promise<AudioStatus> {
 export async function synthesize(text: string, voice: string, slow: boolean): Promise<ArrayBuffer> {
   return invoke<ArrayBuffer>('speak', { text, voice, slow });
 }
+
+// ---------- Links ----------
+
+/** In the desktop app, open web links in the system browser instead of the app window. */
+export function openExternal(e: MouseEvent, url: string) {
+  if (!isTauri) return;
+  e.preventDefault();
+  invoke('open_url', { url }).catch((err) => console.warn('could not open link', err));
+}

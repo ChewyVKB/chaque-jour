@@ -9,6 +9,7 @@ It's built for one clear goal: get an English speaker from zero to **B2 / NCLC 7
 ## What makes it different
 
 - **A textbook that tells a story.** Each lesson starts with a chapter of *Le manuel*: one continuing story about a week in Gatineau–Ottawa. Chapter 1 is English with French dialogue woven in; each chapter shifts more into French. Click any French line to hear it and see its meaning. You meet every word in context before you drill it.
+- **Le Canada.** Each class ends with a short chapter on Canada's history, government, two languages and everyday customs, following *Discover Canada*, the official citizenship study guide. A quick quiz follows, and three key facts join your reviews.
 - **Homework.** Each class assigns homework on its chapter: comprehension questions plus a short writing task with a live checklist and a model answer. It's due at your next class.
 - **A real course, in order.** CEFR-aligned units with real grammar explanations, from A1 up to B2. It's not random gamified drills.
 - **You type the answers.** Recalling French yourself builds far stronger memory than tapping tiles. An accent bar handles é, è, ç and œ on a US keyboard.
@@ -21,7 +22,7 @@ It's built for one clear goal: get an English speaker from zero to **B2 / NCLC 7
 
 ## Status
 
-Phase 1 of the [roadmap](ROADMAP.md) is done: the daily class, the textbook and homework, spaced repetition, typed drills, audio, and A1 Units 1–4 (12 lessons and 12 textbook chapters, ~180 words, ~70 sentences, ~110 exercises). Next up are speaking practice and dictation, then a local AI conversation tutor.
+Phase 1 of the [roadmap](ROADMAP.md) is done: the daily class, the textbook and homework, the Canada history and culture track (12 chapters), spaced repetition, typed drills, audio, and A1 Units 1–4 (12 lessons and 12 textbook chapters, ~180 words, ~70 sentences, ~110 exercises). Next up are speaking practice and dictation, then a local AI conversation tutor.
 
 ## Install (Ubuntu / Debian)
 

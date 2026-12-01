@@ -1,8 +1,22 @@
-import type { Unit } from './types';
+import type { CanadaChapter, CanadaTrack, Unit } from './types';
 
-// Every unit JSON under /content is bundled into the app at build time.
-const modules = import.meta.glob<Unit>('/content/**/*.json', { eager: true, import: 'default' });
+const LEVELS = ['A1', 'A2', 'B1', 'B2'];
 
-export const units: Unit[] = Object.values(modules).sort(
-  (a, b) => ['A1', 'A2', 'B1', 'B2'].indexOf(a.level) - ['A1', 'A2', 'B1', 'B2'].indexOf(b.level) || a.number - b.number,
+// Course units live in /content/<level>/; every JSON there is bundled at build time.
+const unitModules = import.meta.glob<Unit>(['/content/a1/*.json', '/content/a2/*.json', '/content/b1/*.json', '/content/b2/*.json'], {
+  eager: true,
+  import: 'default',
+});
+
+export const units: Unit[] = Object.values(unitModules).sort(
+  (a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) || a.number - b.number,
 );
+
+// The Canada track: history, government and customs, one chapter per class.
+const canadaModules = import.meta.glob<CanadaTrack>('/content/canada/*.json', { eager: true, import: 'default' });
+
+export const canadaTracks: CanadaTrack[] = Object.entries(canadaModules)
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([, t]) => t);
+
+export const canadaChapters: CanadaChapter[] = canadaTracks.flatMap((t) => t.chapters);

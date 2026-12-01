@@ -1,12 +1,15 @@
 <script lang="ts">
   // Today's class: reviews → read the chapter → lesson → practice → memorize → homework.
   import { onDestroy } from 'svelte';
-  import { itemsForLesson, type ReviewItem } from '../engine/items';
+  import { itemsForCanada, itemsForLesson, type ReviewItem } from '../engine/items';
+  import { canadaTracks } from '../content';
   import {
     addCards,
     assignHomework,
     dueItems,
+    markCanadaRead,
     markRead,
+    nextCanada,
     nextLesson,
     streak,
     touchDay,
@@ -14,6 +17,7 @@
   } from '../engine/learner';
   import { app, flush, index, save } from '../store.svelte';
   import { plural } from '../text';
+  import CanadaView from './CanadaView.svelte';
   import ChapterView from './ChapterView.svelte';
   import ExerciseRunner from './ExerciseRunner.svelte';
   import LessonView from './LessonView.svelte';
@@ -21,13 +25,14 @@
 
   let { onExit }: { onExit: (to?: { page: 'homework'; lessonId: string }) => void } = $props();
 
-  type Step = 'review' | 'reading' | 'lesson' | 'practice' | 'learn' | 'done';
+  type Step = 'review' | 'reading' | 'lesson' | 'practice' | 'learn' | 'canada' | 'done';
   const STEP_NAMES: Record<Step, string> = {
     review: 'Révision',
     reading: 'Lecture',
     lesson: 'Leçon',
     practice: 'Pratique',
     learn: 'Mémorisation',
+    canada: 'Le Canada',
     done: 'Fin',
   };
 
@@ -35,6 +40,10 @@
   const reviews: ReviewItem[] = dueItems(app.learner, index).slice(0, app.learner.settings.maxReviewsPerClass);
   const upcoming = nextLesson(app.learner, index);
   const leftovers = unstartedItems(app.learner, index);
+  const canada = nextCanada(app.learner, index);
+  const canadaNumber = canada ? index.canada.indexOf(canada) + 1 : 0;
+  let canadaPhase = $state<'read' | 'quiz' | 'facts'>('read');
+  const canadaFacts = canada ? itemsForCanada(canada) : [];
   const chapterNumber = upcoming ? index.lessonOrder.filter((l) => l.lesson.reading).findIndex((l) => l.lesson.id === upcoming.lesson.id) + 1 : 0;
   let learnItems = $state<ReviewItem[]>([]);
 
@@ -44,6 +53,7 @@
     if (upcoming.lesson.reading) steps.push('reading');
     steps.push('lesson', 'practice', 'learn');
   } else if (leftovers.length) steps.push('learn');
+  if (canada) steps.push('canada');
   steps.push('done');
 
   let stepIndex = $state(0);
@@ -76,9 +86,22 @@
     }
     const ids = new Set(items.map((i) => i.id));
     // Recognize first (fr→en), then produce (en→fr), then sentences and grammar drills.
-    const order = { 'vocab-fr2en': 0, 'vocab-en2fr': 1, 'sentence-en2fr': 2, fill: 3 } as const;
+    const order = { 'vocab-fr2en': 0, 'vocab-en2fr': 1, 'sentence-en2fr': 2, fill: 3, fact: 4 } as const;
     learnItems = [...items, ...leftovers.filter((i) => !ids.has(i.id))].sort((a, b) => order[a.kind] - order[b.kind]);
     save();
+  }
+
+  function startCanadaFacts() {
+    addCards(app.learner, canadaFacts);
+    save();
+    canadaPhase = 'facts';
+    document.querySelector('main')?.scrollTo({ top: 0 });
+  }
+
+  function finishCanada() {
+    if (canada) markCanadaRead(app.learner, canada.id);
+    save();
+    advance();
   }
 
   function minutesSoFar() {
@@ -143,6 +166,21 @@
       <p class="step-sub">Lock in today's words and sentences. Anything you miss comes back in a few minutes.</p>
       {#if learnItems.length}
         <StudyRunner items={learnItems} onDone={(s) => { tally(s); advance(); }} />
+      {/if}
+    {:else if step === 'canada' && canada}
+      {#if canadaPhase === 'read'}
+        <CanadaView chapter={canada} number={canadaNumber} asOf={canadaTracks[0]?.asOf ?? ''} />
+        <div class="next">
+          <button class="btn" onclick={() => { canadaPhase = 'quiz'; document.querySelector('main')?.scrollTo({ top: 0 }); }}>I've read it — quick quiz</button>
+        </div>
+      {:else if canadaPhase === 'quiz'}
+        <h2 class="step-title">Le Canada</h2>
+        <p class="step-sub">Three questions on <strong>{canada.title}</strong>.</p>
+        <ExerciseRunner exercises={canada.quiz} onDone={(s) => { tally(s); startCanadaFacts(); }} />
+      {:else}
+        <h2 class="step-title">À retenir</h2>
+        <p class="step-sub">Three facts worth keeping. They'll come back in your reviews, like your French — and they're the kind of thing the citizenship test asks.</p>
+        <StudyRunner items={canadaFacts} onDone={(s) => { tally(s); finishCanada(); }} />
       {/if}
     {:else if step === 'done'}
       <p class="kicker">Fin du cours</p>

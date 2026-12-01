@@ -117,3 +117,34 @@ export interface Unit {
   summary: string;
   lessons: Lesson[];
 }
+
+// ---------- Le Canada: history and culture track ----------
+
+/** A fact to remember, reviewed with spaced repetition (answered in English). */
+export interface CanadaFact {
+  id: string;
+  q: string;
+  answers: string[];
+}
+
+export interface CanadaChapter {
+  id: string;
+  title: string;
+  titleFr: string;
+  topic: string;
+  /** English text; French terms written as {français|English}. */
+  paragraphs: string[];
+  quiz: Exercise[];
+  facts: CanadaFact[];
+  sources: { title: string; url: string }[];
+}
+
+export interface CanadaTrack {
+  id: string;
+  title: string;
+  titleEn: string;
+  summary: string;
+  /** When time-sensitive facts (office holders, population) were last checked. */
+  asOf: string;
+  chapters: CanadaChapter[];
+}

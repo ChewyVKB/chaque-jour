@@ -1,0 +1,341 @@
+{
+  "id": "canada-1",
+  "title": "Le Canada",
+  "titleEn": "Canada: history and everyday life",
+  "summary": "The country behind the language: its peoples, history, government, languages and customs. Written in English with French terms woven in, following the official citizenship study guide, Discover Canada.",
+  "asOf": "November 2026",
+  "chapters": [
+    {
+      "id": "ca-01-glance",
+      "title": "Canada at a glance",
+      "titleFr": "Le Canada en bref",
+      "topic": "Geography",
+      "paragraphs": [
+        "Canada is the second-largest country in the world by area, stretching from the Atlantic to the Pacific to the Arctic. Its motto, *A mari usque ad mare*, is Latin for “from sea to sea.”",
+        "The country is made up of ten {provinces|provinces} and three {territoires|territories}. From east to west, the provinces are Newfoundland and Labrador, Prince Edward Island, Nova Scotia, New Brunswick, Québec, Ontario, Manitoba, Saskatchewan, Alberta and British Columbia. The three territories in the North are Yukon, the Northwest Territories and Nunavut.",
+        "The capital is Ottawa, in Ontario, on the Ottawa River. Across the river is Gatineau, in Québec — the bridge between them is also a bridge between Canada's two main languages.",
+        "About 41.8 million people lived in Canada in mid-2026, according to Statistics Canada. Most live within a few hundred kilometres of the US border, in cities like Toronto, Montréal, Vancouver, Calgary and Ottawa.",
+        "Canada has two official languages: English and French. Federal government services, product labels and money are in both.",
+        "The flag, with its red maple leaf, was adopted in 1965. In French it's {l'unifolié|the one-leaf flag}. The national anthem is *O Canada*, which was first written in French, in 1880. Canada's national day is July 1, {la fête du Canada|Canada Day}.",
+        "Canada uses the metric system: distances in kilometres, temperatures in degrees Celsius, gas by the litre. A 30 °C summer day is hot; a −20 °C winter day is normal in Ottawa."
+      ],
+      "quiz": [
+        { "id": "cq-01-1", "type": "mcq", "prompt": "How many provinces and territories does Canada have?", "choices": ["10 provinces and 3 territories", "12 provinces and 2 territories", "13 provinces"], "answer": 0 },
+        { "id": "cq-01-2", "type": "mcq", "prompt": "What city is across the river from Ottawa?", "choices": ["Gatineau", "Montréal", "Toronto"], "answer": 0 },
+        { "id": "cq-01-3", "type": "mcq", "prompt": "What does Canada's motto, A mari usque ad mare, mean?", "choices": ["From sea to sea", "Strong and free", "I remember"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-capital", "q": "What is the capital of Canada?", "answers": ["Ottawa"] },
+        { "id": "cf-official-languages", "q": "What are Canada's two official languages?", "answers": ["English and French", "French and English"] },
+        { "id": "cf-provinces-count", "q": "How many provinces does Canada have?", "answers": ["10", "ten"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" },
+        { "title": "Statistics Canada: population estimates, second quarter 2026", "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260923/dq260923b-eng.htm" }
+      ]
+    },
+    {
+      "id": "ca-02-first-peoples",
+      "title": "The first peoples",
+      "titleFr": "Les premiers peuples",
+      "topic": "Indigenous peoples",
+      "paragraphs": [
+        "People lived on this land for thousands of years before any European arrived. Canada's Constitution recognizes three groups of Indigenous peoples: First Nations, Inuit and Métis. In French: {les Premières Nations, les Inuits et les Métis|First Nations, Inuit and Métis}.",
+        "**First Nations** are many distinct nations, each with its own language, culture and territory — the Haudenosaunee, Anishinaabe, Cree, Mi'kmaq, Haida and many more. There are more than 600 First Nations communities across the country today.",
+        "**Inuit** live mainly in the Arctic. Their homeland includes Nunavut, created in 1999, where Inuktitut is an official language alongside English and French. *Inuit* means “the people”; one person is an *Inuk*.",
+        "**Métis** are a distinct people whose culture grew from First Nations and European, often French, roots, especially in the Prairies. Louis Riel led the Métis in defending their rights and land, and is considered a founder of the province of Manitoba (1870).",
+        "Many Canadian place names come from Indigenous languages — including *Canada* itself, from *kanata*, an Iroquoian word for “village” or “settlement,” and *Ottawa*, from the Anishinaabe name of a people known for trading.",
+        "Treaties between First Nations and the Crown shape land and rights to this day, and section 35 of the Constitution Act, 1982 recognizes and affirms Aboriginal and treaty rights.",
+        "You will often hear a **land acknowledgement** at the start of events, classes or meetings — a short statement recognizing the Indigenous peoples whose traditional territory the event is on. In Ottawa, that's the unceded territory of the Algonquin Anishinaabe Nation. Listening respectfully is the right response."
+      ],
+      "quiz": [
+        { "id": "cq-02-1", "type": "mcq", "prompt": "Which three groups of Indigenous peoples does the Constitution recognize?", "choices": ["First Nations, Inuit and Métis", "Cree, Haida and Mi'kmaq", "Inuit, Acadians and Métis"], "answer": 0 },
+        { "id": "cq-02-2", "type": "mcq", "prompt": "Where does the word « Canada » come from?", "choices": ["kanata, an Iroquoian word for village", "A French word for maple", "The name of an explorer"], "answer": 0 },
+        { "id": "cq-02-3", "type": "mcq", "prompt": "What is a land acknowledgement?", "choices": ["A statement recognizing the Indigenous peoples of the territory", "A property tax form", "A national holiday"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-three-peoples", "q": "Name the three groups of Indigenous peoples recognized in Canada's Constitution.", "answers": ["First Nations, Inuit and Métis", "First Nations, Inuit, Métis", "First Nations Inuit Metis"] },
+        { "id": "cf-kanata", "q": "The word Canada comes from kanata. What does kanata mean?", "answers": ["village", "settlement", "a village"] },
+        { "id": "cf-nunavut", "q": "Which territory, created in 1999, is the homeland of many Inuit?", "answers": ["Nunavut"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    },
+    {
+      "id": "ca-03-new-france",
+      "title": "New France",
+      "titleFr": "La Nouvelle-France",
+      "topic": "History, 1534–1700s",
+      "paragraphs": [
+        "In 1534, the French explorer Jacques Cartier sailed into the Gulf of St. Lawrence and claimed the land for the King of France. On later voyages he went up the river and heard the Iroquoian word *kanata* — which is how the country got its name.",
+        "In 1608, Samuel de Champlain founded a settlement at {Québec|Québec}, on cliffs above the St. Lawrence River. It became the heart of {la Nouvelle-France|New France}, a French colony that would stretch, at its height, from the Atlantic to the Gulf of Mexico.",
+        "New France ran on the fur trade. {Les coureurs des bois|the “runners of the woods”} and voyageurs paddled canoes deep into the continent to trade with First Nations, who were essential partners — they knew the land, the routes and the furs.",
+        "Further east, French settlers built {l'Acadie|Acadia}, in what is now Nova Scotia and New Brunswick. Between 1755 and 1763, during the conflict between France and Britain, British authorities deported most Acadians from their lands. Acadians call it {le Grand Dérangement|the Great Upheaval}. Many later returned, and Acadian culture is strong in the Maritimes today.",
+        "The descendants of New France are the reason French is spoken across Canada. Québec City's old town still looks the part, with stone walls, narrow streets and the oldest French-speaking community in North America.",
+        "Meanwhile, the English were also arriving. In 1670, the Hudson's Bay Company was given the rights to trade in a huge territory draining into Hudson Bay. For the next century, France and Britain competed for North America."
+      ],
+      "quiz": [
+        { "id": "cq-03-1", "type": "mcq", "prompt": "Who founded Québec City in 1608?", "choices": ["Samuel de Champlain", "Jacques Cartier", "Louis Riel"], "answer": 0 },
+        { "id": "cq-03-2", "type": "mcq", "prompt": "What did the economy of New France depend on?", "choices": ["The fur trade", "Gold mining", "Cotton"], "answer": 0 },
+        { "id": "cq-03-3", "type": "mcq", "prompt": "What do Acadians call their deportation of 1755–1763?", "choices": ["Le Grand Dérangement", "La Révolution tranquille", "La Conquête"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-champlain", "q": "Who founded Québec City in 1608?", "answers": ["Samuel de Champlain", "Champlain"] },
+        { "id": "cf-cartier", "q": "Which French explorer reached the Gulf of St. Lawrence in 1534?", "answers": ["Jacques Cartier", "Cartier"] },
+        { "id": "cf-quebec-founded", "q": "In what year was Québec City founded?", "answers": ["1608"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    },
+    {
+      "id": "ca-04-conquest-loyalists",
+      "title": "The Conquest and the Loyalists",
+      "titleFr": "La Conquête et les loyalistes",
+      "topic": "History, 1759–1815",
+      "paragraphs": [
+        "In 1759, during the Seven Years' War, British forces under General James Wolfe defeated the French under the Marquis de Montcalm at the Battle of the Plains of Abraham, just outside Québec City. Both commanders died. In French, this period is called {la Conquête|the Conquest}.",
+        "With the Treaty of Paris in 1763, France gave up New France to Britain. About 60,000 French-speaking Catholics were now British subjects.",
+        "To keep their loyalty, Britain passed the **Quebec Act** in 1774. It allowed them to practise their Catholic religion and keep French civil law — a big reason French language and culture survived.",
+        "Then came the American Revolution. Thousands of people in the thirteen colonies wanted to stay loyal to the British Crown. After 1776, more than 40,000 of these **Loyalists** moved north to Nova Scotia and Québec. If you're an American moving to Canada, you're following a very old path.",
+        "In 1791, the colony was split into **Upper Canada** (mostly English-speaking, today's Ontario) and **Lower Canada** (mostly French-speaking, today's Québec) — “upper” and “lower” because of where they sit along the St. Lawrence River.",
+        "In the War of 1812, the United States invaded British North America. Soldiers, settlers and First Nations allies, including the Shawnee leader Tecumseh, pushed back the invasions. The war helped shape a sense that this land would not become part of the United States."
+      ],
+      "quiz": [
+        { "id": "cq-04-1", "type": "mcq", "prompt": "Which battle in 1759 decided the fate of New France?", "choices": ["The Battle of the Plains of Abraham", "The Battle of Vimy Ridge", "The Battle of Queenston Heights"], "answer": 0 },
+        { "id": "cq-04-2", "type": "mcq", "prompt": "What did the Quebec Act of 1774 allow?", "choices": ["Catholic worship and French civil law", "Independence for Québec", "English-only schools"], "answer": 0 },
+        { "id": "cq-04-3", "type": "mcq", "prompt": "Who were the Loyalists?", "choices": ["Colonists who stayed loyal to the British Crown and moved north", "French soldiers who stayed after 1759", "Fur traders of the Hudson's Bay Company"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-plains-abraham", "q": "In what year was the Battle of the Plains of Abraham?", "answers": ["1759"] },
+        { "id": "cf-quebec-act", "q": "Which 1774 British law let French Canadians keep their religion and civil law?", "answers": ["the Quebec Act", "Quebec Act"] },
+        { "id": "cf-loyalists", "q": "What were the colonists called who stayed loyal to Britain and moved north after the American Revolution?", "answers": ["Loyalists", "the Loyalists", "United Empire Loyalists"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    },
+    {
+      "id": "ca-05-confederation",
+      "title": "Confederation, 1867",
+      "titleFr": "La Confédération",
+      "topic": "History, 1867–1999",
+      "paragraphs": [
+        "On July 1, 1867, four British colonies joined together to form the Dominion of Canada: Ontario, Québec, Nova Scotia and New Brunswick. This union is called {la Confédération|Confederation}, and its anniversary is Canada Day.",
+        "The leaders who negotiated it are known as the **Fathers of Confederation**. Two of them stand out: Sir John A. Macdonald, who became the first prime minister, and Sir George-Étienne Cartier, who brought French Canadians into the deal.",
+        "The law that created the country was the British North America Act — today called the **Constitution Act, 1867**. It set up a federal system: a national government in Ottawa and provincial governments for local matters like schools.",
+        "Canada then grew from sea to sea: Manitoba in 1870, British Columbia in 1871 (on the promise of a railway), Prince Edward Island in 1873, Alberta and Saskatchewan in 1905, and Newfoundland in 1949. Nunavut became the third territory in 1999.",
+        "The Canadian Pacific Railway was finished in 1885, linking east and west. It was built partly by thousands of Chinese workers, who did some of the most dangerous work. After the railway was finished, Ottawa charged Chinese immigrants a **head tax** — a dark side of the story you'll read more about in a later chapter.",
+        "The building of the West also came at a heavy cost to First Nations and Métis peoples, whose lands were taken up by settlement. In 1885, Louis Riel led a second resistance in the North-West; he was defeated and executed. Today, many Canadians see him as a defender of Métis rights."
+      ],
+      "quiz": [
+        { "id": "cq-05-1", "type": "mcq", "prompt": "Which four provinces formed Canada in 1867?", "choices": ["Ontario, Québec, Nova Scotia and New Brunswick", "Ontario, Québec, Manitoba and British Columbia", "Québec, Nova Scotia, PEI and Newfoundland"], "answer": 0 },
+        { "id": "cq-05-2", "type": "mcq", "prompt": "Who was Canada's first prime minister?", "choices": ["Sir John A. Macdonald", "Sir George-Étienne Cartier", "Samuel de Champlain"], "answer": 0 },
+        { "id": "cq-05-3", "type": "mcq", "prompt": "Which was the last province to join Canada, in 1949?", "choices": ["Newfoundland", "Alberta", "Prince Edward Island"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-confederation-year", "q": "In what year did Confederation happen?", "answers": ["1867"] },
+        { "id": "cf-first-pm", "q": "Who was Canada's first prime minister?", "answers": ["Sir John A. Macdonald", "John A. Macdonald", "John A Macdonald", "Macdonald"] },
+        { "id": "cf-canada-day", "q": "On what date is Canada Day?", "answers": ["July 1", "July 1st", "1 July", "the first of July"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    },
+    {
+      "id": "ca-06-government",
+      "title": "How Canada is governed",
+      "titleFr": "Le gouvernement du Canada",
+      "topic": "Government",
+      "paragraphs": [
+        "Canada is a **constitutional monarchy**, a **parliamentary democracy** and a **federation**. That's three ideas in one sentence, so let's take them one at a time.",
+        "**Constitutional monarchy.** The head of state is the King of Canada, King Charles III. He's represented in Canada by the {gouverneur général|Governor General} — since June 2026, Louise Arbour, a former Supreme Court justice. In each province, a Lieutenant Governor plays the same role.",
+        "**Parliamentary democracy.** Parliament has three parts: the Sovereign, the appointed Senate, and the elected House of Commons — {la Chambre des communes|the House of Commons}. Voters in each riding elect a Member of Parliament. The party that can hold the confidence of the House forms the government, and its leader becomes {le premier ministre|the prime minister}. As of November 2026, the prime minister is Mark Carney.",
+        "Unlike the US, the head of government and the head of state are different people: the prime minister runs the government, while the King and Governor General are above party politics.",
+        "**Federation.** Power is shared between levels of government. The federal government handles things like national defence, citizenship and foreign affairs. Provinces handle education and health care, led by a {premier ministre|premier} — the same French word as prime minister. Cities and towns handle local services like garbage and public transit.",
+        "Federal elections must be held at least every five years under the Constitution, and fixed-date laws set them every four years — though they can come sooner. Citizens 18 and older can vote."
+      ],
+      "quiz": [
+        { "id": "cq-06-1", "type": "mcq", "prompt": "Who is Canada's head of state?", "choices": ["The King", "The prime minister", "The Chief Justice"], "answer": 0 },
+        { "id": "cq-06-2", "type": "mcq", "prompt": "Which part of Parliament is elected by voters?", "choices": ["The House of Commons", "The Senate", "The Governor General"], "answer": 0 },
+        { "id": "cq-06-3", "type": "mcq", "prompt": "Which level of government is responsible for education?", "choices": ["Provincial", "Federal", "Municipal"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-head-of-state", "q": "Who is Canada's head of state?", "answers": ["the King", "King Charles III", "the Sovereign", "the monarch", "King Charles"] },
+        { "id": "cf-gg-role", "q": "Who represents the King in Canada?", "answers": ["the Governor General", "Governor General"] },
+        { "id": "cf-commons-fr", "q": "What is the House of Commons called in French?", "answers": ["la Chambre des communes", "Chambre des communes"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" },
+        { "title": "The Governor General of Canada", "url": "https://www.gg.ca/en/governor-general" },
+        { "title": "Prime Minister of Canada", "url": "https://www.pm.gc.ca/en" }
+      ]
+    },
+    {
+      "id": "ca-07-two-languages",
+      "title": "Two official languages",
+      "titleFr": "Les deux langues officielles",
+      "topic": "Languages",
+      "paragraphs": [
+        "In 1969, Parliament passed the **Official Languages Act**, making English and French equal in all federal institutions. You can deal with the federal government, be tried in a federal court and read every federal law in either language.",
+        "About one Canadian in five speaks French as a first language. Most live in Québec, but there are large French-speaking communities elsewhere: Acadians in New Brunswick and Nova Scotia, Franco-Manitobans, and more than half a million **Franco-Ontarians**.",
+        "**New Brunswick** is the only officially bilingual province. **Ottawa**, as the capital, is officially bilingual too, and about one Ottawa resident in seven has French as a first language.",
+        "**Québec** has chosen French as its only official language. Its *Charter of the French Language* — known as **Bill 101** (1977) — made French the normal language of work, business, signs and schooling, and it was strengthened again in 2022. In Gatineau, expect to live, shop and work in French.",
+        "The Canadian Charter of Rights and Freedoms also guarantees **minority-language education**: French speakers outside Québec, and English speakers in Québec, can generally send their children to school in their own language.",
+        "A good habit: in Ottawa–Gatineau, open with {Bonjour !|Hello!} — or the famous Montréal compromise, {Bonjour-Hi !|Hello-Hi!} — and let the other person choose the language. Making the effort in French is always noticed and appreciated."
+      ],
+      "quiz": [
+        { "id": "cq-07-1", "type": "mcq", "prompt": "Which law, passed in 1969, made English and French equal in federal institutions?", "choices": ["The Official Languages Act", "Bill 101", "The Quebec Act"], "answer": 0 },
+        { "id": "cq-07-2", "type": "mcq", "prompt": "Which is the only officially bilingual province?", "choices": ["New Brunswick", "Ontario", "Québec"], "answer": 0 },
+        { "id": "cq-07-3", "type": "mcq", "prompt": "What is Québec's only official language?", "choices": ["French", "English and French", "English"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-ola-1969", "q": "In what year was the Official Languages Act passed?", "answers": ["1969"] },
+        { "id": "cf-bilingual-province", "q": "Which is Canada's only officially bilingual province?", "answers": ["New Brunswick"] },
+        { "id": "cf-bill-101", "q": "What is Québec's Charter of the French Language commonly called?", "answers": ["Bill 101", "Loi 101", "la loi 101"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    },
+    {
+      "id": "ca-08-quebec",
+      "title": "Québec's story",
+      "titleFr": "L'histoire du Québec",
+      "topic": "Québec",
+      "paragraphs": [
+        "Québec's motto, printed on every licence plate, is {Je me souviens|I remember}. It's a reminder of a history that goes back to New France — and of the effort it took to keep French alive in English-speaking North America.",
+        "For a long time, Québec's French-speaking majority was largely rural and Catholic, while much of the business world in Montréal ran in English. In the 1960s, that changed fast. Under Premier Jean Lesage, the province modernized its schools, created a modern public service and took control of its hydroelectric power with Hydro-Québec. This decade is called {la Révolution tranquille|the Quiet Revolution}.",
+        "The idea of Québec becoming its own country grew in this period. Québec held two referendums on sovereignty. In **1980**, about 60% voted No. In **1995**, the No side won by a razor-thin margin: 50.6% to 49.4%.",
+        "In 2006, the House of Commons recognized that the Québécois form a nation within a united Canada. The question of Québec's place in Canada is still debated, with strong feelings on different sides — it's worth listening before offering opinions.",
+        "A few traditions you'll notice: June 24 is Québec's {Fête nationale|National Holiday}, also known as Saint-Jean-Baptiste, with concerts and blue-and-white fleurdelisé flags everywhere. And many leases in Québec end on June 30, so July 1 is the province's unofficial **Moving Day** — the streets fill with moving trucks.",
+        "Québec also has its own legal tradition: civil law, based on French law, for private matters like contracts and property, while the rest of Canada uses English common law."
+      ],
+      "quiz": [
+        { "id": "cq-08-1", "type": "mcq", "prompt": "What is Québec's motto?", "choices": ["Je me souviens", "Maîtres chez nous", "A mari usque ad mare"], "answer": 0 },
+        { "id": "cq-08-2", "type": "mcq", "prompt": "What was the Quiet Revolution?", "choices": ["Québec's rapid modernization in the 1960s", "A war between France and Britain", "A 1995 referendum"], "answer": 0 },
+        { "id": "cq-08-3", "type": "mcq", "prompt": "What was the result of the 1995 referendum?", "choices": ["No won by about 50.6% to 49.4%", "Yes won by a large margin", "No won with 80%"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-je-me-souviens", "q": "What is Québec's motto, in French?", "answers": ["Je me souviens"] },
+        { "id": "cf-quiet-revolution", "q": "What is the name for Québec's rapid modernization in the 1960s?", "answers": ["the Quiet Revolution", "Quiet Revolution", "la Révolution tranquille", "Révolution tranquille"] },
+        { "id": "cf-fete-nationale", "q": "On what date is Québec's Fête nationale?", "answers": ["June 24", "June 24th", "24 June"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    },
+    {
+      "id": "ca-09-rights",
+      "title": "Rights and responsibilities",
+      "titleFr": "Droits et responsabilités",
+      "topic": "Citizenship",
+      "paragraphs": [
+        "In 1982, Canada brought its Constitution home from Britain — {le rapatriement|patriation} — and added the **Canadian Charter of Rights and Freedoms**. Queen Elizabeth II signed it in Ottawa on April 17, 1982. Québec's government did not agree to the deal, though the Charter applies there as everywhere.",
+        "The Charter protects fundamental freedoms: freedom of conscience and religion, of thought, belief and expression, of peaceful assembly and of association. It also protects democratic rights, mobility rights (to live and work anywhere in Canada), legal rights, equality rights and language rights.",
+        "**Equality** is a core value. Women and men are equal under the law. Same-sex marriage has been legal across Canada since 2005.",
+        "Canada describes itself as **multicultural**. Since 1971, official policy has encouraged people to keep and share their cultures as part of Canadian life — the image Canadians often use is a mosaic rather than a melting pot.",
+        "Rights come with **responsibilities**. Discover Canada lists them: obeying the law, taking responsibility for yourself and your family, serving on a jury when called, voting, helping others in the community, and protecting Canada's heritage and environment.",
+        "One more thing newcomers notice: Canadians value calm, compromise and politeness in public life. Disagreeing is fine; doing it respectfully is expected."
+      ],
+      "quiz": [
+        { "id": "cq-09-1", "type": "mcq", "prompt": "When was the Canadian Charter of Rights and Freedoms added to the Constitution?", "choices": ["1982", "1867", "1969"], "answer": 0 },
+        { "id": "cq-09-2", "type": "mcq", "prompt": "Which of these is a responsibility of citizenship listed in Discover Canada?", "choices": ["Serving on a jury when called", "Owning property", "Speaking both official languages"], "answer": 0 },
+        { "id": "cq-09-3", "type": "mcq", "prompt": "What image do Canadians often use for their multicultural society?", "choices": ["A mosaic", "A melting pot", "A pyramid"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-charter-year", "q": "In what year was the Canadian Charter of Rights and Freedoms adopted?", "answers": ["1982"] },
+        { "id": "cf-mosaic", "q": "Canadians often describe their multicultural society as a… what?", "answers": ["mosaic", "a mosaic", "cultural mosaic"] },
+        { "id": "cf-responsibility", "q": "Name one responsibility of Canadian citizenship.", "answers": ["voting", "vote", "obeying the law", "obey the law", "jury duty", "serving on a jury", "helping others", "protecting the environment", "protecting heritage", "taking responsibility for yourself and your family"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    },
+    {
+      "id": "ca-10-hard-chapters",
+      "title": "The hard chapters",
+      "titleFr": "Les pages sombres",
+      "topic": "History and reconciliation",
+      "paragraphs": [
+        "Every country has parts of its history it isn't proud of. Canada has been confronting some of its own openly, and understanding them is part of respecting the country.",
+        "**Residential schools.** For over a century, the federal government, working with churches, ran residential schools for Indigenous children. An estimated 150,000 First Nations, Inuit and Métis children attended. Many were taken from their families, punished for speaking their languages and suffered abuse; thousands died. The last school closed in 1996, so many survivors are alive today.",
+        "The federal government formally apologized in 2008. The **Truth and Reconciliation Commission** heard from thousands of survivors and, in 2015, released its findings — describing the system as cultural genocide — along with **94 Calls to Action**.",
+        "Since 2021, **September 30** has been the {Journée nationale de la vérité et de la réconciliation|National Day for Truth and Reconciliation}. Many people wear orange that day, inspired by survivor Phyllis Webstad, whose new orange shirt was taken from her on her first day of school.",
+        "**Other injustices.** From 1885, Chinese immigrants had to pay a head tax, and from 1923 to 1947 most were barred from coming at all. During the Second World War, more than 20,000 Japanese Canadians were forced from their homes and interned. Canada has since apologized and offered redress for both.",
+        "Reconciliation is ongoing work, and Canadians disagree about how fast it's going. As a newcomer, the respectful starting point is simple: learn the history, listen to Indigenous voices, and take days like September 30 seriously."
+      ],
+      "quiz": [
+        { "id": "cq-10-1", "type": "mcq", "prompt": "When did the last residential school close?", "choices": ["1996", "1946", "1867"], "answer": 0 },
+        { "id": "cq-10-2", "type": "mcq", "prompt": "How many Calls to Action did the Truth and Reconciliation Commission release?", "choices": ["94", "12", "150"], "answer": 0 },
+        { "id": "cq-10-3", "type": "mcq", "prompt": "Why do many people wear orange on September 30?", "choices": ["To honour residential school survivors", "To celebrate autumn", "To support a hockey team"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-truth-day", "q": "On what date is the National Day for Truth and Reconciliation?", "answers": ["September 30", "September 30th", "30 September"] },
+        { "id": "cf-trc-calls", "q": "How many Calls to Action did the Truth and Reconciliation Commission issue?", "answers": ["94", "ninety-four"] },
+        { "id": "cf-last-school", "q": "In what year did the last residential school close?", "answers": ["1996"] }
+      ],
+      "sources": [
+        { "title": "The Canadian Encyclopedia: Residential Schools in Canada (plain-language summary)", "url": "https://www.thecanadianencyclopedia.ca/en/article/residential-schools-in-canada-plain-language-summary" },
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    },
+    {
+      "id": "ca-11-war-and-peace",
+      "title": "War and peace",
+      "titleFr": "La guerre et la paix",
+      "topic": "History, 1914–today",
+      "paragraphs": [
+        "More than 600,000 Canadians served in the First World War, and over 60,000 died. In April 1917, the four divisions of the Canadian Corps fought together for the first time and captured **Vimy Ridge** in France. Many Canadians see Vimy as a moment when the country came of age.",
+        "In the Second World War, more than a million Canadians served and about 44,000 were killed. On **D-Day**, June 6, 1944, Canadian troops landed at **Juno Beach** in Normandy.",
+        "In 1945, Canadians led the liberation of the Netherlands. The Dutch royal family had sheltered in Ottawa during the war, and the Netherlands still sends tulip bulbs every year — which is why Ottawa holds the **Canadian Tulip Festival** each May.",
+        "Every **November 11**, Canadians mark {le jour du Souvenir|Remembrance Day}. In the weeks before, people wear a red **poppy** on their coat, inspired by *In Flanders Fields*, the poem by Canadian doctor John McCrae. At 11 a.m., the country pauses for two minutes of silence.",
+        "After 1945, Canada became known for peacekeeping. Lester B. Pearson, later prime minister, won the Nobel Peace Prize in 1957 for helping create a United Nations force during the Suez Crisis. Canada is also a founding member of NATO."
+      ],
+      "quiz": [
+        { "id": "cq-11-1", "type": "mcq", "prompt": "Which 1917 battle do many see as Canada's coming of age?", "choices": ["Vimy Ridge", "The Plains of Abraham", "Juno Beach"], "answer": 0 },
+        { "id": "cq-11-2", "type": "mcq", "prompt": "Why does the Netherlands send Ottawa tulips every year?", "choices": ["To thank Canada for its role in the liberation", "Because tulips grow well in Ottawa", "As payment for a trade deal"], "answer": 0 },
+        { "id": "cq-11-3", "type": "mcq", "prompt": "What do Canadians wear before Remembrance Day?", "choices": ["A red poppy", "An orange shirt", "A maple leaf pin"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-remembrance", "q": "On what date is Remembrance Day?", "answers": ["November 11", "November 11th", "11 November"] },
+        { "id": "cf-vimy", "q": "In which 1917 battle did all four Canadian divisions fight together for the first time?", "answers": ["Vimy Ridge", "the Battle of Vimy Ridge", "Vimy"] },
+        { "id": "cf-juno", "q": "At which Normandy beach did Canadians land on D-Day?", "answers": ["Juno Beach", "Juno"] }
+      ],
+      "sources": [
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    },
+    {
+      "id": "ca-12-living-like-a-local",
+      "title": "Living like a local",
+      "titleFr": "Vivre comme les gens d'ici",
+      "topic": "Everyday customs",
+      "paragraphs": [
+        "Some things newcomers learn the first week. **Prices don't include tax.** Sales tax is added at the register: 13% in Ontario (HST); in Québec, about 15% when federal and provincial taxes are combined.",
+        "**Tipping** works much like in the US: 15–20% at sit-down restaurants, usually calculated on the price before tax. It's not expected at fast-food counters.",
+        "**Money.** The $1 coin is the *loonie*, after the bird on it; the $2 coin is the *toonie*. Canada phased out the penny in 2013, so cash totals are rounded to the nearest five cents.",
+        "**Health care** is public and run by each province — OHIP in Ontario, the RAMQ in Québec. Once you're eligible, you get a provincial health card, and you show it, not a credit card, at the doctor's office.",
+        "**Holidays** you'll meet: Canada Day (July 1), Thanksgiving on the second Monday of **October**, Remembrance Day (November 11), Boxing Day (December 26), and in Québec, the Fête nationale (June 24). Victoria Day, in May, marks the unofficial start of summer.",
+        "**Winter** is a way of life. Learn to dress in layers, get proper boots and a {tuque|toque}, and do as the locals do: skate on the Rideau Canal in Ottawa, which becomes one of the world's longest skating rinks in winter.",
+        "**Hockey** is close to a national religion — rooting for the Ottawa Senators or the Montréal Canadiens will get you into a lot of conversations. And at Tim Hortons, a *double-double* is a coffee with two creams and two sugars.",
+        "Most of all, Canadians value politeness, patience in line, and a quick *sorry* — even when it isn't your fault. Bring that, plus your French, and you'll fit right in."
+      ],
+      "quiz": [
+        { "id": "cq-12-1", "type": "mcq", "prompt": "When is Thanksgiving in Canada?", "choices": ["The second Monday of October", "The fourth Thursday of November", "July 1"], "answer": 0 },
+        { "id": "cq-12-2", "type": "mcq", "prompt": "What is a « toonie »?", "choices": ["A $2 coin", "A $1 coin", "A winter hat"], "answer": 0 },
+        { "id": "cq-12-3", "type": "mcq", "prompt": "Where do Ottawa residents skate in winter?", "choices": ["The Rideau Canal", "The St. Lawrence River", "Lake Ontario"], "answer": 0 }
+      ],
+      "facts": [
+        { "id": "cf-thanksgiving", "q": "When is Thanksgiving in Canada?", "answers": ["the second Monday of October", "second Monday of October", "October", "in October"] },
+        { "id": "cf-loonie", "q": "What is the Canadian $1 coin called?", "answers": ["the loonie", "loonie"] },
+        { "id": "cf-toque", "q": "What do Canadians call a knit winter hat?", "answers": ["a toque", "toque", "tuque", "a tuque"] }
+      ],
+      "sources": [
+        { "title": "CTV News: Tipping guide to Canada", "url": "https://ctvnews.ca/lifestyle/article/tipping-guide-to-canada-when-where-and-how-much-to-tip-for-restaurants-taxis-and-more" },
+        { "title": "Discover Canada (official citizenship study guide)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" }
+      ]
+    }
+  ]
+}

@@ -172,6 +172,25 @@ fn speak(app: AppHandle, text: String, voice: String, slow: bool) -> Result<taur
     Ok(tauri::ipc::Response::new(bytes))
 }
 
+// ---------- Links ----------
+
+/// Open an https link in the user's browser.
+#[tauri::command]
+fn open_url(url: String) -> Result<(), String> {
+    if !url.starts_with("https://") || url.contains(char::is_whitespace) {
+        return Err("Only https links can be opened.".into());
+    }
+    let opener = if cfg!(target_os = "macos") { "open" } else if cfg!(target_os = "windows") { "explorer" } else { "xdg-open" };
+    Command::new(opener)
+        .arg(&url)
+        .stdin(Stdio::null())
+        .stdout(Stdio::null())
+        .stderr(Stdio::null())
+        .spawn()
+        .map(|_| ())
+        .map_err(|e| format!("Couldn't open the link: {e}"))
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
@@ -181,7 +200,7 @@ pub fn run() {
             }
             Ok(())
         })
-        .invoke_handler(tauri::generate_handler![load_state, save_state, data_location, audio_status, speak])
+        .invoke_handler(tauri::generate_handler![load_state, save_state, data_location, audio_status, speak, open_url])
         .run(tauri::generate_context!())
         .expect("error while running Chaque Jour");
 }

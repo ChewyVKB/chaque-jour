@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkFrench } from '../engine/check';
 import { buildIndex, itemsForLesson } from '../engine/items';
-import { units } from './index';
+import { canadaChapters, canadaTracks, units } from './index';
 import { checklistMet, frenchShare, glossesWellFormed } from './reading';
 
 describe('course content', () => {
@@ -93,6 +93,39 @@ describe('course content', () => {
     const first = frenchShare(chapters[0]!);
     const last = frenchShare(chapters[chapters.length - 1]!);
     expect(last).toBeGreaterThan(first + 0.25);
+  });
+
+  describe('Le Canada', () => {
+    it('has chapters with unique ids, valid quizzes, facts and https sources', () => {
+      const seen = new Set<string>();
+      const dupes: string[] = [];
+      const add = (id: string) => (seen.has(id) ? dupes.push(id) : seen.add(id));
+      expect(canadaTracks.length).toBeGreaterThan(0);
+      for (const t of canadaTracks) expect(t.asOf).toBeTruthy();
+      for (const c of canadaChapters) {
+        add(c.id);
+        for (const p of c.paragraphs) expect(glossesWellFormed(p), `${c.id}: ${p}`).toBe(true);
+        expect(c.quiz.length, c.id).toBeGreaterThan(0);
+        for (const q of c.quiz) {
+          add(q.id);
+          if (q.type === 'mcq') expect(q.answer).toBeLessThan(q.choices.length);
+        }
+        expect(c.facts.length, c.id).toBeGreaterThan(0);
+        for (const f of c.facts) {
+          add(f.id);
+          expect(f.answers.length, f.id).toBeGreaterThan(0);
+        }
+        expect(c.sources.length, c.id).toBeGreaterThan(0);
+        for (const s of c.sources) expect(s.url.startsWith('https://'), s.url).toBe(true);
+      }
+      expect(dupes).toEqual([]);
+    });
+
+    it('adds fact cards to the review index', () => {
+      const index = buildIndex(units, canadaChapters);
+      expect(index.byId.get('cf-capital:fact')?.answers).toContain('Ottawa');
+      expect(index.canada.length).toBe(canadaChapters.length);
+    });
   });
 
   it('builds a single ordered course', () => {

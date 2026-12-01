@@ -57,6 +57,8 @@ export interface LearnerState {
   readChapters: string[];
   /** Homework by lesson id. */
   homework: Record<string, Homework>;
+  /** Canada chapters read, by chapter id. */
+  canadaRead: string[];
   /** Keyed by local date YYYY-MM-DD. */
   days: Record<string, DayRecord>;
   mistakes: Mistake[];
@@ -80,6 +82,7 @@ export function newLearnerState(now = new Date()): LearnerState {
     completedLessons: [],
     readChapters: [],
     homework: {},
+    canadaRead: [],
     days: {},
     mistakes: [],
   };
@@ -98,6 +101,7 @@ export function migrate(raw: unknown): LearnerState {
     completedLessons: s.completedLessons ?? [],
     readChapters: s.readChapters ?? [],
     homework: s.homework ?? {},
+    canadaRead: s.canadaRead ?? [],
     days: s.days ?? {},
     mistakes: s.mistakes ?? [],
   };
@@ -252,4 +256,14 @@ export function pendingHomework(state: LearnerState, index: ItemIndex) {
   return index.lessonOrder
     .filter(({ lesson }) => lesson.reading && state.homework[lesson.id] && !state.homework[lesson.id].done)
     .sort((a, b) => state.homework[a.lesson.id].assigned.localeCompare(state.homework[b.lesson.id].assigned));
+}
+
+// ---------- Le Canada ----------
+
+export function nextCanada(state: LearnerState, index: ItemIndex) {
+  return index.canada.find((c) => !state.canadaRead.includes(c.id)) ?? null;
+}
+
+export function markCanadaRead(state: LearnerState, chapterId: string) {
+  if (!state.canadaRead.includes(chapterId)) state.canadaRead.push(chapterId);
 }

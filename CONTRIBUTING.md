@@ -21,6 +21,10 @@ Rules:
 4. **Write original content.** Don't copy from textbooks or other apps.
 5. Run `npm test` before opening a pull request. It checks ids, answers and prompts.
 
+## Writing a Canada chapter
+
+Canada chapters live in `content/canada/track-N.json`. Each has `paragraphs` (English with French terms as `{français|English}`), a short `quiz`, three `facts` that become review cards, and `sources` (https links). Keep facts checkable against *Discover Canada* or another reliable source, stay neutral on contested political questions, and update the track's `asOf` date when you change anything time-sensitive, like who holds an office.
+
 ## Code
 
 - `src/lib/engine/`: answer checking, scheduling and learner state, all plain TypeScript with unit tests
